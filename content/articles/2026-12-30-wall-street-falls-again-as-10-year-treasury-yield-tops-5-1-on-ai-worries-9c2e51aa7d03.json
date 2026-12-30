@@ -1,0 +1,87 @@
+{
+ "slug": "2026-12-30-wall-street-falls-again-as-10-year-treasury-yield-tops-5-1-on-ai-worries-9c2e51aa7d03",
+ "headline": "Wall Street falls for a second day as 10-year Treasury yield tops 5.1% on AI worries",
+ "subheadline": "Alphabet led the Dow lower after the Gemini breach disclosure; chipmakers Micron and Broadcom slid as AI-trade jitters built",
+ "category": "markets",
+ "tags": [
+  "markets",
+  "ai",
+  "wall-street",
+  "treasury",
+  "nvidia",
+  "broadcom"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-30T08:25:00.000Z",
+ "updatedAt": null,
+ "source": {
+  "name": "Reuters",
+  "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+ },
+ "sources": [
+  {
+   "name": "Reuters",
+   "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+  },
+  {
+   "name": "Reuters via The Herald-Sun (North Carolina)",
+   "url": "https://www.heraldsun.com/news/nation-world/national/article318773087.html"
+  }
+ ],
+ "summary": "US stocks closed lower for a second straight session on Tuesday as the 10-year Treasury yield hit 5.105%, its highest since December 4, and worries over the debt-funded AI buildout deepened. Alphabet fell 1.6% after disclosing the Gemini code theft.",
+ "importance": 86,
+ "developing": true,
+ "editorialNote": "Written by the Daily Bugle AI Desk from Reuters coverage of the December 29, 2026 Wall Street close, read in full via Reuters syndication.",
+ "body": [
+  {
+   "t": "p",
+   "text": "Wall Street's main indexes fell for a second straight session on Tuesday, December 29, as the benchmark 10-year US Treasury yield climbed to 5.105 percent, its highest level since December 4, and worries over the AI trade deepened."
+  },
+  {
+   "t": "p",
+   "text": "The Dow Jones Industrial Average slipped 25.98 points, or 0.05 percent, to 50,455.94. The S&P 500 lost 25.57 points, or 0.34 percent, to 7,393.40, and the Nasdaq Composite dropped 154.30 points, or 0.61 percent, to 24,936.33."
+  },
+  {
+   "t": "h2",
+   "text": "The Gemini disclosure dragged megacaps"
+  },
+  {
+   "t": "p",
+   "text": "Google's disclosure that a hacker stole code from two of its Gemini 4 AI models sent shares of parent Alphabet down 1.6 percent, the biggest drag on the Dow. Microsoft closed 0.4 percent lower and Nvidia fell 1.2 percent. Chipmakers took a harder hit, with Micron Technology down 4.5 percent and Broadcom off 1.5 percent, pulling the S&P 500 information technology index down 0.7 percent."
+  },
+  {
+   "t": "h2",
+   "text": "Fresh overhangs on the AI trade"
+  },
+  {
+   "t": "p",
+   "text": "Investors have been questioning whether the AI trade can last, citing the debt-funded buildout of AI infrastructure and uncertain returns on heavy spending at a time of rising rates, on expectations of further Federal Reserve rate hikes. The Fed raised rates twice in 2026 by a quarter point each, and minutes from its latest meeting are due Wednesday."
+  },
+  {
+   "t": "p",
+   "text": "President Donald Trump added another overhang by saying on Sunday he would allow legislation imposing curbs on Chinese access to advanced US technology to become law without his signature. Scrutiny of Nvidia's export controls has also increased following revelations about CEO Jensen Huang's personal life."
+  },
+  {
+   "t": "p",
+   "text": "Geopolitics added pressure but stayed contained: Cuba severed diplomatic ties with Washington on Monday after US warplanes bombed military facilities in Havana, though the absence of retaliation reassured some investors."
+  },
+  {
+   "t": "h2",
+   "text": "Santa Claus rally hopes dim"
+  },
+  {
+   "t": "p",
+   "text": "With the S&P 500 lower for a second day, prospects dimmed for the Santa Claus rally, the stretch covering the last five trading sessions of the year and the first two of the new year. Among individual movers, quantum computing company IonQ jumped 8.4 percent ahead of joining the S&P MidCap 400 index before the open on January 4."
+  },
+  {
+   "t": "note",
+   "text": "Fed minutes land Wednesday. A hawkish read on rates would raise the cost of AI's debt-financed expansion further; watch long-end yields into the new year."
+  }
+ ],
+ "image": {
+  "src": "/images/articles/2026-12-30-wall-street-falls-again-as-10-year-treasury-yield-tops-5-1-on-ai-worries-9c2e51aa7d03.jpg",
+  "alt": "Editorial illustration of a New York trading floor under a rising red yield curve, with fading ticker ribbons and chip motifs",
+  "credit": "Daily Bugle AI Desk (illustration)"
+ },
+ "wordCount": 372
+}

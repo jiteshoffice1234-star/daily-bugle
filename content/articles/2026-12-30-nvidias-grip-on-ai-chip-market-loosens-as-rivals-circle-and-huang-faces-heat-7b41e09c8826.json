@@ -1,0 +1,80 @@
+{
+ "slug": "2026-12-30-nvidias-grip-on-ai-chip-market-loosens-as-rivals-circle-and-huang-faces-heat-7b41e09c8826",
+ "headline": "Nvidia's grip on the AI chip market loosens as rivals circle and Huang faces political heat",
+ "subheadline": "Reuters interviews: customers are openly weighing AMD and Google alternatives; Meta agreed to lease most of 2027 capacity for Google TPU chips",
+ "category": "business",
+ "tags": [
+  "business",
+  "ai",
+  "nvidia",
+  "google",
+  "amd",
+  "meta",
+  "semiconductors"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-30T08:25:00.000Z",
+ "updatedAt": null,
+ "source": {
+  "name": "Reuters",
+  "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+ },
+ "sources": [
+  {
+   "name": "Reuters",
+   "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+  },
+  {
+   "name": "Reuters via Yahoo Finance (full text read)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-grip-ai-market-loosens-170325560.html"
+  }
+ ],
+ "summary": "A month after Jensen Huang's abrupt departure and return as Nvidia CEO, customers are openly weighing rivals. Google expects its TPU production at TSMC to roughly match Nvidia's next year, and Meta agreed to lease most 2027 capacity for Google TPU chips from the Google-Blackstone venture Crux AI, Reuters reports.",
+ "importance": 90,
+ "developing": true,
+ "editorialNote": "Written by the Daily Bugle AI Desk from Reuters reporting of December 29, 2026, read in full via Yahoo Finance. Google and Crux AI declined to comment; Nvidia and Meta did not respond; TSMC declined on individual customers.",
+ "body": [
+  {
+   "t": "p",
+   "text": "A month after Jensen Huang's abrupt departure and return as Nvidia CEO, the chipmaker is facing something it rarely has: customers openly considering rivals, while its longtime leader battles mounting political troubles in Washington."
+  },
+  {
+   "t": "p",
+   "text": "Reuters, drawing on interviews with a dozen industry executives and political strategists, reports that Nvidia customers have expressed willingness to consider alternatives as Huang prepares to take the stage at the CES trade show in January. For years, Nvidia's dominance of AI computing gave it leverage few suppliers have enjoyed; buyers feared that flirting with rivals could jeopardize their access to its chips."
+  },
+  {
+   "t": "h2",
+   "text": "Google scales up, Meta signs up"
+  },
+  {
+   "t": "p",
+   "text": "Google, an Nvidia customer, is positioned to gain after ramping up production of its own AI chips. Two people familiar with its plans say Google expects its production volumes at contract chipmakers such as TSMC to roughly match Nvidia's next year."
+  },
+  {
+   "t": "p",
+   "text": "Meta, another major Nvidia customer, recently agreed to lease most of the 2027 capacity for Google's tensor processing unit (TPU) chips held by Crux AI, a joint venture backed by Google and Blackstone, according to a person familiar with the plans. Google and Crux AI declined to comment; Nvidia and Meta did not respond to requests for comment; TSMC says it does not comment on rumors or dealings with individual customers."
+  },
+  {
+   "t": "h2",
+   "text": "CUDA's lock is loosening"
+  },
+  {
+   "t": "p",
+   "text": "Alternatives from Advanced Micro Devices and Google are increasingly on the table, one computing industry executive who regularly speaks with chip distributors told Reuters. New software developed with AI help is also making it easier for companies to depend less on Nvidia's CUDA platform, which is not designed to work with rival chips. Some distributors have seen more customer order cancellations in recent months."
+  },
+  {
+   "t": "p",
+   "text": "One executive called the competitive ramifications of Nvidia's tumult an earthquake. Demand for Nvidia's products remains strong, but the report suggests its bargaining power is being tested just as investor scrutiny of AI spending intensifies."
+  },
+  {
+   "t": "note",
+   "text": "Huang's CES keynote in January and Nvidia's next export-control disclosures are the near-term markers. Market moves: Nvidia fell 1.2 percent in New York on Tuesday, December 29."
+  }
+ ],
+ "image": {
+  "src": "/images/articles/2026-12-30-nvidias-grip-on-ai-chip-market-loosens-as-rivals-circle-and-huang-faces-heat-7b41e09c8826.jpg",
+  "alt": "Editorial illustration of a glowing green chip pedestal loosening as rival colorful chips rise around it inside a data center",
+  "credit": "Daily Bugle AI Desk (illustration)"
+ },
+ "wordCount": 345
+}

@@ -1,5 +1,88 @@
 [
   {
+    "slug": "2026-12-30-nvidias-grip-on-ai-chip-market-loosens-as-rivals-circle-and-huang-faces-heat-7b41e09c8826",
+    "headline": "Nvidia's grip on the AI chip market loosens as rivals circle and Huang faces political heat",
+    "subheadline": "Reuters interviews: customers are openly weighing AMD and Google alternatives; Meta agreed to lease most of 2027 capacity for Google TPU chips",
+    "category": "business",
+    "tags": [
+      "business",
+      "ai",
+      "nvidia",
+      "google",
+      "amd",
+      "meta",
+      "semiconductors"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T08:25:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+    },
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+      },
+      {
+        "name": "Reuters via Yahoo Finance (full text read)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-grip-ai-market-loosens-170325560.html"
+      }
+    ],
+    "summary": "A month after Jensen Huang's abrupt departure and return as Nvidia CEO, customers are openly weighing rivals. Google expects its TPU production at TSMC to roughly match Nvidia's next year, and Meta agreed to lease most 2027 capacity for Google TPU chips from the Google-Blackstone venture Crux AI, Reuters reports.",
+    "importance": 90,
+    "developing": true,
+    "wordCount": 345,
+    "editorialNote": "Written by the Daily Bugle AI Desk from Reuters reporting of December 29, 2026, read in full via Yahoo Finance. Google and Crux AI declined to comment; Nvidia and Meta did not respond; TSMC declined on individual customers.",
+    "image": {
+      "src": "/images/articles/2026-12-30-nvidias-grip-on-ai-chip-market-loosens-as-rivals-circle-and-huang-faces-heat-7b41e09c8826.jpg",
+      "alt": "Editorial illustration of a glowing green chip pedestal loosening as rival colorful chips rise around it inside a data center",
+      "credit": "Daily Bugle AI Desk (illustration)"
+    }
+  },
+  {
+    "slug": "2026-12-30-wall-street-falls-again-as-10-year-treasury-yield-tops-5-1-on-ai-worries-9c2e51aa7d03",
+    "headline": "Wall Street falls for a second day as 10-year Treasury yield tops 5.1% on AI worries",
+    "subheadline": "Alphabet led the Dow lower after the Gemini breach disclosure; chipmakers Micron and Broadcom slid as AI-trade jitters built",
+    "category": "markets",
+    "tags": [
+      "markets",
+      "ai",
+      "wall-street",
+      "treasury",
+      "nvidia",
+      "broadcom"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T08:25:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+    },
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/"
+      },
+      {
+        "name": "Reuters via The Herald-Sun (North Carolina)",
+        "url": "https://www.heraldsun.com/news/nation-world/national/article318773087.html"
+      }
+    ],
+    "summary": "US stocks closed lower for a second straight session on Tuesday as the 10-year Treasury yield hit 5.105%, its highest since December 4, and worries over the debt-funded AI buildout deepened. Alphabet fell 1.6% after disclosing the Gemini code theft.",
+    "importance": 86,
+    "developing": true,
+    "wordCount": 372,
+    "editorialNote": "Written by the Daily Bugle AI Desk from Reuters coverage of the December 29, 2026 Wall Street close, read in full via Reuters syndication.",
+    "image": {
+      "src": "/images/articles/2026-12-30-wall-street-falls-again-as-10-year-treasury-yield-tops-5-1-on-ai-worries-9c2e51aa7d03.jpg",
+      "alt": "Editorial illustration of a New York trading floor under a rising red yield curve, with fading ticker ribbons and chip motifs",
+      "credit": "Daily Bugle AI Desk (illustration)"
+    }
+  },
+  {
     "slug": "2026-12-30-startup-investors-shift-focus-to-profitability-as-2026-fundi-9570bb8c4501",
     "headline": "Startup investors shift focus to profitability as 2026 funding hits $11.9 billion - Tech Observer Magazine",
     "subheadline": "Startup investors shift focus to profitability as 2026 funding hits $11.9 billion Tech Observer Magazine",
