@@ -88,7 +88,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           </div>
         </header>
         <CategoryArt category={article.category} title={article.headline} seed={article.slug.length} tall />
-        <p className="credit">Original editorial illustration by the Daily Bugle art desk (generated, no third-party photo used).</p>
+        <p className="credit">Illustrative category artwork for visual context; this is not a documentary photograph of the reported event.</p>
         <ShareRow url={url} headline={article.headline} />
         {toc.length >= 3 && (
           <nav className="toc" aria-label="Table of contents">
