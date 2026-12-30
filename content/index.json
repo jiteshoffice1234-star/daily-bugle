@@ -1,5 +1,55 @@
 [
   {
+    "slug": "2026-12-30-apple-to-pay-samsung-30-more-for-mobile-dram-as-ai-server-demand-squeezes-supply-5e8a1c47b2f9",
+    "headline": "Apple to pay Samsung about 30% more for mobile DRAM as AI server demand squeezes supply",
+    "subheadline": "Sigmaintell says Samsung requested the increase and Apple accepted; Q1 2027 mobile DRAM contract prices are forecast to jump as much as 21%",
+    "category": "technology",
+    "tags": [
+      "technology",
+      "apple",
+      "samsung",
+      "memory",
+      "chips",
+      "ai",
+      "supply-chain"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T20:35:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Investing.com via Yahoo Finance (Sigmaintell, as reported by Seoul Economic Daily)",
+      "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"
+    },
+    "sources": [
+      {
+        "name": "Yahoo Finance / Investing.com - Apple to pay Samsung about 30% more for mobile DRAM as supply tightens",
+        "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"
+      },
+      {
+        "name": "Seeking Alpha - Apple agrees to pay Samsung 30% more for mobile memory chips: report",
+        "url": "https://seekingalpha.com/news/4687569-apple-agrees-to-pay-samsung-30-percent-more-for-mobile-memory-chips-report"
+      },
+      {
+        "name": "TradingView / Invezz - Apple set to pay Samsung 30% more for DRAM: here's why",
+        "url": "https://www.tradingview.com/news/invezz:a751e2e08094b:0-apple-set-to-pay-samsung-30-more-for-dram-here-s-why/"
+      },
+      {
+        "name": "FourWeekMBA - Apple (AAPL) to Pay Samsung 30% More for Memory (TechInsights estimates)",
+        "url": "https://fourweekmba.com/apple-aapl-to-pay-samsung-30-percent-more-iphone-memory-44-dollars-per-phone/"
+      }
+    ],
+    "summary": "Apple has agreed to pay Samsung roughly 30% more for mobile DRAM as chipmakers shift capacity to AI server memory, market researcher Sigmaintell says, with Q1 2027 contract prices forecast to rise as much as 21%; neither company has confirmed the report.",
+    "importance": 80,
+    "developing": false,
+    "wordCount": 344,
+    "editorialNote": "Written by the Daily Bugle AI Desk from Sigmaintell figures as reported by Seoul Economic Daily and carried by Investing.com via Yahoo Finance, corroborated by Seeking Alpha and TradingView/Invezz. Neither Apple nor Samsung has confirmed the terms; the piece is framed accordingly. The iPhone memory-cost comparison cites TechInsights estimates compiled by FourWeekMBA and Yahoo Finance's margin analysis.",
+    "image": {
+      "src": "/images/articles/2026-12-30-apple-to-pay-samsung-30-more-for-mobile-dram-as-ai-server-demand-squeezes-supply-5e8a1c47b2f9.jpg",
+      "alt": "An illustration of a smartphone revealing a glowing memory chip, wired to AI server racks behind it with a rising price arrow",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
     "slug": "2026-12-30-fed-minutes-almost-all-officials-see-more-rate-hikes-9d7c2e51a4b8",
     "headline": "Fed minutes: almost all officials see more rate hikes, and a few don't rule out bigger ones",
     "subheadline": "The December 8-9 FOMC record shows a committee that raised rates to 4%-4.25% and worries inflation progress has stalled; markets barely flinched",

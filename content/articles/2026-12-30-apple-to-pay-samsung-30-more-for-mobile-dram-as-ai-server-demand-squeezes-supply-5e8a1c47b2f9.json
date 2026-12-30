@@ -1,0 +1,84 @@
+{
+ "slug": "2026-12-30-apple-to-pay-samsung-30-more-for-mobile-dram-as-ai-server-demand-squeezes-supply-5e8a1c47b2f9",
+ "headline": "Apple to pay Samsung about 30% more for mobile DRAM as AI server demand squeezes supply",
+ "subheadline": "Sigmaintell says Samsung requested the increase and Apple accepted; Q1 2027 mobile DRAM contract prices are forecast to jump as much as 21%",
+ "category": "technology",
+ "tags": [
+  "technology",
+  "apple",
+  "samsung",
+  "memory",
+  "chips",
+  "ai",
+  "supply-chain"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-30T20:35:00.000Z",
+ "updatedAt": null,
+ "source": {
+  "name": "Investing.com via Yahoo Finance (Sigmaintell, as reported by Seoul Economic Daily)",
+  "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"
+ },
+ "sources": [
+  {
+   "name": "Yahoo Finance / Investing.com - Apple to pay Samsung about 30% more for mobile DRAM as supply tightens",
+   "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"
+  },
+  {
+   "name": "Seeking Alpha - Apple agrees to pay Samsung 30% more for mobile memory chips: report",
+   "url": "https://seekingalpha.com/news/4687569-apple-agrees-to-pay-samsung-30-percent-more-for-mobile-memory-chips-report"
+  },
+  {
+   "name": "TradingView / Invezz - Apple set to pay Samsung 30% more for DRAM: here's why",
+   "url": "https://www.tradingview.com/news/invezz:a751e2e08094b:0-apple-set-to-pay-samsung-30-more-for-dram-here-s-why/"
+  },
+  {
+   "name": "FourWeekMBA - Apple (AAPL) to Pay Samsung 30% More for Memory (TechInsights estimates)",
+   "url": "https://fourweekmba.com/apple-aapl-to-pay-samsung-30-percent-more-iphone-memory-44-dollars-per-phone/"
+  }
+ ],
+ "summary": "Apple has agreed to pay Samsung roughly 30% more for mobile DRAM as chipmakers shift capacity to AI server memory, market researcher Sigmaintell says, with Q1 2027 contract prices forecast to rise as much as 21%; neither company has confirmed the report.",
+ "importance": 80,
+ "developing": false,
+ "editorialNote": "Written by the Daily Bugle AI Desk from Sigmaintell figures as reported by Seoul Economic Daily and carried by Investing.com via Yahoo Finance, corroborated by Seeking Alpha and TradingView/Invezz. Neither Apple nor Samsung has confirmed the terms; the piece is framed accordingly. The iPhone memory-cost comparison cites TechInsights estimates compiled by FourWeekMBA and Yahoo Finance's margin analysis.",
+ "body": [
+  {
+   "t": "p",
+   "text": "Apple, widely regarded as the toughest buyer in tech, has agreed to pay Samsung Electronics roughly 30% more for the memory chips that power its iPhones, according to IT market research firm Sigmaintell, as reported by Seoul Economic Daily and carried by Investing.com and other outlets. Neither company has confirmed the terms."
+  },
+  {
+   "t": "p",
+   "text": "The reason is not a rebound in smartphone demand. It is the AI buildout: memory makers have been steering production toward higher-margin products for AI servers, including high-bandwidth memory and server-grade DDR5, leaving less capacity for the mobile DRAM that phones need. Samsung requested the increase as mobile memory supplies tightened, and Apple is understood to have accepted the revised terms."
+  },
+  {
+   "t": "h2",
+   "text": "Prices keep climbing into 2027"
+  },
+  {
+   "t": "p",
+   "text": "Sigmaintell expects the squeeze to continue. Contract prices for 4GB LPDDR4X chips are forecast to rise 21% quarter over quarter in the first three months of 2027, with 12GB LPDDR5X parts up 13%, a return to double-digit price growth after mobile DRAM prices slowed in the fourth quarter of 2026. Older DDR4 chips are caught in the same squeeze, with fixed transaction prices for 2GB and 16GB parts expected to rise 8% and 6% respectively."
+  },
+  {
+   "t": "p",
+   "text": "The picture is not uniform. General-purpose NAND, used for phone storage, shows signs of oversupply: Sigmaintell expects 256GB storage prices to fall 8% in the first quarter as device makers work down inventory."
+  },
+  {
+   "t": "h2",
+   "text": "What it costs Apple"
+  },
+  {
+   "t": "p",
+   "text": "TechInsights estimates compiled by FourWeekMBA put the working memory inside an iPhone 18 Pro at roughly 145 dollars, up from about 39 dollars in the previous generation, though those are outside estimates rather than confirmed contract figures. Yahoo Finance's markets desk notes the reversal of fortunes: Micron, the US memory maker, now keeps about 87 cents of every dollar of sales after production costs against Apple's 48, and points out that the previous two times Micron out-earned Apple on that measure, the gap did not last."
+  },
+  {
+   "t": "p",
+   "text": "For consumers, the takeaway is that the AI server boom is quietly repricing the components inside every smartphone, and for now even Apple is paying the market rate."
+  }
+ ],
+ "image": {
+  "src": "/images/articles/2026-12-30-apple-to-pay-samsung-30-more-for-mobile-dram-as-ai-server-demand-squeezes-supply-5e8a1c47b2f9.jpg",
+  "alt": "An illustration of a smartphone revealing a glowing memory chip, wired to AI server racks behind it with a rising price arrow",
+  "credit": "Daily Bugle AI Desk"
+ },
+ "wordCount": 344
+}

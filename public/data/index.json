@@ -1,5 +1,55 @@
 [
   {
+    "slug": "2026-12-30-apple-to-pay-samsung-30-more-for-mobile-dram-as-ai-server-demand-squeezes-supply-5e8a1c47b2f9",
+    "headline": "Apple to pay Samsung about 30% more for mobile DRAM as AI server demand squeezes supply",
+    "subheadline": "Sigmaintell says Samsung requested the increase and Apple accepted; Q1 2027 mobile DRAM contract prices are forecast to jump as much as 21%",
+    "category": "technology",
+    "tags": [
+      "technology",
+      "apple",
+      "samsung",
+      "memory",
+      "chips",
+      "ai",
+      "supply-chain"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T20:35:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Investing.com via Yahoo Finance (Sigmaintell, as reported by Seoul Economic Daily)",
+      "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"
+    },
+    "sources": [
+      {
+        "name": "Yahoo Finance / Investing.com - Apple to pay Samsung about 30% more for mobile DRAM as supply tightens",
+        "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"
+      },
+      {
+        "name": "Seeking Alpha - Apple agrees to pay Samsung 30% more for mobile memory chips: report",
+        "url": "https://seekingalpha.com/news/4687569-apple-agrees-to-pay-samsung-30-percent-more-for-mobile-memory-chips-report"
+      },
+      {
+        "name": "TradingView / Invezz - Apple set to pay Samsung 30% more for DRAM: here's why",
+        "url": "https://www.tradingview.com/news/invezz:a751e2e08094b:0-apple-set-to-pay-samsung-30-more-for-dram-here-s-why/"
+      },
+      {
+        "name": "FourWeekMBA - Apple (AAPL) to Pay Samsung 30% More for Memory (TechInsights estimates)",
+        "url": "https://fourweekmba.com/apple-aapl-to-pay-samsung-30-percent-more-iphone-memory-44-dollars-per-phone/"
+      }
+    ],
+    "summary": "Apple has agreed to pay Samsung roughly 30% more for mobile DRAM as chipmakers shift capacity to AI server memory, market researcher Sigmaintell says, with Q1 2027 contract prices forecast to rise as much as 21%; neither company has confirmed the report.",
+    "importance": 80,
+    "developing": false,
+    "wordCount": 344,
+    "editorialNote": "Written by the Daily Bugle AI Desk from Sigmaintell figures as reported by Seoul Economic Daily and carried by Investing.com via Yahoo Finance, corroborated by Seeking Alpha and TradingView/Invezz. Neither Apple nor Samsung has confirmed the terms; the piece is framed accordingly. The iPhone memory-cost comparison cites TechInsights estimates compiled by FourWeekMBA and Yahoo Finance's margin analysis.",
+    "image": {
+      "src": "/images/articles/2026-12-30-apple-to-pay-samsung-30-more-for-mobile-dram-as-ai-server-demand-squeezes-supply-5e8a1c47b2f9.jpg",
+      "alt": "An illustration of a smartphone revealing a glowing memory chip, wired to AI server racks behind it with a rising price arrow",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
     "slug": "2026-12-30-fed-minutes-almost-all-officials-see-more-rate-hikes-9d7c2e51a4b8",
     "headline": "Fed minutes: almost all officials see more rate hikes, and a few don't rule out bigger ones",
     "subheadline": "The December 8-9 FOMC record shows a committee that raised rates to 4%-4.25% and worries inflation progress has stalled; markets barely flinched",
@@ -47,6 +97,249 @@
       "alt": "An illustration of a neoclassical central bank building at dusk with rising red chart lines and an ascending staircase",
       "credit": "Daily Bugle AI Desk"
     }
+  },
+  {
+    "slug": "2026-12-30-medicare-advantage-to-cut-back-on-drugstore-freebies-from-ba-08a02b8bd985",
+    "headline": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins &#x2014; what&#x2019;s next?",
+    "subheadline": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T18:54:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories"
+    },
+    "sources": [
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories"
+      }
+    ],
+    "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+    "importance": 33,
+    "developing": true,
+    "wordCount": 13,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-trump-signs-ban-on-prediction-market-gambling-involving-war--bc25b8d46514",
+    "headline": "Trump signs ban on prediction market gambling involving war and death",
+    "subheadline": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T18:25:25.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+    },
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+      }
+    ],
+    "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [&#8230;]",
+    "importance": 34,
+    "developing": true,
+    "wordCount": 56,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-nhs-has-used-private-ambulance-firms-to-respond-to-millions--d5120b834aae",
+    "headline": "NHS has used private ambulance firms to respond to millions of 999 calls",
+    "subheadline": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances?",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T18:08:23.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Guardian Business",
+      "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls"
+    },
+    "sources": [
+      {
+        "name": "Guardian Business",
+        "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls"
+      }
+    ],
+    "summary": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances? Overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of 999 calls, a Guardian investigation has found. Private operators are being sent to hundreds of thousands of emergency calls a year, and in some areas of England non-NHS paramedics attend one in 10 of all such callouts. Private ambulance crews attended 2,183,250 emergency calls to the 999 service in the five years between April 2020 and the end of March 2025. The number of 999 calls to which private providers responded leapt by 35",
+    "importance": 34,
+    "developing": true,
+    "wordCount": 114,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-charity-commissioner-seeks-records-on-neville-tata-s-inducti-1bdda2d30b96",
+    "headline": "Charity commissioner seeks records on Neville Tata's induction into SDTT",
+    "subheadline": "Maharashtra's charity commissioner seeks records of Neville Tata's appointment to SDTT following complaints over Venu Srinivasan's alleged exclusion from the decision-making proces",
+    "category": "technology",
+    "tags": [
+      "technology"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T18:04:45.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Business Standard Home",
+      "url": "https://www.business-standard.com/companies/news/charity-commissioner-seeks-records-on-neville-tata-s-induction-into-sdtt-126123001399_1.html"
+    },
+    "sources": [
+      {
+        "name": "Business Standard Home",
+        "url": "https://www.business-standard.com/companies/news/charity-commissioner-seeks-records-on-neville-tata-s-induction-into-sdtt-126123001399_1.html"
+      }
+    ],
+    "summary": "Maharashtra's charity commissioner seeks records of Neville Tata's appointment to SDTT following complaints over Venu Srinivasan's alleged exclusion from the decision-making process.",
+    "importance": 35,
+    "developing": true,
+    "wordCount": 22,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-rbi-survey-of-26-banks-and-nbfcs-finds-widespread-ai-use-and-1aedbe38b4d2",
+    "headline": "RBI Survey of 26 Banks and NBFCs Finds Widespread AI Use and AI-Enabled Attack Attempts - The Policy Edge",
+    "subheadline": "RBI Survey of 26 Banks and NBFCs Finds Widespread AI Use and AI-Enabled Attack Attempts The Policy Edge",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T17:54:23.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFdjeERsM3VVdkFZN19xN3dnRlZoQ09ZQ0hwTk92YzVRb0huSTRQVzNnN2RlbjBCXzd6R1VHM1Nxd09Kd2VFSm8xYWNtRjBpXzJmUzRaTEFRQ2FUWEs2YWJvOWV2UHF3bEY4NDhldXNNWTdyZmlZbW5rNzJVT1pwQl9TVE1aeVptYmVyNWV4VUZvd0xlaXdQcmlaeDVaZ2FxTWhPRFBMVkJ3N2xrRG9raXVJLThZZw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFdjeERsM3VVdkFZN19xN3dnRlZoQ09ZQ0hwTk92YzVRb0huSTRQVzNnN2RlbjBCXzd6R1VHM1Nxd09Kd2VFSm8xYWNtRjBpXzJmUzRaTEFRQ2FUWEs2YWJvOWV2UHF3bEY4NDhldXNNWTdyZmlZbW5rNzJVT1pwQl9TVE1aeVptYmVyNWV4VUZvd0xlaXdQcmlaeDVaZ2FxTWhPRFBMVkJ3N2xrRG9raXVJLThZZw?oc=5"
+      }
+    ],
+    "summary": "RBI Survey of 26 Banks and NBFCs Finds Widespread AI Use and AI-Enabled Attack Attempts The Policy Edge",
+    "importance": 33,
+    "developing": true,
+    "wordCount": 18,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-trade-setup-for-dec-31-bears-tighten-grip-as-nifty-slips-bel-b99cc08fac48",
+    "headline": "Trade Setup For Dec 31: Bears Tighten Grip As Nifty Slips Below 25,200; Can Bulls Defend Crucial Support? - NDTV Profit",
+    "subheadline": "Trade Setup For Dec 31: Bears Tighten Grip As Nifty Slips Below 25,200; Can Bulls Defend Crucial Support?",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T17:53:05.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTW5KNWJLQ3BvaFA2WS13dmZ3d25IMnNvV3hScHpqWGRCYUJMUXlqbTY0UVJQdTExdnNOVVJzNUdCMklSVUR3OWVFZFU0LXljbWl4Q3ZXRExNRmM3UHc2TDBKS3Q0ZUlici04OVhJTkRnZ0xITzU1cURfMTFZX0F3LVFPc2NGWjZHX3BPLXl1dlZuZ1N4elFreUgyeU9ReEdvNXJPVnJ1ZFVWbV9fZzVIbG8xMWs0UGp3d1VCMDhSanAyVjFqcTF0ZHhpRlQ4bUNRNEE0UDk5dmdUU1BQQVM40gHnAUFVX3lxTE1CM1pPZDF4VTREUTBObUtWZkx0TGI4UWlDSHJuRWVyUEduWThsS2dyNlMyVWdYZmJjbUkzYV9ZNWxqYUpiQVNmTnNzbWNSN0RMZkVuc1dnSUpfRFJmTGJaVUtmcG9vVWJpOGFlbFFmUzZTcElPelRWMlkybTNVOXJBSTUxelQyaWNJdTR2N0pnUExJS0FjMFdVcjMxRWdkUGduMmZhTjlBN1FucmszNFphZHh6WkxQYW9wTUYxV3hYRlpCU0RwSjFGeENQY2lXeVpNQzBRS0hhZkZBUmVYLThrVVNKZXJ0Yw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTW5KNWJLQ3BvaFA2WS13dmZ3d25IMnNvV3hScHpqWGRCYUJMUXlqbTY0UVJQdTExdnNOVVJzNUdCMklSVUR3OWVFZFU0LXljbWl4Q3ZXRExNRmM3UHc2TDBKS3Q0ZUlici04OVhJTkRnZ0xITzU1cURfMTFZX0F3LVFPc2NGWjZHX3BPLXl1dlZuZ1N4elFreUgyeU9ReEdvNXJPVnJ1ZFVWbV9fZzVIbG8xMWs0UGp3d1VCMDhSanAyVjFqcTF0ZHhpRlQ4bUNRNEE0UDk5dmdUU1BQQVM40gHnAUFVX3lxTE1CM1pPZDF4VTREUTBObUtWZkx0TGI4UWlDSHJuRWVyUEduWThsS2dyNlMyVWdYZmJjbUkzYV9ZNWxqYUpiQVNmTnNzbWNSN0RMZkVuc1dnSUpfRFJmTGJaVUtmcG9vVWJpOGFlbFFmUzZTcElPelRWMlkybTNVOXJBSTUxelQyaWNJdTR2N0pnUExJS0FjMFdVcjMxRWdkUGduMmZhTjlBN1FucmszNFphZHh6WkxQYW9wTUYxV3hYRlpCU0RwSjFGeENQY2lXeVpNQzBRS0hhZkZBUmVYLThrVVNKZXJ0Yw?oc=5"
+      }
+    ],
+    "summary": "Trade Setup For Dec 31: Bears Tighten Grip As Nifty Slips Below 25,200; Can Bulls Defend Crucial Support? NDTV Profit",
+    "importance": 33,
+    "developing": true,
+    "wordCount": 20,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-ai-may-replace-up-to-20-lakh-indian-tech-jobs-but-generate-4-bef2a4acbdf6",
+    "headline": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031 - The Times of India",
+    "subheadline": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031 The Times of India",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T17:39:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India AI",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbVpqWlZHeVpmT3hKSU1oN1JfVWd5SFE5MVEyNDV4a3AtbVk0dHRqVzRndmJwbGpwcHlKVEpfZm5rOUN4VVNYR2xjMWkxVUpzRW9wMk1Jem40bnNnZUlnQm0wbDRrelBESFR0YVhHYU1ERWNTa1RRYXVLbWlwUGUzN1ljcjZVRzZRTVdrYVkwNmJHOG1RUmpjS1ZiaHBlMWhBb3ZPODMyemdtSEFHSmRkN0JFT1J6VWIzN2RqcU9xWEliV29EdzJzYjRiVnBJRFp2RXItcmZ5WmNjZWFQeE9xUmpQWC1vdnpLdmxxTmlUZ3E5RnUzODVIOG1wcjgtR0ZZSVhkWTJXbDRQQdIBjwJBVV95cUxOR1I3UHhQZkVVNEZpVXhDQ0JtVHpQb1N3SzJzbkNkN3Z5Q202b3ltUjB2Y05oSFZoQmhsd3ZlWVNraTBTMU1JS2ZzMGxQd0F5ZmxSeTVKeVNjQkNUaXpnSWNrcHBjRmhZUUNjbTlfZ0tiYlVwTlpEUm12MTRPS2pmMkFXMVVqN2lkZ29KTEpNaWd0aTg2YXdhbmlhcWtNWERrVWY2bXNlVUF0RWczbTVqT3BvRDQ0UklQcWwwWDBva0ZIRXYtVm5yWkVja1YyMzN4NUNHaWtkSmd1YlZ2aWJ0WW1uTF9UdC1Mb3pZMGJaUFFJX1VtekRSbVh0S1U3RE0tVUFwUXpEckpRdGN5NTY0?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India AI",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbVpqWlZHeVpmT3hKSU1oN1JfVWd5SFE5MVEyNDV4a3AtbVk0dHRqVzRndmJwbGpwcHlKVEpfZm5rOUN4VVNYR2xjMWkxVUpzRW9wMk1Jem40bnNnZUlnQm0wbDRrelBESFR0YVhHYU1ERWNTa1RRYXVLbWlwUGUzN1ljcjZVRzZRTVdrYVkwNmJHOG1RUmpjS1ZiaHBlMWhBb3ZPODMyemdtSEFHSmRkN0JFT1J6VWIzN2RqcU9xWEliV29EdzJzYjRiVnBJRFp2RXItcmZ5WmNjZWFQeE9xUmpQWC1vdnpLdmxxTmlUZ3E5RnUzODVIOG1wcjgtR0ZZSVhkWTJXbDRQQdIBjwJBVV95cUxOR1I3UHhQZkVVNEZpVXhDQ0JtVHpQb1N3SzJzbkNkN3Z5Q202b3ltUjB2Y05oSFZoQmhsd3ZlWVNraTBTMU1JS2ZzMGxQd0F5ZmxSeTVKeVNjQkNUaXpnSWNrcHBjRmhZUUNjbTlfZ0tiYlVwTlpEUm12MTRPS2pmMkFXMVVqN2lkZ29KTEpNaWd0aTg2YXdhbmlhcWtNWERrVWY2bXNlVUF0RWczbTVqT3BvRDQ0UklQcWwwWDBva0ZIRXYtVm5yWkVja1YyMzN4NUNHaWtkSmd1YlZ2aWJ0WW1uTF9UdC1Mb3pZMGJaUFFJX1VtekRSbVh0S1U3RE0tVUFwUXpEckpRdGN5NTY0?oc=5"
+      }
+    ],
+    "summary": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031 The Times of India",
+    "importance": 32,
+    "developing": true,
+    "wordCount": 22,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-meta-drops-appeal-against-25-million-fine-for-italy-election-31f2e6c99a18",
+    "headline": "Meta drops appeal against €25 million fine for Italy election data collection - Reuters",
+    "subheadline": "Meta drops appeal against €25 million fine for Italy election data collection Reuters",
+    "category": "technology",
+    "tags": [
+      "technology"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T17:22:54.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters Technology (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Reuters Technology (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHE5Si0xWjM5SnJpNWpMT2YyX1lHVjZRbFhoVkI1X2JpeHAzVThmYWo2R3lRcnAzNU5nak9NMnhwYmZYZTI3UGNIZXIxT01OcVItYVcyOFp4bmZjREtsb2NpZ3B3MHdlSS1jV0ZpWjdlb1dwaUtyX3ExUW0zd0dfbFRhRDVCamk5ODVXcFE0cTJpSWlQWmhmN2NCY1d1S3JkaDBiWC1wa055dXI2dk5Xb3lhR016Y2NBWVBZ?oc=5"
+      }
+    ],
+    "summary": "Meta drops appeal against €25 million fine for Italy election data collection Reuters",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 13,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-rbi-asks-banks-to-simulate-over-two-dozen-cyberattacks-fraud-d1e4359272cb",
+    "headline": "RBI asks banks to simulate over two dozen cyberattacks, fraud scenarios amid rising AI threats: Report - The Times of India",
+    "subheadline": "RBI asks banks to simulate over two dozen cyberattacks, fraud scenarios amid rising AI threats: Report The Times of India",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T17:09:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdDVoOTNGVFY5ZVJsYVFUTFd6Ui1NWnBZeWVIMHp3LWFmQXhTR0ZYWWtUdzg2MDFDeXdmOWpVUXNRTmNrdFZxTmMzcGNGQmViRmszX1dZU19mVnVvOVVZVVJhcTMxY2YzQXZtSjZMSVZ2Z2xtOHNGeG5QbUhaX25TSjNkUUtxelp5SEF6ZzFEcmVPTllYcVRPZzJqY25oX3pxdkhXMmZhZ3lvQ053RmNBZTRZOEllSG5CR3RWVmFnV3N4OFdxcnM5QjBoeDJTUGd3eEk3QzZlOWtIV3k3cXJ0dG5uMDFVLXdta1FTQkNOb0FrNy1JTVlzX2RFYTdKcG9GT2NLLTJUVnFaNHhfZU9CMy1iQmc?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPdDVoOTNGVFY5ZVJsYVFUTFd6Ui1NWnBZeWVIMHp3LWFmQXhTR0ZYWWtUdzg2MDFDeXdmOWpVUXNRTmNrdFZxTmMzcGNGQmViRmszX1dZU19mVnVvOVVZVVJhcTMxY2YzQXZtSjZMSVZ2Z2xtOHNGeG5QbUhaX25TSjNkUUtxelp5SEF6ZzFEcmVPTllYcVRPZzJqY25oX3pxdkhXMmZhZ3lvQ053RmNBZTRZOEllSG5CR3RWVmFnV3N4OFdxcnM5QjBoeDJTUGd3eEk3QzZlOWtIV3k3cXJ0dG5uMDFVLXdta1FTQkNOb0FrNy1JTVlzX2RFYTdKcG9GT2NLLTJUVnFaNHhfZU9CMy1iQmc?oc=5"
+      }
+    ],
+    "summary": "RBI asks banks to simulate over two dozen cyberattacks, fraud scenarios amid rising AI threats: Report The Times of India",
+    "importance": 35,
+    "developing": true,
+    "wordCount": 20,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
     "slug": "2026-12-30-ladybird-is-now-available-for-windows-b0b7249c7416",
@@ -127,6 +420,33 @@
     "importance": 34,
     "developing": true,
     "wordCount": 30,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-snapchat-owner-settles-child-privacy-lawsuit-for-up-to-500m--d41837ceaf51",
+    "headline": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+    "subheadline": "The funds may be used for crisis and suicide lifelines, youth mental health programs, and youth-focused initiatives Snap agreed on Wednesday to pay up to $500m to settle a lawsuit ",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T16:26:17.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Guardian Business",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement"
+    },
+    "sources": [
+      {
+        "name": "Guardian Business",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement"
+      }
+    ],
+    "summary": "The funds may be used for crisis and suicide lifelines, youth mental health programs, and youth-focused initiatives Snap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that claimed the social media company violated child privacy laws and was designed to be addictive for young users. Snap, which owns Snapchat , will also add safety features and make changes to its popular video messaging app. The agreement forces Snap to pay an initial $350m over eight years to the states and territories involved in the settlement, along with an additional $150m if other states suing the company decide to join in the deal. The funds may be used for crisis and suicide li",
+    "importance": 34,
+    "developing": true,
+    "wordCount": 121,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
