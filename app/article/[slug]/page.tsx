@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getArticle, getIndex, getArticle as loadArticle } from "@/lib/content";
+import { getArticle, getIndex, getArticle as loadArticle, assetSrc } from "@/lib/content";
 import { categoryName } from "@/lib/format";
 import CategoryArt from "@/components/CategoryArt";
 import ShareRow from "@/components/ShareRow";
@@ -87,8 +87,18 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             {" "}| {Math.max(1, Math.round(article.wordCount / 220))} min read
           </div>
         </header>
-        <CategoryArt category={article.category} title={article.headline} seed={article.slug.length} tall />
-        <p className="credit">Illustrative category artwork for visual context; this is not a documentary photograph of the reported event.</p>
+        {article.image ? (
+          <figure className="hero-figure">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={assetSrc(article.image.src)} alt={article.image.alt} width={article.image.width} height={article.image.height} />
+            <figcaption className="credit">{article.image.credit} · illustrative artwork, not a documentary photograph of the reported event</figcaption>
+          </figure>
+        ) : (
+          <>
+            <CategoryArt category={article.category} title={article.headline} seed={article.slug.length} tall />
+            <p className="credit">Illustrative category artwork for visual context; this is not a documentary photograph of the reported event.</p>
+          </>
+        )}
         <ShareRow url={url} headline={article.headline} />
         {toc.length >= 3 && (
           <nav className="toc" aria-label="Table of contents">

@@ -1,37 +1,89 @@
 {
   "slug": "2026-12-30-rbi-nbfc-branch-closure-rules-notice-period-may-fall-from-3--75d05ee8f249",
-  "headline": "RBI NBFC Branch Closure Rules: Notice Period May Fall From 3 to 2 Months; 5 Key Changes Explained - NiftyTrader",
-  "subheadline": "RBI NBFC Branch Closure Rules: Notice Period May Fall From 3 to 2 Months; 5 Key Changes Explained NiftyTrader",
+  "headline": "RBI proposes easier branch closures for NBFCs, cuts customer notice to two months",
+  "subheadline": "The draft Second Amendment Directions let non-deposit-taking lenders notify customers by SMS or email alone; public comments are open until January 19, 2027.",
   "category": "finance",
   "tags": [
-    "finance"
+    "finance",
+    "rbi",
+    "nbfc",
+    "banking",
+    "regulation",
+    "india"
   ],
-  "author": "Daily Bugle Wire Desk",
+  "author": "Daily Bugle AI Desk",
   "publishedAt": "2026-12-30T04:20:19.000Z",
-  "updatedAt": null,
+  "updatedAt": "2026-12-30T05:20:00.000Z",
   "source": {
-    "name": "Google News India Markets",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHh1WlRuR2h0cDdEVThoOU1yQTFaWHF2Wm5EcUJDWlBnSU16b0Vlbk5xeXpFWmw4aG5WS2JReTlKLUdjcWpxZHlBQnlITjhIY19KS2pmcVFNSFgwc1VpakJSQktleld5cjZoZ195MlpzZ2dnOXNTLWtIcUhsT0g1SkVn?oc=5"
+    "name": "CNBC TV18",
+    "url": "https://www.cnbctv18.com/economy/rbi-proposes-shorter-notice-period-for-nbfc-branch-closures-sets-forex-disclosure-deadline-20062373.htm"
   },
   "sources": [
     {
-      "name": "Google News India Markets",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHh1WlRuR2h0cDdEVThoOU1yQTFaWHF2Wm5EcUJDWlBnSU16b0Vlbk5xeXpFWmw4aG5WS2JReTlKLUdjcWpxZHlBQnlITjhIY19KS2pmcVFNSFgwc1VpakJSQktleld5cjZoZ195MlpzZ2dnOXNTLWtIcUhsT0g1SkVn?oc=5"
+      "name": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/economy/rbi-proposes-shorter-notice-period-for-nbfc-branch-closures-sets-forex-disclosure-deadline-20062373.htm"
+    },
+    {
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/finance/news/rbi-proposes-easing-nbfc-branch-closure-norms-cuts-notice-to-two-months-126122901065_1.html"
+    },
+    {
+      "name": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-gives-nbfcs-more-flexibility-in-proposed-branch-closure-rules/articleshow/137142723.cms"
     }
   ],
-  "summary": "RBI NBFC Branch Closure Rules: Notice Period May Fall From 3 to 2 Months; 5 Key Changes Explained NiftyTrader",
-  "importance": 32,
+  "summary": "RBI's draft Second Amendment Directions cut the branch-closure notice period for NBFCs from three months to two, let non-deposit-taking lenders notify customers by SMS, email or a single newspaper notice, and require state-wise branch lists on websites. Comments are open until January 19, 2027.",
+  "importance": 52,
   "developing": true,
-  "wordCount": 19,
-  "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending.",
+  "wordCount": 366,
+  "editorialNote": "Full report drafted by the Daily Bugle AI desk and cross-checked against the sources listed below. All dates, figures and claims come from those reports; Daily Bugle has not yet received independent confirmation from the RBI. Editorial review pending.",
+  "image": {
+    "src": "/images/articles/2026-12-30-rbi-nbfc-branch-closure-rules-notice-period-may-fall-from-3--75d05ee8f249.jpg",
+    "alt": "Editorial illustration of a stately classical Indian bank building lit warmly at dusk among trees",
+    "credit": "AI-generated editorial illustration · Daily Bugle",
+    "width": 1344,
+    "height": 768
+  },
   "body": [
     {
       "type": "p",
-      "text": "RBI NBFC Branch Closure Rules: Notice Period May Fall From 3 to 2 Months; 5 Key Changes Explained NiftyTrader"
+      "text": "The Reserve Bank of India has proposed making it easier for non-banking financial companies to shut branches, cutting the notice they must give customers before a closure from three months to two. The proposal is part of the draft Reserve Bank of India (NBFCs' Branch Authorisation) Second Amendment Directions, 2026, released for public comments on December 29."
+    },
+    {
+      "type": "h2",
+      "text": "What the draft changes"
+    },
+    {
+      "type": "p",
+      "text": "Under the existing master directions, last updated in April 2026, an NBFC closing a branch or office must issue at least three months' public notice, published in one leading national newspaper and one leading local vernacular newspaper covering the branch's location. Deposit-taking entities must additionally inform the RBI's regional office, or the National Housing Bank, within seven days of publishing the advertisement."
+    },
+    {
+      "type": "p",
+      "text": "The draft keeps a two-month floor for customer notice but relaxes how that notice is delivered. NBFCs may write to customers directly through electronic channels such as SMS and email, send letters where mobile numbers or email addresses are unavailable, or fall back on a public notice in one leading national newspaper and one leading local vernacular newspaper."
+    },
+    {
+      "type": "p",
+      "text": "Non-deposit-taking NBFCs get the widest flexibility: they may use any one of the prescribed channels, either direct communication with customers or a newspaper advertisement, instead of the full set."
+    },
+    {
+      "type": "h2",
+      "text": "How customers will be told"
+    },
+    {
+      "type": "p",
+      "text": "Whichever channel is used, the notice must set out the arrangements made to keep servicing customers after the branch shuts. The draft also asks NBFCs to publish and maintain an updated state-wise list of operational branches and offices on their websites, notify closures through their official websites and mobile applications, and display the information at the branch concerned."
+    },
+    {
+      "type": "h2",
+      "text": "What happens next"
+    },
+    {
+      "type": "p",
+      "text": "The RBI has invited public comments on the proposed amendments until January 19, 2027. In a separate circular issued alongside the draft, authorised foreign exchange service providers must disclose transaction-related information and grievance redressal arrangements on their websites by January 15, 2027, covering charges for each transaction type and an escalation matrix for complaints."
     },
     {
       "type": "note",
-      "text": "This is a wire brief generated from the source below, not a full Daily Bugle report. Nothing here is independently verified by our desk yet."
+      "text": "This is a full Daily Bugle report drafted by the AI desk from the sources listed below. Dates, figures and claims are drawn from those reports and have not yet been independently confirmed with the RBI."
     }
   ],
   "updates": []

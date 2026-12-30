@@ -103,6 +103,7 @@ function writeIndex(articles) {
       tags: a.tags, author: a.author, publishedAt: a.publishedAt, updatedAt: a.updatedAt || null,
       source: a.source, sources: a.sources, summary: a.summary, importance: a.importance,
       developing: !!a.developing, wordCount: a.wordCount, editorialNote: a.editorialNote,
+      image: a.image || undefined,
     }));
   writeJson(path.join(CONTENT, "index.json"), metas);
   return metas;
@@ -135,6 +136,25 @@ function makeBrief(item, score) {
   };
 }
 
+async function fetchWithRetry(url, opts = {}, tries = 4) {
+  let lastErr;
+  for (let i = 0; i < tries; i++) {
+    try {
+      const res = await fetch(url, { ...opts, signal: AbortSignal.timeout(90000) });
+      if (res.status === 429 || res.status >= 500) {
+        lastErr = new Error(`upstream HTTP ${res.status}`);
+      } else {
+        return res;
+      }
+    } catch (e) {
+      lastErr = e;
+    }
+    const wait = Math.min(60000, 2000 * 2 ** i) + Math.floor(Math.random() * 1500);
+    if (i < tries - 1) await new Promise((r) => setTimeout(r, wait));
+  }
+  throw lastErr;
+}
+
 async function geminiArticle(item) {
   const prompt = [
     "You are the automated editorial desk of DAILY BUGLE, a professional newspaper.",
@@ -150,14 +170,13 @@ async function geminiArticle(item) {
     "TITLE: " + item.title,
     "TEXT: " + (item.content || item.summary),
   ].join("\n");
-  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`, {
+  const res = await fetchWithRetry(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       contents: [{ parts: [{ text: prompt }] }],
       generationConfig: { responseMimeType: "application/json", temperature: 0.4, maxOutputTokens: 4096 },
     }),
-    signal: AbortSignal.timeout(60000),
   });
   if (!res.ok) throw new Error(`Gemini HTTP ${res.status}`);
   const data = await res.json();

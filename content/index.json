@@ -28,30 +28,50 @@
   },
   {
     "slug": "2026-12-30-rbi-nbfc-branch-closure-rules-notice-period-may-fall-from-3--75d05ee8f249",
-    "headline": "RBI NBFC Branch Closure Rules: Notice Period May Fall From 3 to 2 Months; 5 Key Changes Explained - NiftyTrader",
-    "subheadline": "RBI NBFC Branch Closure Rules: Notice Period May Fall From 3 to 2 Months; 5 Key Changes Explained NiftyTrader",
+    "headline": "RBI proposes easier branch closures for NBFCs, cuts customer notice to two months",
+    "subheadline": "The draft Second Amendment Directions let non-deposit-taking lenders notify customers by SMS or email alone; public comments are open until January 19, 2027.",
     "category": "finance",
     "tags": [
-      "finance"
+      "finance",
+      "rbi",
+      "nbfc",
+      "banking",
+      "regulation",
+      "india"
     ],
-    "author": "Daily Bugle Wire Desk",
+    "author": "Daily Bugle AI Desk",
     "publishedAt": "2026-12-30T04:20:19.000Z",
-    "updatedAt": null,
+    "updatedAt": "2026-12-30T05:20:00.000Z",
     "source": {
-      "name": "Google News India Markets",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHh1WlRuR2h0cDdEVThoOU1yQTFaWHF2Wm5EcUJDWlBnSU16b0Vlbk5xeXpFWmw4aG5WS2JReTlKLUdjcWpxZHlBQnlITjhIY19KS2pmcVFNSFgwc1VpakJSQktleld5cjZoZ195MlpzZ2dnOXNTLWtIcUhsT0g1SkVn?oc=5"
+      "name": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/economy/rbi-proposes-shorter-notice-period-for-nbfc-branch-closures-sets-forex-disclosure-deadline-20062373.htm"
     },
     "sources": [
       {
-        "name": "Google News India Markets",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHh1WlRuR2h0cDdEVThoOU1yQTFaWHF2Wm5EcUJDWlBnSU16b0Vlbk5xeXpFWmw4aG5WS2JReTlKLUdjcWpxZHlBQnlITjhIY19KS2pmcVFNSFgwc1VpakJSQktleld5cjZoZ195MlpzZ2dnOXNTLWtIcUhsT0g1SkVn?oc=5"
+        "name": "CNBC TV18",
+        "url": "https://www.cnbctv18.com/economy/rbi-proposes-shorter-notice-period-for-nbfc-branch-closures-sets-forex-disclosure-deadline-20062373.htm"
+      },
+      {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/finance/news/rbi-proposes-easing-nbfc-branch-closure-norms-cuts-notice-to-two-months-126122901065_1.html"
+      },
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-gives-nbfcs-more-flexibility-in-proposed-branch-closure-rules/articleshow/137142723.cms"
       }
     ],
-    "summary": "RBI NBFC Branch Closure Rules: Notice Period May Fall From 3 to 2 Months; 5 Key Changes Explained NiftyTrader",
-    "importance": 32,
+    "summary": "RBI's draft Second Amendment Directions cut the branch-closure notice period for NBFCs from three months to two, let non-deposit-taking lenders notify customers by SMS, email or a single newspaper notice, and require state-wise branch lists on websites. Comments are open until January 19, 2027.",
+    "importance": 52,
     "developing": true,
-    "wordCount": 19,
-    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+    "wordCount": 366,
+    "editorialNote": "Full report drafted by the Daily Bugle AI desk and cross-checked against the sources listed below. All dates, figures and claims come from those reports; Daily Bugle has not yet received independent confirmation from the RBI. Editorial review pending.",
+    "image": {
+      "src": "/images/articles/2026-12-30-rbi-nbfc-branch-closure-rules-notice-period-may-fall-from-3--75d05ee8f249.jpg",
+      "alt": "Editorial illustration of a stately classical Indian bank building lit warmly at dusk among trees",
+      "credit": "AI-generated editorial illustration · Daily Bugle",
+      "width": 1344,
+      "height": 768
+    }
   },
   {
     "slug": "2026-12-30-sensex-nifty-today-gift-nifty-up-66-points-can-cheaper-crude-a0fc05e3195a",

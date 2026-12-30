@@ -32,6 +32,7 @@ export type ArticleMeta = {
   developing: boolean;
   wordCount: number;
   editorialNote: string;
+  image?: { src: string; alt: string; credit: string; width: number; height: number };
 };
 
 export type Article = ArticleMeta & {
@@ -128,4 +129,23 @@ export function formatWhen(iso: string | null): string {
 export function getLatestLog(): RunLog | null {
   const logs = getLogs();
   return logs.length ? logs[0] : null;
+}
+
+/** Prefix a site-relative asset path with the GitHub Pages base path. */
+export function assetSrc(src: string): string {
+  const bp = process.env.NEXT_PUBLIC_BASE_PATH || "";
+  return `${bp}${src}`;
+}
+
+/** Banner artwork for a category page, if a generated banner exists for it. */
+export function categoryBanner(category: string) {
+  const file = path.join(process.cwd(), "public", "images", "banners", `${category}.jpg`);
+  if (!fs.existsSync(file)) return null;
+  return {
+    src: `/images/banners/${category}.jpg`,
+    alt: `Editorial banner artwork for the ${category} news desk`,
+    credit: "AI-generated editorial illustration · Daily Bugle",
+    width: 1344,
+    height: 768,
+  };
 }

@@ -12,6 +12,14 @@ automated newsroom pipeline, with a focus on India and global markets.
 
 ---
 
+## What's new in this edition (Dec 30, 2026)
+
+- **Full-length feature articles** with headlines, subheads, sectioned bodies and editorial notes, written by the Fo AI desk and cross-checked against the sources below each story.
+- **Original editorial artwork** for every major story: AI-generated hero images, per-category banner art, alt text, credits, and quality validation before anything publishes (real dimensions, size caps, defect scans, no baked-in text).
+- **Upgraded site**: featured-story hero layout, story images on every card and article page, category banners, rebalanced visual hierarchy, and a cleaner mobile reading experience.
+- **Resilient pipeline**: automatic retries with exponential backoff for AI API errors and rate limits, a 2-hour full newsroom run, and a 20-minute breaking-news scanner, still 24/7.
+- **New tooling**: `scripts/edition.mjs` (full AI editions), `scripts/imagegen.mjs` (article artwork), `scripts/audit-images.mjs` (image quality gate), `scripts/rebuild-index.mjs` (safe index rebuild).
+
 ## What this is
 
 DAILY BUGLE is an automated digital newspaper. A pipeline is scheduled every two hours

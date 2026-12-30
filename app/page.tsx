@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { getIndex } from "@/lib/content";
 import { formatWhen, categoryName } from "@/lib/format";
-import CategoryArt from "@/components/CategoryArt";
 import MarketStrip from "@/components/MarketStrip";
+import StoryVisual from "@/components/StoryVisual";
 
 function when(iso: string) { return formatWhen(iso); }
 
@@ -48,9 +48,7 @@ export default function Home() {
           <SectionHead title="Main Headlines" href="/" />
           <div className="grid-lead">
             <article className="lead-story">
-              <Link href={`/article/${featured.slug}/`}>
-                <CategoryArt category={featured.category} title={featured.headline} seed={featured.slug.length} tall />
-              </Link>
+              <StoryVisual slug={featured.slug} headline={featured.headline} category={featured.category} image={(featured as { image?: never }).image} tall eager />
               <p className="kicker">{featured.developing ? "Developing story · " : ""}{categoryName(featured.category)}</p>
               <h3 className="hl hl-lg">
                 <Link href={`/article/${featured.slug}/`}>{featured.headline}</Link>
@@ -63,6 +61,7 @@ export default function Home() {
             <div className="stack">
               {supporters.map((s) => (
                 <article key={s.slug}>
+                  <StoryVisual slug={s.slug} headline={s.headline} category={s.category} image={(s as { image?: never }).image} />
                   <p className="kicker">{categoryName(s.category)}</p>
                   <h3 className="hl hl-md"><Link href={`/article/${s.slug}/`}>{s.headline}</Link></h3>
                   <p className="dek">{s.subheadline}</p>
@@ -92,6 +91,7 @@ export default function Home() {
           <div className="grid-3">
             {ai.map((a) => (
               <article key={a.slug}>
+                <StoryVisual slug={a.slug} headline={a.headline} category={a.category} image={(a as { image?: never }).image} />
                 <p className="kicker">{categoryName(a.category)}</p>
                 <h3 className="hl hl-sm"><Link href={`/article/${a.slug}/`}>{a.headline}</Link></h3>
                 <p className="dek">{a.subheadline}</p>
@@ -106,6 +106,7 @@ export default function Home() {
           <div className="grid-3">
             {fin.map((a) => (
               <article key={a.slug}>
+                <StoryVisual slug={a.slug} headline={a.headline} category={a.category} image={(a as { image?: never }).image} />
                 <p className="kicker">{categoryName(a.category)}</p>
                 <h3 className="hl hl-sm"><Link href={`/article/${a.slug}/`}>{a.headline}</Link></h3>
                 <p className="dek">{a.subheadline}</p>
@@ -116,10 +117,11 @@ export default function Home() {
         </section>
 
         <section className="section">
-          <SectionHead title="Business &amp; Technology" href="/category/business/" />
+          <SectionHead title="Business & Technology" href="/category/business/" />
           <div className="grid-3">
             {biz.map((a) => (
               <article key={a.slug}>
+                <StoryVisual slug={a.slug} headline={a.headline} category={a.category} image={(a as { image?: never }).image} />
                 <p className="kicker">{categoryName(a.category)}</p>
                 <h3 className="hl hl-sm"><Link href={`/article/${a.slug}/`}>{a.headline}</Link></h3>
                 <p className="dek">{a.subheadline}</p>

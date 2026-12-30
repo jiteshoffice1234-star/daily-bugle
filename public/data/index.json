@@ -27,6 +27,107 @@
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
+    "slug": "2026-12-30-rbi-nbfc-branch-closure-rules-notice-period-may-fall-from-3--75d05ee8f249",
+    "headline": "RBI proposes easier branch closures for NBFCs, cuts customer notice to two months",
+    "subheadline": "The draft Second Amendment Directions let non-deposit-taking lenders notify customers by SMS or email alone; public comments are open until January 19, 2027.",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "rbi",
+      "nbfc",
+      "banking",
+      "regulation",
+      "india"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T04:20:19.000Z",
+    "updatedAt": "2026-12-30T05:20:00.000Z",
+    "source": {
+      "name": "CNBC TV18",
+      "url": "https://www.cnbctv18.com/economy/rbi-proposes-shorter-notice-period-for-nbfc-branch-closures-sets-forex-disclosure-deadline-20062373.htm"
+    },
+    "sources": [
+      {
+        "name": "CNBC TV18",
+        "url": "https://www.cnbctv18.com/economy/rbi-proposes-shorter-notice-period-for-nbfc-branch-closures-sets-forex-disclosure-deadline-20062373.htm"
+      },
+      {
+        "name": "Business Standard",
+        "url": "https://www.business-standard.com/finance/news/rbi-proposes-easing-nbfc-branch-closure-norms-cuts-notice-to-two-months-126122901065_1.html"
+      },
+      {
+        "name": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-gives-nbfcs-more-flexibility-in-proposed-branch-closure-rules/articleshow/137142723.cms"
+      }
+    ],
+    "summary": "RBI's draft Second Amendment Directions cut the branch-closure notice period for NBFCs from three months to two, let non-deposit-taking lenders notify customers by SMS, email or a single newspaper notice, and require state-wise branch lists on websites. Comments are open until January 19, 2027.",
+    "importance": 52,
+    "developing": true,
+    "wordCount": 366,
+    "editorialNote": "Full report drafted by the Daily Bugle AI desk and cross-checked against the sources listed below. All dates, figures and claims come from those reports; Daily Bugle has not yet received independent confirmation from the RBI. Editorial review pending.",
+    "image": {
+      "src": "/images/articles/2026-12-30-rbi-nbfc-branch-closure-rules-notice-period-may-fall-from-3--75d05ee8f249.jpg",
+      "alt": "Editorial illustration of a stately classical Indian bank building lit warmly at dusk among trees",
+      "credit": "AI-generated editorial illustration · Daily Bugle",
+      "width": 1344,
+      "height": 768
+    }
+  },
+  {
+    "slug": "2026-12-30-sensex-nifty-today-gift-nifty-up-66-points-can-cheaper-crude-a0fc05e3195a",
+    "headline": "Sensex, Nifty Today: GIFT Nifty Up 66 Points, Can Cheaper Crude and Foreign Buying Help Markets Bounce Back? - NiftyTrader",
+    "subheadline": "Sensex, Nifty Today: GIFT Nifty Up 66 Points, Can Cheaper Crude and Foreign Buying Help Markets Bounce Back?",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T04:02:15.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81OURUQlRVQmxScUQ4VW1iMTJZTzlRSkFXWVYyellmbUhvOGlHT20xNHJYUWhzaFdKSW4zVUxjVzRCSVlyMkwyNkJzMFBJWExYR1FQUUh1bjZMejlXYzVaUzNkaUlhRUFpSV83RE1RQ3Q5LWpMdnZ3?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81OURUQlRVQmxScUQ4VW1iMTJZTzlRSkFXWVYyellmbUhvOGlHT20xNHJYUWhzaFdKSW4zVUxjVzRCSVlyMkwyNkJzMFBJWExYR1FQUUh1bjZMejlXYzVaUzNkaUlhRUFpSV83RE1RQ3Q5LWpMdnZ3?oc=5"
+      }
+    ],
+    "summary": "Sensex, Nifty Today: GIFT Nifty Up 66 Points, Can Cheaper Crude and Foreign Buying Help Markets Bounce Back? NiftyTrader",
+    "importance": 32,
+    "developing": true,
+    "wordCount": 19,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-nifty-pharma-gains-30-76-fmcg-falls-10-53-in-2026-hdfc-sky-b4796cdac25f",
+    "headline": "Nifty Pharma Gains 30.76%, FMCG Falls 10.53% in 2026 - HDFC Sky",
+    "subheadline": "Nifty Pharma Gains 30.76%, FMCG Falls 10.53% in 2026 HDFC Sky",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T03:57:17.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGxLSk1tQlk0OXkyLW9pSzJhejB2ejlxS1hiMXItc2thRnlZVy1ZcWpNWnJKN3BGdEFaQURfLTdRd0VCNmd5TDJmVHpXWTE4R1FiRWtFUUxxa1NsREVTdnU2Rm9IdW5VUzlQMTJtcllsNUxDZGgybVJPYWczM012U3F6Szg2R2xlTks1dG1RSkE1V2dr?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGxLSk1tQlk0OXkyLW9pSzJhejB2ejlxS1hiMXItc2thRnlZVy1ZcWpNWnJKN3BGdEFaQURfLTdRd0VCNmd5TDJmVHpXWTE4R1FiRWtFUUxxa1NsREVTdnU2Rm9IdW5VUzlQMTJtcllsNUxDZGgybVJPYWczM012U3F6Szg2R2xlTks1dG1RSkE1V2dr?oc=5"
+      }
+    ],
+    "summary": "Nifty Pharma Gains 30.76%, FMCG Falls 10.53% in 2026 HDFC Sky",
+    "importance": 32,
+    "developing": true,
+    "wordCount": 11,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
     "slug": "2026-12-30-stock-market-today-sensex-jumps-over-700-points-nifty-50-abo-5c8ad6c590cd",
     "headline": "Stock Market Today: Sensex Jumps Over 700 Points, Nifty 50 Above 25,400; IT, Banks Lead; Bajaj Finserv, IndiGo Top Gainers - NDTV Profit",
     "subheadline": "Stock Market Today: Sensex Jumps Over 700 Points, Nifty 50 Above 25,400; IT, Banks Lead; Bajaj Finserv, IndiGo Top Gainers NDTV Profit",
@@ -186,6 +287,33 @@
     "importance": 35,
     "developing": true,
     "wordCount": 13,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-pre-market-30-december-2026-gift-nifty-signals-positive-star-76bf42eef3bd",
+    "headline": "Pre-Market 30 December 2026: GIFT Nifty Signals Positive Start as Traders Track Crude Oil and Global Cues - Kotak Neo",
+    "subheadline": "Pre-Market 30 December 2026: GIFT Nifty Signals Positive Start as Traders Track Crude Oil and Global Cues Kotak Neo",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T02:40:37.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUDdnLUxBNlluZmQ3SzFxM0JYWjlISTl6a1JNdDNXTjJYZGpjdWZ3LTdJMmtGdklUTnhrc3VLRG9QMW9sTDVFTUxBZUJCLVRYOWdoNVZWbXllaXYtVWwxT0VUNzM0QXpkTVJ0OVNMcjAxSzZObUdxcUZlckRfZkwzaVljdUMxMnM5c2w0aHYzX0paUENVVXAzQ2NIaGpUWjh2VS1TajdzbDc1SkNqcHlqdTNoYnNSa084YXV4QXhKX0Y4YnNsZmtFTVJzMDlXM3ZySWJ0cER3d3VGd0lObkw3NQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUDdnLUxBNlluZmQ3SzFxM0JYWjlISTl6a1JNdDNXTjJYZGpjdWZ3LTdJMmtGdklUTnhrc3VLRG9QMW9sTDVFTUxBZUJCLVRYOWdoNVZWbXllaXYtVWwxT0VUNzM0QXpkTVJ0OVNMcjAxSzZObUdxcUZlckRfZkwzaVljdUMxMnM5c2w0aHYzX0paUENVVXAzQ2NIaGpUWjh2VS1TajdzbDc1SkNqcHlqdTNoYnNSa084YXV4QXhKX0Y4YnNsZmtFTVJzMDlXM3ZySWJ0cER3d3VGd0lObkw3NQ?oc=5"
+      }
+    ],
+    "summary": "Pre-Market 30 December 2026: GIFT Nifty Signals Positive Start as Traders Track Crude Oil and Global Cues Kotak Neo",
+    "importance": 30,
+    "developing": true,
+    "wordCount": 19,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
