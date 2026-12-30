@@ -1,0 +1,83 @@
+{
+ "slug": "2026-12-30-fed-minutes-almost-all-officials-see-more-rate-hikes-9d7c2e51a4b8",
+ "headline": "Fed minutes: almost all officials see more rate hikes, and a few don't rule out bigger ones",
+ "subheadline": "The December 8-9 FOMC record shows a committee that raised rates to 4%-4.25% and worries inflation progress has stalled; markets barely flinched",
+ "category": "finance",
+ "tags": [
+  "finance",
+  "fed",
+  "fomc",
+  "rates",
+  "inflation",
+  "markets"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-30T19:40:00.000Z",
+ "updatedAt": null,
+ "source": {
+  "name": "JBizNews, Washington desk (Fed minutes, Dec 8-9 meeting)",
+  "url": "https://jbiznews.com/fed-minutes-more-rate-hikes-december-meeting/"
+ },
+ "sources": [
+  {
+   "name": "JBizNews - Fed Minutes: Almost All Officials See More Interest Rate Hikes Ahead",
+   "url": "https://jbiznews.com/fed-minutes-more-rate-hikes-december-meeting/"
+  },
+  {
+   "name": "investingLive - Fed minutes: Almost all participants see further rate hikes as appropriate",
+   "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/"
+  },
+  {
+   "name": "Reuters - Fed December meeting minutes show strong lean to more rate hikes",
+   "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+  },
+  {
+   "name": "Federal Reserve - FOMC minutes, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+  }
+ ],
+ "summary": "Minutes of the Fed's December 8-9 meeting show almost all officials judged further rate hikes likely appropriate after lifting the benchmark to 4%-4.25%, with a couple open to larger moves if inflation stays stuck; most said progress toward 2% has stalled.",
+ "importance": 92,
+ "developing": false,
+ "editorialNote": "Written by the Daily Bugle AI Desk from the Federal Reserve's Dec 8-9 FOMC minutes as reported by JBizNews (which links the Fed's own minutes page) and investingLive; the Reuters wire's coverage corroborates the hawkish consensus. Market-reaction details are from investingLive's snapshots taken about 15 minutes before and seven minutes after the release.",
+ "body": [
+  {
+   "t": "p",
+   "text": "Federal Reserve officials left December's policy meeting with an almost unanimous expectation that interest rates will need to rise further, according to the minutes of the December 8-9 Federal Open Market Committee session released at 2 p.m. in New York on Wednesday, just past midnight Thursday Indian time."
+  },
+  {
+   "t": "p",
+   "text": "All participants backed the December increase, which lifted the benchmark federal funds rate by a quarter point to a range of 4% to 4.25%. Under their baseline outlook for the economy, almost every member of the committee judged further increases would likely be appropriate, and a couple went further: they said hikes larger than 25 basis points could become appropriate if inflation fails to show convincing progress toward the Fed's 2% goal."
+  },
+  {
+   "t": "h2",
+   "text": "Progress on inflation has stalled"
+  },
+  {
+   "t": "p",
+   "text": "Most participants assessed that progress toward the 2% inflation goal had stalled, and several noted recent price pressures had become more widespread across sectors. Officials also flagged demand for the materials and equipment used to build data centers as a source of upward pressure on some prices. The Fed staff's inflation forecast, prepared for the meeting, was higher than the one prepared for October's session, while the outlook for growth was a little stronger."
+  },
+  {
+   "t": "p",
+   "text": "Policymakers saw considerable uncertainty about how much relief could come from lower energy prices and a moderation in AI investment. They also weighed downside risks: a reassessment of tech-sector prospects, financial market volatility and geopolitical developments. A few participants cautioned that a policy stance restrictive enough to force inflation back to 2% may come with softening labor market conditions, and several flagged cybersecurity incidents as a factor that could exacerbate downside risks."
+  },
+  {
+   "t": "h2",
+   "text": "Markets barely flinched"
+  },
+  {
+   "t": "p",
+   "text": "The initial reaction was notably muted. Within minutes of the release, US stocks extended their declines, with the Dow dipping back below the 50,000 level, but Treasury yields edged lower and the dollar was marginally weaker despite the hawkish tone. The market's verdict: much of the Fed's hawkishness was already priced in. Still, the record cements the year-end shift in expectations after a year in which the committee pivoted from easing to raising, and it sets a hard baseline for January."
+  },
+  {
+   "t": "p",
+   "text": "The minutes do not commit the Fed to anything. Officials said future decisions will depend on incoming data and the evolving balance of risks. The next FOMC meeting is scheduled for January 26-27."
+  }
+ ],
+ "image": {
+  "src": "/images/articles/2026-12-30-fed-minutes-almost-all-officials-see-more-rate-hikes-9d7c2e51a4b8.jpg",
+  "alt": "An illustration of a neoclassical central bank building at dusk with rising red chart lines and an ascending staircase",
+  "credit": "Daily Bugle AI Desk"
+ },
+ "wordCount": 388
+}

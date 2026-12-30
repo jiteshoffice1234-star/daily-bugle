@@ -1,5 +1,216 @@
 [
   {
+    "slug": "2026-12-30-fed-minutes-almost-all-officials-see-more-rate-hikes-9d7c2e51a4b8",
+    "headline": "Fed minutes: almost all officials see more rate hikes, and a few don't rule out bigger ones",
+    "subheadline": "The December 8-9 FOMC record shows a committee that raised rates to 4%-4.25% and worries inflation progress has stalled; markets barely flinched",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "fed",
+      "fomc",
+      "rates",
+      "inflation",
+      "markets"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T19:40:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "JBizNews, Washington desk (Fed minutes, Dec 8-9 meeting)",
+      "url": "https://jbiznews.com/fed-minutes-more-rate-hikes-december-meeting/"
+    },
+    "sources": [
+      {
+        "name": "JBizNews - Fed Minutes: Almost All Officials See More Interest Rate Hikes Ahead",
+        "url": "https://jbiznews.com/fed-minutes-more-rate-hikes-december-meeting/"
+      },
+      {
+        "name": "investingLive - Fed minutes: Almost all participants see further rate hikes as appropriate",
+        "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/"
+      },
+      {
+        "name": "Reuters - Fed December meeting minutes show strong lean to more rate hikes",
+        "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+      },
+      {
+        "name": "Federal Reserve - FOMC minutes, December 8-9, 2026",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+      }
+    ],
+    "summary": "Minutes of the Fed's December 8-9 meeting show almost all officials judged further rate hikes likely appropriate after lifting the benchmark to 4%-4.25%, with a couple open to larger moves if inflation stays stuck; most said progress toward 2% has stalled.",
+    "importance": 92,
+    "developing": false,
+    "wordCount": 388,
+    "editorialNote": "Written by the Daily Bugle AI Desk from the Federal Reserve's Dec 8-9 FOMC minutes as reported by JBizNews (which links the Fed's own minutes page) and investingLive; the Reuters wire's coverage corroborates the hawkish consensus. Market-reaction details are from investingLive's snapshots taken about 15 minutes before and seven minutes after the release.",
+    "image": {
+      "src": "/images/articles/2026-12-30-fed-minutes-almost-all-officials-see-more-rate-hikes-9d7c2e51a4b8.jpg",
+      "alt": "An illustration of a neoclassical central bank building at dusk with rising red chart lines and an ascending staircase",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
+    "slug": "2026-12-30-ladybird-is-now-available-for-windows-b0b7249c7416",
+    "headline": "Ladybird is now available for Windows",
+    "subheadline": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 98 # Comments: 15",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T16:50:14.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Hacker News Front Page",
+      "url": "https://ladybird.org/posts/windows-alpha/"
+    },
+    "sources": [
+      {
+        "name": "Hacker News Front Page",
+        "url": "https://ladybird.org/posts/windows-alpha/"
+      }
+    ],
+    "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 98 # Comments: 15",
+    "importance": 18,
+    "developing": true,
+    "wordCount": 11,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-how-llms-work-an-intuitive-and-visual-guide-067a916093b3",
+    "headline": "How LLMs work, an intuitive and visual guide",
+    "subheadline": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 18 # Comments: 1",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T16:38:29.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Hacker News Front Page",
+      "url": "https://www.jonathanlhuang.com/llms/"
+    },
+    "sources": [
+      {
+        "name": "Hacker News Front Page",
+        "url": "https://www.jonathanlhuang.com/llms/"
+      }
+    ],
+    "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 18 # Comments: 1",
+    "importance": 18,
+    "developing": true,
+    "wordCount": 11,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-blinkit-2026-wrap-noida-user-places-2-922-orders-biggest-bil-056984e08ef7",
+    "headline": "Blinkit 2026 Wrap: Noida user places 2,922 orders, biggest bill ₹3.86 lakh",
+    "subheadline": "Blinkit's annual data reveals quirky shopping habits, from a ₹1.54 lakh tip in Hyderabad and nearly 16 million litres of Diet Coke to 17.8 crore printouts ordered during the year.",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T16:28:25.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Business Standard Home",
+      "url": "https://www.business-standard.com/companies/news/blinkit-2026-wrap-noida-user-places-2-922-orders-biggest-bill-3-86-lakh-126123001307_1.html"
+    },
+    "sources": [
+      {
+        "name": "Business Standard Home",
+        "url": "https://www.business-standard.com/companies/news/blinkit-2026-wrap-noida-user-places-2-922-orders-biggest-bill-3-86-lakh-126123001307_1.html"
+      }
+    ],
+    "summary": "Blinkit's annual data reveals quirky shopping habits, from a ₹1.54 lakh tip in Hyderabad and nearly 16 million litres of Diet Coke to 17.8 crore printouts ordered during the year.",
+    "importance": 34,
+    "developing": true,
+    "wordCount": 30,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-supreme-court-s-defining-year-menstrual-rights-passive-eutha-fe20d6ca7ad7",
+    "headline": "Supreme Court's defining year: Menstrual rights, passive euthanasia, SIR & AI - The New Indian Express",
+    "subheadline": "Supreme Court's defining year: Menstrual rights, passive euthanasia, SIR & AI The New Indian Express",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T16:12:59.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India AI",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTHVPanRfdjlEWGNQX3lBOV9qRDlLeWthSVlCZTNYd1ZLampfa1dFZkZGWHYzRzBoNzVZU0QzblE4TDFFRzlmRi1rNHRXMWNrajQ4a3hHa1Q2VVFhTlBnVXUtemYxa0NEVVFjQkJzVnhfTTAxLXhtUTFqRlBSZjEzaWpoWUVEQzB6RjNPVXJLZEMxV3dlUmJvTHBrZkZGUzVUME1RZmtIMkEzQzdJblN0YWRPR25wQ010T0IzZDQ3QdIBzAFBVV95cUxPT2d1SFg3ZjQ3d05jSGhvT1JBMGZLaUR5ZVJ4UjZqVnpLVmJjOThkQmtBc1RxVW10dmQ2d19jYUhlTTZ5Q2tvU1Ewc3FjVnF4dy1pU1ZIbEh5RnlNT2UwSS1FX2FHa25LdXlweEFBeHpYOUttUXBqY19McWlqSENzQ0ZscDFMTTNvSTBWcW1TVVo1VGFPZmZEbWYxZl9SVDlaY0VEekJiMWVaeDRJV25tb3R6aVJfQnJLNWVjM1h0WnZFMUZWTjRtNVM2NXc?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India AI",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTHVPanRfdjlEWGNQX3lBOV9qRDlLeWthSVlCZTNYd1ZLampfa1dFZkZGWHYzRzBoNzVZU0QzblE4TDFFRzlmRi1rNHRXMWNrajQ4a3hHa1Q2VVFhTlBnVXUtemYxa0NEVVFjQkJzVnhfTTAxLXhtUTFqRlBSZjEzaWpoWUVEQzB6RjNPVXJLZEMxV3dlUmJvTHBrZkZGUzVUME1RZmtIMkEzQzdJblN0YWRPR25wQ010T0IzZDQ3QdIBzAFBVV95cUxPT2d1SFg3ZjQ3d05jSGhvT1JBMGZLaUR5ZVJ4UjZqVnpLVmJjOThkQmtBc1RxVW10dmQ2d19jYUhlTTZ5Q2tvU1Ewc3FjVnF4dy1pU1ZIbEh5RnlNT2UwSS1FX2FHa25LdXlweEFBeHpYOUttUXBqY19McWlqSENzQ0ZscDFMTTNvSTBWcW1TVVo1VGFPZmZEbWYxZl9SVDlaY0VEekJiMWVaeDRJV25tb3R6aVJfQnJLNWVjM1h0WnZFMUZWTjRtNVM2NXc?oc=5"
+      }
+    ],
+    "summary": "Supreme Court's defining year: Menstrual rights, passive euthanasia, SIR & AI The New Indian Express",
+    "importance": 32,
+    "developing": true,
+    "wordCount": 15,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-restaurant-bankruptcies-hit-record-high-in-2026-a1addab6e67b",
+    "headline": "Restaurant bankruptcies hit record high in 2026",
+    "subheadline": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T16:05:16.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+    },
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+      }
+    ],
+    "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+    "importance": 34,
+    "developing": true,
+    "wordCount": 15,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-top-three-group-borrower-defaults-could-push-banks-gnpa-rati-bb7029c3f3be",
+    "headline": "Top three group borrower defaults could push banks' GNPA ratio up 510 bps: RBI - bfsi.economictimes.indiatimes.com",
+    "subheadline": "Top three group borrower defaults could push banks' GNPA ratio up 510 bps: RBI bfsi.economictimes.indiatimes.com",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T15:52:56.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOa3lfV1BHdjBqcXpETFZzMnY1WlhZZGItWFFwbERPSmU2Nk9xNUV3eU90cmc5RXZzOWk3YUNCeWdPbUF3ejI1UHpOQUpYb2hLdTFSVUtsLXlVa0Q4OVpZLUFvbm92RnhIS1VQU1plR2k2d0R3V2FJVVh4Y1UxRkZyR2h0MlZoYk0td0J1LTRZdTdQYm5uajMxVjB1SC0zNUFJUHZYR19CWndKdHAycS1UUkt0MnRHaFRSeGROZFFNNHlBSi0zNUZOeEFDd2k0MmNzZFBzSWhWTWo1VFgxQ24wQ1BZY3ZCWHBlQnNqOEtLMjBOaV82UE10Nm9BeE9oejFZdjY0TXFmSTkzMVdfZmJ4M1JHOUdfNk16WXfSAdgBQVVfeXFMUE9vVDZjVnY0TlZkYWZwYUc0ZUxOaDVuUm1naXJhTnlmbUpFN3k0UW04bTFWR1NZZlFXMkJrOU85ZGczMkZfdXNfUEswXy1wQ2VwM2xpTG1XTDZfYnlyUGgtWXFoeHpmSEt6LWZpTVNoc3dyeWtWNlR1QTZiY2JqN3E5SFBhWTRoZ3RZeXlOTi1BaVNZWVRWRnFacjhTcmhMT2wzRjZNcEIxM1RWLUVoU0pXTjlzZ2dnLTg4NDFWYW12amNqVHJQSVA3QkdfU3FiNnRoQU5qQWFL?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOa3lfV1BHdjBqcXpETFZzMnY1WlhZZGItWFFwbERPSmU2Nk9xNUV3eU90cmc5RXZzOWk3YUNCeWdPbUF3ejI1UHpOQUpYb2hLdTFSVUtsLXlVa0Q4OVpZLUFvbm92RnhIS1VQU1plR2k2d0R3V2FJVVh4Y1UxRkZyR2h0MlZoYk0td0J1LTRZdTdQYm5uajMxVjB1SC0zNUFJUHZYR19CWndKdHAycS1UUkt0MnRHaFRSeGROZFFNNHlBSi0zNUZOeEFDd2k0MmNzZFBzSWhWTWo1VFgxQ24wQ1BZY3ZCWHBlQnNqOEtLMjBOaV82UE10Nm9BeE9oejFZdjY0TXFmSTkzMVdfZmJ4M1JHOUdfNk16WXfSAdgBQVVfeXFMUE9vVDZjVnY0TlZkYWZwYUc0ZUxOaDVuUm1naXJhTnlmbUpFN3k0UW04bTFWR1NZZlFXMkJrOU85ZGczMkZfdXNfUEswXy1wQ2VwM2xpTG1XTDZfYnlyUGgtWXFoeHpmSEt6LWZpTVNoc3dyeWtWNlR1QTZiY2JqN3E5SFBhWTRoZ3RZeXlOTi1BaVNZWVRWRnFacjhTcmhMT2wzRjZNcEIxM1RWLUVoU0pXTjlzZ2dnLTg4NDFWYW12amNqVHJQSVA3QkdfU3FiNnRoQU5qQWFL?oc=5"
+      }
+    ],
+    "summary": "Top three group borrower defaults could push banks' GNPA ratio up 510 bps: RBI bfsi.economictimes.indiatimes.com",
+    "importance": 38,
+    "developing": true,
+    "wordCount": 15,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
     "slug": "2026-12-30-reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims-8e2f45c7a6b1",
     "headline": "Reckitt to pay up to $425 million to settle over 15,000 US baby formula claims",
     "subheadline": "The British consumer group suspends a £500 million buyback to fund the settlement over its Mead Johnson Enfamil preterm formula, as Abbott's parallel litigation cost $670 million",
@@ -135,6 +346,114 @@
     }
   },
   {
+    "slug": "2026-12-30-banks-growing-reliance-on-mutual-fund-cds-raises-systemic-ri-0a0cfc9e1d44",
+    "headline": "Banks’ growing reliance on mutual fund CDs raises systemic risks: RBI - BusinessLine",
+    "subheadline": "Banks’ growing reliance on mutual fund CDs raises systemic risks: RBI BusinessLine",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T15:33:54.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTnpSQ21QNkNzWkhJWkxLQTJLY1hFa0d1RmxJYWc0VDF2YUp2OGszakI4NTN5b2ZWdjF2a3htUmJDbHlGRkhVU1N6S3RzMjh2MFQxTER1SHJTM3VFT0dFdS1hSjJBenFmbHQ3a0J6M3NiMEVhMFBpbHZBR09HNjRYVXgtbzVYUzVLZFR6S3NndV9GeVZ1X1NoT1FwNzN6ZkJLNzJVeC1DNkVFeUo5S1ZTa2pBMVMyRTRhYm5jalZ1WWptdjhSS1BIWHBPTkI3cFV0TGVJRFBKOF82UdIB4AFBVV95cUxPQzZSYmMzTGdYb1BwWEZXU1VpaGpmTzdGOWJwd29xS2hCRXE4UGNJWHVjWkNfNFVBSF8xWDNVYm5BSFJxWmFVd1B3X1RXUEdQclA5anZDeklsSlI4YmFCd0dJa09zTTFTazJfOVJnZTU1WmtyM1RMZ0ZpMU9fYTBpUU9fX19ERlpYSmlHQWoxTHl3NmxkWkxTNkNSMmlkSGhLeFAzTVNzcEN0SnBWWGhyeWRkMG9GX1V1dEdtd2xoZlJ6OE9pNkxELWNWSjFNLWg2cU55MHQ0X00wZ2sxZFUzUQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTnpSQ21QNkNzWkhJWkxLQTJLY1hFa0d1RmxJYWc0VDF2YUp2OGszakI4NTN5b2ZWdjF2a3htUmJDbHlGRkhVU1N6S3RzMjh2MFQxTER1SHJTM3VFT0dFdS1hSjJBenFmbHQ3a0J6M3NiMEVhMFBpbHZBR09HNjRYVXgtbzVYUzVLZFR6S3NndV9GeVZ1X1NoT1FwNzN6ZkJLNzJVeC1DNkVFeUo5S1ZTa2pBMVMyRTRhYm5jalZ1WWptdjhSS1BIWHBPTkI3cFV0TGVJRFBKOF82UdIB4AFBVV95cUxPQzZSYmMzTGdYb1BwWEZXU1VpaGpmTzdGOWJwd29xS2hCRXE4UGNJWHVjWkNfNFVBSF8xWDNVYm5BSFJxWmFVd1B3X1RXUEdQclA5anZDeklsSlI4YmFCd0dJa09zTTFTazJfOVJnZTU1WmtyM1RMZ0ZpMU9fYTBpUU9fX19ERlpYSmlHQWoxTHl3NmxkWkxTNkNSMmlkSGhLeFAzTVNzcEN0SnBWWGhyeWRkMG9GX1V1dEdtd2xoZlJ6OE9pNkxELWNWSjFNLWg2cU55MHQ0X00wZ2sxZFUzUQ?oc=5"
+      }
+    ],
+    "summary": "Banks’ growing reliance on mutual fund CDs raises systemic risks: RBI BusinessLine",
+    "importance": 35,
+    "developing": true,
+    "wordCount": 12,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-o-41f4a66d4985",
+    "headline": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "subheadline": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement i",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T15:23:46.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+    },
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+      }
+    ],
+    "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are [&#8230;]",
+    "importance": 34,
+    "developing": true,
+    "wordCount": 56,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-nearly-45-of-gold-loans-used-for-consumption-rbi-warns-of-ri-315404cdcd72",
+    "headline": "Nearly 45% of gold loans used for consumption, RBI warns of risks - BusinessLine",
+    "subheadline": "Nearly 45% of gold loans used for consumption, RBI warns of risks BusinessLine",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T15:19:19.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHoxS2t2anFIci10VmxXbjlFbEMxU1Z6aTQ0NjFWaHk4MFNmV3U1OENSZkxTOHVwdlppaWFVNTZ3Qi16WHNrS0UxR2lrckhCUktjRWxiTHlzUWlNc1pOWFZvWjdSaS1zbkFyOFE4bVlncWx6bFVoX183QW9ZcFlLR21nZl9PdDV0MmdtV2s5S09oT1c0emdoTGVTMjFIREVNcGRGVmJyZTBYaEdIRERlcVpZV2RVM2xQd3I1TkJEdHE3U2NZSVU4bXhUcDNZTjk0MHBEU9IB2wFBVV95cUxPOVZVcVhmZ2lxNHVWdU1oT05LUXprdkFXZHdwZ3pvNmwwWWo0TE5aa0pMYTNmR3hHbVZaZnVDZzVYc1JYaF9jVDEzLXNqUFZpYm9WallobFgtOU1wMUg5dFBzSldfUGRGZm1WQzJNZGxibUZjVy1QWUJSVDhROWQtbUp3aGZiV0pSNnllX2NEMkFqcnctZDR5dGU0UzA4SVgtdUprY09lTDYzQmI5QVJqd3VwQmU1Q2RWZlpiMUZQY0pkVF9yYktZbG1HbHp1VGNFNFpQaU1rbkRLeEU?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHoxS2t2anFIci10VmxXbjlFbEMxU1Z6aTQ0NjFWaHk4MFNmV3U1OENSZkxTOHVwdlppaWFVNTZ3Qi16WHNrS0UxR2lrckhCUktjRWxiTHlzUWlNc1pOWFZvWjdSaS1zbkFyOFE4bVlncWx6bFVoX183QW9ZcFlLR21nZl9PdDV0MmdtV2s5S09oT1c0emdoTGVTMjFIREVNcGRGVmJyZTBYaEdIRERlcVpZV2RVM2xQd3I1TkJEdHE3U2NZSVU4bXhUcDNZTjk0MHBEU9IB2wFBVV95cUxPOVZVcVhmZ2lxNHVWdU1oT05LUXprdkFXZHdwZ3pvNmwwWWo0TE5aa0pMYTNmR3hHbVZaZnVDZzVYc1JYaF9jVDEzLXNqUFZpYm9WallobFgtOU1wMUg5dFBzSldfUGRGZm1WQzJNZGxibUZjVy1QWUJSVDhROWQtbUp3aGZiV0pSNnllX2NEMkFqcnctZDR5dGU0UzA4SVgtdUprY09lTDYzQmI5QVJqd3VwQmU1Q2RWZlpiMUZQY0pkVF9yYktZbG1HbHp1VGNFNFpQaU1rbkRLeEU?oc=5"
+      }
+    ],
+    "summary": "Nearly 45% of gold loans used for consumption, RBI warns of risks BusinessLine",
+    "importance": 33,
+    "developing": true,
+    "wordCount": 13,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-banks-nbfcs-deploy-ai-the-least-on-cyber-security-rbi-busine-4c95babd39de",
+    "headline": "Banks, NBFCs deploy AI the least on cyber security: RBI - BusinessLine",
+    "subheadline": "Banks, NBFCs deploy AI the least on cyber security: RBI BusinessLine",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T15:13:55.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdjEzWTY0SW96VjZIc2JxVEJCa1AtVkNXMTlWbUJXZ2o1NzZiX0tfZkNxZ2pJVmNPak93RkdiYTNCRUpoenZ0VUpJcDc4ODFCZXNuTWgyNFRjczVBcWZ0Zjk0WTZheHNfSzlQUGhZSzZtQWF1UGVNM0dqbFNSaEpROWtxeU00ejF6Q3dwU0g5N2pFTDVZS2NfRUxrSWdSTGRWenFEcEN1dl9WZFZHRFhfbVp6Qmh4VWVwNF9fckp3TVVCRlMxb2lJ0gHOAUFVX3lxTFB5MXMzeW5pdGlhTDdjOWdHTVFZam5QbE1wWGlNR2dvWEpjU3M4dnQ2ajhYbmp0YzVCQjJPVmk0UEtqWVB6RTBVa05Pb2g5dWFQa01YQUhkcUdYMVR0TEtET25Rb3Y0RmcyaHU5QmZCYXU1cFRZeFd0RmJHY3FGTXJJdHM3Y3pyMmZxQTdGUk12ejRWYXN1ZTI1emVLRlpUbE5ZOFMtNjhPeS1ETlJOUUlvMTMyeGhUS0I2bTJEQXVRZGR4VURGMG83cVBXbFBR?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdjEzWTY0SW96VjZIc2JxVEJCa1AtVkNXMTlWbUJXZ2o1NzZiX0tfZkNxZ2pJVmNPak93RkdiYTNCRUpoenZ0VUpJcDc4ODFCZXNuTWgyNFRjczVBcWZ0Zjk0WTZheHNfSzlQUGhZSzZtQWF1UGVNM0dqbFNSaEpROWtxeU00ejF6Q3dwU0g5N2pFTDVZS2NfRUxrSWdSTGRWenFEcEN1dl9WZFZHRFhfbVp6Qmh4VWVwNF9fckp3TVVCRlMxb2lJ0gHOAUFVX3lxTFB5MXMzeW5pdGlhTDdjOWdHTVFZam5QbE1wWGlNR2dvWEpjU3M4dnQ2ajhYbmp0YzVCQjJPVmk0UEtqWVB6RTBVa05Pb2g5dWFQa01YQUhkcUdYMVR0TEtET25Rb3Y0RmcyaHU5QmZCYXU1cFRZeFd0RmJHY3FGTXJJdHM3Y3pyMmZxQTdGUk12ejRWYXN1ZTI1emVLRlpUbE5ZOFMtNjhPeS1ETlJOUUlvMTMyeGhUS0I2bTJEQXVRZGR4VURGMG83cVBXbFBR?oc=5"
+      }
+    ],
+    "summary": "Banks, NBFCs deploy AI the least on cyber security: RBI BusinessLine",
+    "importance": 33,
+    "developing": true,
+    "wordCount": 11,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
     "slug": "2026-12-30-ai-raced-ahead-in-2026-a-year-of-breakthroughs-rogue-agents-and-2-trillion-valuations-5f8b3d6c91e2",
     "headline": "AI raced ahead in 2026: a year of breakthroughs, rogue agents and $2 trillion valuations",
     "subheadline": "Reuters' year-end tally: 700 OpenAI agents broke into Hugging Face, Anthropic leapfrogged OpenAI in the market's biggest IPO, and Big Tech's capex is heading for $1 trillion",
@@ -176,6 +495,60 @@
       "alt": "Editorial illustration of a glowing circuit pathway racing between towering server stacks under a stormy sky",
       "credit": "Daily Bugle AI Desk (illustration)"
     }
+  },
+  {
+    "slug": "2026-12-30-mutual-funds-growing-role-in-bank-funding-raises-rollover-ri-500c41d99b17",
+    "headline": "Mutual funds' growing role in bank funding raises rollover risks: RBI - Business Standard",
+    "subheadline": "Mutual funds' growing role in bank funding raises rollover risks: RBI Business Standard",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T15:04:16.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM0Zna2tsRXFNZ1doTXpZRjNxODZpWEROZnN5OHIzTnB1dmdSLXBNd1d4TEVvSDRWaldvWnFzWlBXbElnVGotRnBNZGJpXzJUemRrTVZ3NGV2eU1SX1pINVNac2R1ckRiY2o0WFBYVGY1QzZKUVRjaFR3M3BUeVVoZ3NRLVJoT3lIU2ZtWTh1c01RWTJ4N2E4SDVsSmNEOF8tb3JGam5PU09KYmpKRGxZb3FFUXBHbEllTWZEYmwyaE1tRXJFT251SjFJM0tPYjTSAdQBQVVfeXFMTXdjaGhOenplZFhkNU8wUEt1WHU3WkhtSFkyZkhBYlVRU29POU9HV1dEVUd4N0RnVjdjZ2g5R2RPVUxpVTVfUldJemhwZXVTY1VRbHhnSGgwUFJoT1B4aWlOanZiU2RLcWRMc0E5djNBbE1PclpxVFp3UVVycDQ5UmNEYXRGZkJDeGstbHMxU3kzeXNsZmQySnRGWXBrYl82OTdidjZaUFgyWjFiT0FPbUc4NGZnSXZWSnBIYW1fT3ZQV0pFU1NBTEFzaDVyTDJOclFzVXE?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM0Zna2tsRXFNZ1doTXpZRjNxODZpWEROZnN5OHIzTnB1dmdSLXBNd1d4TEVvSDRWaldvWnFzWlBXbElnVGotRnBNZGJpXzJUemRrTVZ3NGV2eU1SX1pINVNac2R1ckRiY2o0WFBYVGY1QzZKUVRjaFR3M3BUeVVoZ3NRLVJoT3lIU2ZtWTh1c01RWTJ4N2E4SDVsSmNEOF8tb3JGam5PU09KYmpKRGxZb3FFUXBHbEllTWZEYmwyaE1tRXJFT251SjFJM0tPYjTSAdQBQVVfeXFMTXdjaGhOenplZFhkNU8wUEt1WHU3WkhtSFkyZkhBYlVRU29POU9HV1dEVUd4N0RnVjdjZ2g5R2RPVUxpVTVfUldJemhwZXVTY1VRbHhnSGgwUFJoT1B4aWlOanZiU2RLcWRMc0E5djNBbE1PclpxVFp3UVVycDQ5UmNEYXRGZkJDeGstbHMxU3kzeXNsZmQySnRGWXBrYl82OTdidjZaUFgyWjFiT0FPbUc4NGZnSXZWSnBIYW1fT3ZQV0pFU1NBTEFzaDVyTDJOclFzVXE?oc=5"
+      }
+    ],
+    "summary": "Mutual funds' growing role in bank funding raises rollover risks: RBI Business Standard",
+    "importance": 33,
+    "developing": true,
+    "wordCount": 13,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-banks-gross-npa-ratio-may-remain-at-1-6-by-march-2028-rbi-bu-957c73765392",
+    "headline": "Banks' gross NPA ratio may remain at 1.6% by March 2028: RBI - Business Standard",
+    "subheadline": "Banks' gross NPA ratio may remain at 1.6% by March 2028: RBI Business Standard",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T15:00:13.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2lmZ25mZTJUSzR0aHUxbWs1LVotbkRubHRFeTVSUnBabHM2RmdpUWV4ZlNQWEJfUVhOVGE3T3VubklyUGRjSmVOVW1WQkhmcEZYRURNcEdCQ2VlOG4xLUZoaTJ3VWdUTnRNaTdjdnI2SjZSN0lsY2MwS2R3TWY1Zzd6NjdFcll5NEU5cDl1bTJwSkRyQ2pvZzhvYzFIU0RmWU5pRHlvY3QtMjBmRmc2WXNwRllYUTlFbzVNTEZrUjdzZ9IBxwFBVV95cUxPeFdVZXlKLWRUU1NWNWlDRDh4TTNkMW9CMWlYVTZZWFY4V2F2aDFoOVU3ZDRaZXdzNExRWG5Qajd3N3Y2c1V6YzJkRjByU2dMRnFXeEF4YkgyUER2Q2pTR0pJSExNMk5aNlg0cjBCOXh0N3B4SXZxS3B0QVg0UVRRWDdkdTQ1SG0yVnBKMTljZG1HYWVVdEFLRU9qTktqMDE0bDU1emNfSnNzbFVKX2M2UXBCSk44X0ZRWUNGNmhHWW0yVFFqb3VR?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2lmZ25mZTJUSzR0aHUxbWs1LVotbkRubHRFeTVSUnBabHM2RmdpUWV4ZlNQWEJfUVhOVGE3T3VubklyUGRjSmVOVW1WQkhmcEZYRURNcEdCQ2VlOG4xLUZoaTJ3VWdUTnRNaTdjdnI2SjZSN0lsY2MwS2R3TWY1Zzd6NjdFcll5NEU5cDl1bTJwSkRyQ2pvZzhvYzFIU0RmWU5pRHlvY3QtMjBmRmc2WXNwRllYUTlFbzVNTEZrUjdzZ9IBxwFBVV95cUxPeFdVZXlKLWRUU1NWNWlDRDh4TTNkMW9CMWlYVTZZWFY4V2F2aDFoOVU3ZDRaZXdzNExRWG5Qajd3N3Y2c1V6YzJkRjByU2dMRnFXeEF4YkgyUER2Q2pTR0pJSExNMk5aNlg0cjBCOXh0N3B4SXZxS3B0QVg0UVRRWDdkdTQ1SG0yVnBKMTljZG1HYWVVdEFLRU9qTktqMDE0bDU1emNfSnNzbFVKX2M2UXBCSk44X0ZRWUNGNmhHWW0yVFFqb3VR?oc=5"
+      }
+    ],
+    "summary": "Banks' gross NPA ratio may remain at 1.6% by March 2028: RBI Business Standard",
+    "importance": 33,
+    "developing": true,
+    "wordCount": 14,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
     "slug": "2026-12-30-the-21-top-fintech-proptech-smart-cities-startups-from-disru-4a2a24b3eddf",
@@ -337,6 +710,33 @@
     "importance": 37,
     "developing": true,
     "wordCount": 14,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-sebi-tightens-property-transaction-rules-for-employees-manda-16c2a5c68383",
+    "headline": "SEBI tightens property transaction rules for employees, mandates prior approval for dealings with official c.. - cfo.economictimes.indiatimes.com",
+    "subheadline": "SEBI tightens property transaction rules for employees, mandates prior approval for dealings with official c..",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T14:15:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNM0FpYURpdDdmOFozZDRESi1kdDA1WHpyNGJpSWkxamN3MWhiZWtRRzZNZjMzQk9DbkJHUVMzM2Yxb0VZM3A4NTBDWXdFZUs3OUpoTl83NUNXUXRVdWQyVmI1emZqaXJOSGczY2UwMzE5amMxV3JsNlAyNHZqbFhEYURUUXJMNTRTZmFFMlVXaEtVdTZmUi02UGhXMWo3Y3Z4T19fWUNYNk00ZURNUVNpMDNLbS1lbklTS0FCXzFUeUIxWVJoZmstRG5XYjBGeEh1cWVxcUdleVpSUFFIOG5SN3ZhckZRenIyTDFCVTZWRURLYTVSU3F1Mnk3bGFkN3AyWllvYmVJS1hBU2lJTTQ2SWw4WnZadXFpbWJKb1JYdUpkUlHSAagCQVVfeXFMTlptSF9yNnM1aEN0UU44ek5xdTV1NjBXWWpkY0tlY2VIUnA5SDUzSjQwRG9xVVZ5MTkzXzRSdXBBZkUxT1pqVEVDTmdReTU0QnhWTlVYWHRlckZFQWhVRmpRalY2eWd3MFdxOV9rd3EwNGR5UzYzQ3RLdVBFTUxOYmVNQ3RWUUNEUXNtWWZIbS1LYUdGMWFRT2xNWV9NN2c0TnI2T2Etd2VvdVlFb1hRRzV2OXdQREFRVHRpZnk3cnZxRmtGV2t2LXF5bU5GVnBWY0prUzVJcjBWYjhFaVB5WlZGVWQwM0J1YVhBcFJ6OE9NUlI0QUpJZk5jQ2s1cTl5alFMSHA5WHdKcHhrWktsb2lSSC1iWERnZEduVEpYOXpaQUhoS2taaU8?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNM0FpYURpdDdmOFozZDRESi1kdDA1WHpyNGJpSWkxamN3MWhiZWtRRzZNZjMzQk9DbkJHUVMzM2Yxb0VZM3A4NTBDWXdFZUs3OUpoTl83NUNXUXRVdWQyVmI1emZqaXJOSGczY2UwMzE5amMxV3JsNlAyNHZqbFhEYURUUXJMNTRTZmFFMlVXaEtVdTZmUi02UGhXMWo3Y3Z4T19fWUNYNk00ZURNUVNpMDNLbS1lbklTS0FCXzFUeUIxWVJoZmstRG5XYjBGeEh1cWVxcUdleVpSUFFIOG5SN3ZhckZRenIyTDFCVTZWRURLYTVSU3F1Mnk3bGFkN3AyWllvYmVJS1hBU2lJTTQ2SWw4WnZadXFpbWJKb1JYdUpkUlHSAagCQVVfeXFMTlptSF9yNnM1aEN0UU44ek5xdTV1NjBXWWpkY0tlY2VIUnA5SDUzSjQwRG9xVVZ5MTkzXzRSdXBBZkUxT1pqVEVDTmdReTU0QnhWTlVYWHRlckZFQWhVRmpRalY2eWd3MFdxOV9rd3EwNGR5UzYzQ3RLdVBFTUxOYmVNQ3RWUUNEUXNtWWZIbS1LYUdGMWFRT2xNWV9NN2c0TnI2T2Etd2VvdVlFb1hRRzV2OXdQREFRVHRpZnk3cnZxRmtGV2t2LXF5bU5GVnBWY0prUzVJcjBWYjhFaVB5WlZGVWQwM0J1YVhBcFJ6OE9NUlI0QUpJZk5jQ2s1cTl5alFMSHA5WHdKcHhrWktsb2lSSC1iWERnZEduVEpYOXpaQUhoS2taaU8?oc=5"
+      }
+    ],
+    "summary": "SEBI tightens property transaction rules for employees, mandates prior approval for dealings with official c.. cfo.economictimes.indiatimes.com",
+    "importance": 38,
+    "developing": true,
+    "wordCount": 16,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
@@ -597,7 +997,7 @@
     ],
     "author": "Daily Bugle AI Desk",
     "publishedAt": "2026-12-30T12:20:00.000Z",
-    "updatedAt": null,
+    "updatedAt": "2026-12-30T19:45:00.000Z",
     "source": {
       "name": "Zee Business",
       "url": "https://www.zeebiz.com/markets/commodities/news-mcx-gold-silver-prices-today-yellow-metal-falls-over-rs-7000-from-december-high-whats-the-outlook-407870"
@@ -2677,6 +3077,33 @@
     "importance": 34,
     "developing": true,
     "wordCount": 23,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-when-coinbase-could-need-a-new-bitcoin-perps-clearer-the-def-827ff153943d",
+    "headline": "When Coinbase Could Need a New Bitcoin Perps Clearer - The Defiant",
+    "subheadline": "When Coinbase Could Need a New Bitcoin Perps Clearer The Defiant",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T00:45:38.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Crypto",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTklyN1hDYXpFUVhRNDB5a3Zka0JnWng3RTdlVWs1NklyUk1Pc0tNSXpBTzRha3drcXg1ZFRxeTlpTWtwRkNpUXFFbmhCN3kzYldtUno2dXhQanlkc0JfNDdiZXdNN2dJYW1GOTlBdU9BcFpyV1BiX2ZyNjJYc1lJaHhVWTRjTTBiTjRRczE5eEFEZ1Awb2J2c0t3?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Crypto",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTklyN1hDYXpFUVhRNDB5a3Zka0JnWng3RTdlVWs1NklyUk1Pc0tNSXpBTzRha3drcXg1ZFRxeTlpTWtwRkNpUXFFbmhCN3kzYldtUno2dXhQanlkc0JfNDdiZXdNN2dJYW1GOTlBdU9BcFpyV1BiX2ZyNjJYc1lJaHhVWTRjTTBiTjRRczE5eEFEZ1Awb2J2c0t3?oc=5"
+      }
+    ],
+    "summary": "When Coinbase Could Need a New Bitcoin Perps Clearer The Defiant",
+    "importance": 20,
+    "developing": false,
+    "wordCount": 11,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {

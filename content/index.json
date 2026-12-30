@@ -1,5 +1,54 @@
 [
   {
+    "slug": "2026-12-30-fed-minutes-almost-all-officials-see-more-rate-hikes-9d7c2e51a4b8",
+    "headline": "Fed minutes: almost all officials see more rate hikes, and a few don't rule out bigger ones",
+    "subheadline": "The December 8-9 FOMC record shows a committee that raised rates to 4%-4.25% and worries inflation progress has stalled; markets barely flinched",
+    "category": "finance",
+    "tags": [
+      "finance",
+      "fed",
+      "fomc",
+      "rates",
+      "inflation",
+      "markets"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T19:40:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "JBizNews, Washington desk (Fed minutes, Dec 8-9 meeting)",
+      "url": "https://jbiznews.com/fed-minutes-more-rate-hikes-december-meeting/"
+    },
+    "sources": [
+      {
+        "name": "JBizNews - Fed Minutes: Almost All Officials See More Interest Rate Hikes Ahead",
+        "url": "https://jbiznews.com/fed-minutes-more-rate-hikes-december-meeting/"
+      },
+      {
+        "name": "investingLive - Fed minutes: Almost all participants see further rate hikes as appropriate",
+        "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/"
+      },
+      {
+        "name": "Reuters - Fed December meeting minutes show strong lean to more rate hikes",
+        "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+      },
+      {
+        "name": "Federal Reserve - FOMC minutes, December 8-9, 2026",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+      }
+    ],
+    "summary": "Minutes of the Fed's December 8-9 meeting show almost all officials judged further rate hikes likely appropriate after lifting the benchmark to 4%-4.25%, with a couple open to larger moves if inflation stays stuck; most said progress toward 2% has stalled.",
+    "importance": 92,
+    "developing": false,
+    "wordCount": 388,
+    "editorialNote": "Written by the Daily Bugle AI Desk from the Federal Reserve's Dec 8-9 FOMC minutes as reported by JBizNews (which links the Fed's own minutes page) and investingLive; the Reuters wire's coverage corroborates the hawkish consensus. Market-reaction details are from investingLive's snapshots taken about 15 minutes before and seven minutes after the release.",
+    "image": {
+      "src": "/images/articles/2026-12-30-fed-minutes-almost-all-officials-see-more-rate-hikes-9d7c2e51a4b8.jpg",
+      "alt": "An illustration of a neoclassical central bank building at dusk with rising red chart lines and an ascending staircase",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
     "slug": "2026-12-30-ladybird-is-now-available-for-windows-b0b7249c7416",
     "headline": "Ladybird is now available for Windows",
     "subheadline": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 98 # Comments: 15",
@@ -673,7 +722,7 @@
     ],
     "author": "Daily Bugle Wire Desk",
     "publishedAt": "2026-12-30T14:15:00.000Z",
-    "updatedAt": "2026-12-30T17:10:46.609Z",
+    "updatedAt": null,
     "source": {
       "name": "Google News India Markets",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNM0FpYURpdDdmOFozZDRESi1kdDA1WHpyNGJpSWkxamN3MWhiZWtRRzZNZjMzQk9DbkJHUVMzM2Yxb0VZM3A4NTBDWXdFZUs3OUpoTl83NUNXUXRVdWQyVmI1emZqaXJOSGczY2UwMzE5amMxV3JsNlAyNHZqbFhEYURUUXJMNTRTZmFFMlVXaEtVdTZmUi02UGhXMWo3Y3Z4T19fWUNYNk00ZURNUVNpMDNLbS1lbklTS0FCXzFUeUIxWVJoZmstRG5XYjBGeEh1cWVxcUdleVpSUFFIOG5SN3ZhckZRenIyTDFCVTZWRURLYTVSU3F1Mnk3bGFkN3AyWllvYmVJS1hBU2lJTTQ2SWw4WnZadXFpbWJKb1JYdUpkUlHSAagCQVVfeXFMTlptSF9yNnM1aEN0UU44ek5xdTV1NjBXWWpkY0tlY2VIUnA5SDUzSjQwRG9xVVZ5MTkzXzRSdXBBZkUxT1pqVEVDTmdReTU0QnhWTlVYWHRlckZFQWhVRmpRalY2eWd3MFdxOV9rd3EwNGR5UzYzQ3RLdVBFTUxOYmVNQ3RWUUNEUXNtWWZIbS1LYUdGMWFRT2xNWV9NN2c0TnI2T2Etd2VvdVlFb1hRRzV2OXdQREFRVHRpZnk3cnZxRmtGV2t2LXF5bU5GVnBWY0prUzVJcjBWYjhFaVB5WlZGVWQwM0J1YVhBcFJ6OE9NUlI0QUpJZk5jQ2s1cTl5alFMSHA5WHdKcHhrWktsb2lSSC1iWERnZEduVEpYOXpaQUhoS2taaU8?oc=5"
@@ -948,7 +997,7 @@
     ],
     "author": "Daily Bugle AI Desk",
     "publishedAt": "2026-12-30T12:20:00.000Z",
-    "updatedAt": null,
+    "updatedAt": "2026-12-30T19:45:00.000Z",
     "source": {
       "name": "Zee Business",
       "url": "https://www.zeebiz.com/markets/commodities/news-mcx-gold-silver-prices-today-yellow-metal-falls-over-rs-7000-from-december-high-whats-the-outlook-407870"

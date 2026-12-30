@@ -13,7 +13,7 @@
  ],
  "author": "Daily Bugle AI Desk",
  "publishedAt": "2026-12-30T12:20:00.000Z",
- "updatedAt": null,
+ "updatedAt": "2026-12-30T19:45:00.000Z",
  "source": {
   "name": "Zee Business",
   "url": "https://www.zeebiz.com/markets/commodities/news-mcx-gold-silver-prices-today-yellow-metal-falls-over-rs-7000-from-december-high-whats-the-outlook-407870"
@@ -71,7 +71,7 @@
   },
   {
    "t": "note",
-   "text": "Developing: this article will be updated with the market's reaction once the Fed minutes are out."
+   "text": "Developing: this article was updated shortly after the Fed released its December minutes; the post-minutes reaction is appended below."
   }
  ],
  "image": {
@@ -79,5 +79,12 @@
   "alt": "Editorial illustration of gold bars and a silver ingot resting on a dark ledger beside a slow pendulum, in warm amber light",
   "credit": "Daily Bugle AI Desk (illustration)"
  },
- "wordCount": 324
+ "wordCount": 324,
+ "updates": [
+  {
+   "text": "Post-minutes reaction (12:45 a.m. IST): The Fed's December minutes landed firmly hawkish - almost all officials saw further rate hikes as appropriate and a couple were open to larger moves if inflation stays stuck. Yet the market reaction was muted: the Dow dipped back below 50,000, Treasury yields edged lower and the dollar was marginally weaker, suggesting the hawkish tilt was largely priced in. For bullion, that muted response means the December pullback narrative holds until January's inflation data or the Jan 26-27 meeting shifts the rate path.",
+   "at": "2026-12-30T19:45:00.000Z",
+   "label": "Fed minutes reaction"
+  }
+ ]
 }
