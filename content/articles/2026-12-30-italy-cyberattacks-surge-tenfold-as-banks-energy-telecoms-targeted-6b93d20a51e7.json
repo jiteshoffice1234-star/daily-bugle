@@ -1,0 +1,80 @@
+{
+ "slug": "2026-12-30-italy-cyberattacks-surge-tenfold-as-banks-energy-telecoms-targeted-6b93d20a51e7",
+ "headline": "Italy reports a tenfold surge in cyberattacks, with banks, energy and telecoms in the crosshairs",
+ "subheadline": "The government counted 1,422 confirmed incidents in Q4 2026 against 137 a year earlier, and the data protection chief calls it an emergency as Europe's holiday-season threat wave widens",
+ "category": "technology",
+ "tags": [
+  "cybersecurity",
+  "italy",
+  "europe",
+  "banks",
+  "energy",
+  "telecoms",
+  "ai"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-30T22:20:00.000Z",
+ "updatedAt": null,
+ "source": {
+  "name": "Reuters",
+  "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
+ },
+ "sources": [
+  {
+   "name": "Reuters - Italy reports surge in cyberattacks on banks, energy and IT firms",
+   "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
+  },
+  {
+   "name": "CNA - Italy reports surge in cyberattacks on banks, energy and IT firms",
+   "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481"
+  },
+  {
+   "name": "The Straits Times - Italy cyberattacks surge on banks and energy firms",
+   "url": "https://www.straitstimes.com/world/europe/italy-reports-surge-in-cyberattacks-on-banks-energy-and-it-firms"
+  }
+ ],
+ "summary": "Italy recorded 1,422 confirmed cyber incidents between October 1 and December 28, more than ten times the 137 a year earlier, with banks, insurers, energy and telecoms among the main targets, as holiday-season attacks sweep European financial services.",
+ "importance": 82,
+ "developing": true,
+ "editorialNote": "Written by the Daily Bugle AI Desk from the full Reuters dispatch, corroborated by CNA and The Straits Times. Figures are the Italian government's own counts; the data protection authority's notification tally is as told to Reuters. Marked developing given the live holiday-season attack wave in Europe.",
+ "body": [
+  {
+   "t": "p",
+   "text": "Italy's government says cyberattacks on the country surged more than tenfold in the final quarter of 2026 from a year earlier, and it has flagged banks, energy and telecoms companies as the main targets."
+  },
+  {
+   "t": "p",
+   "text": "The country recorded 1,422 cyber incidents with a confirmed impact between October 1 and December 28, against 137 in the same period of 2025, the government said on Wednesday. Separately, Italy's data protection authority told Reuters it had received more than 2,500 data breach notifications since the start of November, already exceeding the total for all of 2025. A spokesperson described the situation as an emergency."
+  },
+  {
+   "t": "p",
+   "text": "Alfredo Mantovano, a close aide to Prime Minister Giorgia Meloni who oversees intelligence matters, chaired a meeting with the national cybersecurity agency and the intelligence services on the growing threat. Particular concern, the government said, surrounds the nature of the targets: the banking and insurance sectors, energy and telecommunications companies, and IT service providers to the financial sector."
+  },
+  {
+   "t": "h2",
+   "text": "The holiday wave"
+  },
+  {
+   "t": "p",
+   "text": "The Italian figures land in the middle of a broader year-end squeeze. Banks across Europe have been tightening defenses after a run of attacks disrupted financial services over the holidays: Malta's biggest bank, Bank of Valletta, was still partially restoring services on Wednesday after a suspected cyberattack, and Italy's national cybersecurity agency warned last week of heightened risks over the holiday period. Italy alone logged 101 confirmed incidents between December 23 and 28, against 6 in the same week a year earlier."
+  },
+  {
+   "t": "p",
+   "text": "Italian payments group Nexi said it detected a cybersecurity incident on December 10 that affected around 42,000 transactions and compromised security codes in a limited number of cases."
+  },
+  {
+   "t": "p",
+   "text": "An intelligence services source told Reuters that citizens were not being advised to withdraw cash from their accounts. On the question of attribution, the government said there was no evidence of Russian involvement in the wave of hoax bomb threats that emptied thousands of Italian schools in November, threats similar ones seen elsewhere in Europe that some officials suspect of being a Russian campaign to disrupt daily life in countries supporting Ukraine; Russia has dismissed such allegations."
+  },
+  {
+   "t": "p",
+   "text": "For Europe's financial sector, the quarter's numbers confirm what regulators have been warning all year: the attack surface created by AI-era tooling and interlinked financial infrastructure is being tested at scale, and the holiday window, when staffing is thin, has become the season of choice."
+  }
+ ],
+ "wordCount": 393,
+ "image": {
+  "src": "/images/articles/2026-12-30-italy-cyberattacks-surge-tenfold-as-banks-energy-telecoms-targeted-6b93d20a51e7.jpg",
+  "alt": "An illustration of the Italian peninsula as a glowing digital network struck by red attack lines aimed at bank, energy and telecom tower icons",
+  "credit": "Daily Bugle AI Desk"
+ }
+}

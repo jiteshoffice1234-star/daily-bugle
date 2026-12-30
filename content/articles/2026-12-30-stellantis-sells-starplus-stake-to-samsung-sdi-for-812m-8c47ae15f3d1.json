@@ -1,0 +1,88 @@
+{
+ "slug": "2026-12-30-stellantis-sells-starplus-stake-to-samsung-sdi-for-812m-8c47ae15f3d1",
+ "headline": "Stellantis sells its StarPlus battery stake to Samsung SDI for $812 million as EV pullback deepens",
+ "subheadline": "The cash deal takes the South Korean cellmaker to 100% of the Kokomo venture, which has already pivoted some lines from EV batteries to grid storage; closing awaits US Energy Department approval",
+ "category": "business",
+ "tags": [
+  "business",
+  "stellantis",
+  "samsung-sdi",
+  "batteries",
+  "ev",
+  "energy-storage",
+  "kokomo"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-30T22:20:00.000Z",
+ "updatedAt": null,
+ "source": {
+  "name": "Reuters",
+  "url": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/"
+ },
+ "sources": [
+  {
+   "name": "Reuters - Samsung SDI to take full control of US battery venture with Stellantis",
+   "url": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/"
+  },
+  {
+   "name": "CNA - Samsung SDI to take full control of US battery venture with Stellantis",
+   "url": "https://www.channelnewsasia.com/business/samsung-sdi-take-full-control-us-battery-venture-stellantis-6742771"
+  },
+  {
+   "name": "The Detroit News via News USA Today - Stellantis agrees to sell StarPlus stake to Samsung SDI for $812 million",
+   "url": "https://news-usa.today/stellantis-agrees-sell-starplus-stake-samsung-sdi-812-million/"
+  },
+  {
+   "name": "Electric Vehicles (Cláudio Afonso) - Stellantis to exit US battery venture in $812 million Samsung SDI deal",
+   "url": "https://eletric-vehicles.com/stellantis/stellantis-to-exit-u-s-battery-venture-in-812-million-samsung-sdi-deal/"
+  },
+  {
+   "name": "Stellantis press release - Strategic agreement to sell StarPlus Energy stake to Samsung SDI",
+   "url": "https://media.stellantis.com/em-en/corporate/press/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi"
+  }
+ ],
+ "summary": "Stellantis agreed to sell its 49% stake in the StarPlus Energy battery joint venture to partner Samsung SDI for $812 million in cash, ending the automaker's direct equity role in North American battery manufacturing as the Kokomo plant pivots toward grid storage.",
+ "importance": 78,
+ "developing": false,
+ "editorialNote": "Written by the Daily Bugle AI Desk from Reuters and CNA reporting, with deal terms and financial detail from The Detroit News, MSN, Bloomberg and Stellantis' own press release as compiled by Electric Vehicles and News USA Today. Samsung SDI's Seoul filing is the price source; Stellantis did not disclose the figure in its statement. Closing remains subject to US Department of Energy approval and is expected in 2027.",
+ "body": [
+  {
+   "t": "p",
+   "text": "Stellantis has agreed to sell its 49% stake in StarPlus Energy, the Indiana battery joint venture it built with Samsung SDI, to its South Korean partner for $812 million in cash, a step that removes the automaker's last direct equity holding in North American battery manufacturing."
+  },
+  {
+   "t": "p",
+   "text": "The deal, announced Wednesday, lifts Samsung SDI's ownership from 51% to 100% and terminates the companies' US battery joint venture. Samsung SDI disclosed the price in a regulatory filing in Seoul; Stellantis did not name a figure in its own statement, describing the sale instead as part of a broader resolution of commercial and contractual matters between the two firms. Closing is expected within 2027 and still requires sign-off from the US Department of Energy, which is also a lender to StarPlus."
+  },
+  {
+   "t": "h2",
+   "text": "A plant built for EVs, now charging the grid"
+  },
+  {
+   "t": "p",
+   "text": "StarPlus was formed in 2022 to supply batteries for North American electric vehicles, anchored by a Kokomo, Indiana plant that began production in December 2024. That pivot has already happened on the ground: Samsung SDI started mass production of lithium iron phosphate storage cells at Kokomo in October and shipped the first finished energy-storage system on December 2, with slower US EV demand prompting the shift. The venture had turned profitable, booking a net profit of 123.1 billion won, about $92 million, in 2025 against a loss the year before."
+  },
+  {
+   "t": "p",
+   "text": "The federal loan behind the project has also shrunk: the Energy Department closed a credit of up to $7.54 billion in December 2024, and Samsung SDI's board approved new terms in September cutting the ceiling to $4.13 billion."
+  },
+  {
+   "t": "h2",
+   "text": "A wider retreat from EV capital"
+  },
+  {
+   "t": "p",
+   "text": "For Stellantis, the sale is the second North American battery exit of the year, after it sold its 49% of the NextStar Energy venture in Windsor, Ontario, to LG Energy Solution in the spring. The carmaker took 22.2 billion euros in charges in February as it scaled back EV ambitions, and its New York-listed shares have lost about 70% in 2026 amid concerns over cash burn. Chief executive Antonio Filosa said the company will keep investing across a portfolio that spans battery-electric, range-extended, hybrid and combustion models."
+  },
+  {
+   "t": "p",
+   "text": "Samsung SDI, whose shares have gained roughly 76% this year, framed full ownership as flexibility in a North American battery market it expects to serve increasingly through storage rather than cars. The two companies say they will keep exploring battery supply and technology collaboration."
+  }
+ ],
+ "wordCount": 402,
+ "image": {
+  "src": "/images/articles/2026-12-30-stellantis-sells-starplus-stake-to-samsung-sdi-for-812m-8c47ae15f3d1.jpg",
+  "alt": "An illustration of a carmaker handing over ownership of a battery factory cell to a chipmaker, a battery cell with a car silhouette exchanged for one with a circuit pattern on a factory line",
+  "credit": "Daily Bugle AI Desk"
+ }
+}

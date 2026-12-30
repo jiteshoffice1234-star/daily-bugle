@@ -1,5 +1,213 @@
 [
   {
+    "slug": "2026-12-30-italy-cyberattacks-surge-tenfold-as-banks-energy-telecoms-targeted-6b93d20a51e7",
+    "headline": "Italy reports a tenfold surge in cyberattacks, with banks, energy and telecoms in the crosshairs",
+    "subheadline": "The government counted 1,422 confirmed incidents in Q4 2026 against 137 a year earlier, and the data protection chief calls it an emergency as Europe's holiday-season threat wave widens",
+    "category": "technology",
+    "tags": [
+      "cybersecurity",
+      "italy",
+      "europe",
+      "banks",
+      "energy",
+      "telecoms",
+      "ai"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T22:20:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
+    },
+    "sources": [
+      {
+        "name": "Reuters - Italy reports surge in cyberattacks on banks, energy and IT firms",
+        "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
+      },
+      {
+        "name": "CNA - Italy reports surge in cyberattacks on banks, energy and IT firms",
+        "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481"
+      },
+      {
+        "name": "The Straits Times - Italy cyberattacks surge on banks and energy firms",
+        "url": "https://www.straitstimes.com/world/europe/italy-reports-surge-in-cyberattacks-on-banks-energy-and-it-firms"
+      }
+    ],
+    "summary": "Italy recorded 1,422 confirmed cyber incidents between October 1 and December 28, more than ten times the 137 a year earlier, with banks, insurers, energy and telecoms among the main targets, as holiday-season attacks sweep European financial services.",
+    "importance": 82,
+    "developing": true,
+    "wordCount": 393,
+    "editorialNote": "Written by the Daily Bugle AI Desk from the full Reuters dispatch, corroborated by CNA and The Straits Times. Figures are the Italian government's own counts; the data protection authority's notification tally is as told to Reuters. Marked developing given the live holiday-season attack wave in Europe.",
+    "image": {
+      "src": "/images/articles/2026-12-30-italy-cyberattacks-surge-tenfold-as-banks-energy-telecoms-targeted-6b93d20a51e7.jpg",
+      "alt": "An illustration of the Italian peninsula as a glowing digital network struck by red attack lines aimed at bank, energy and telecom tower icons",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
+    "slug": "2026-12-30-stellantis-sells-starplus-stake-to-samsung-sdi-for-812m-8c47ae15f3d1",
+    "headline": "Stellantis sells its StarPlus battery stake to Samsung SDI for $812 million as EV pullback deepens",
+    "subheadline": "The cash deal takes the South Korean cellmaker to 100% of the Kokomo venture, which has already pivoted some lines from EV batteries to grid storage; closing awaits US Energy Department approval",
+    "category": "business",
+    "tags": [
+      "business",
+      "stellantis",
+      "samsung-sdi",
+      "batteries",
+      "ev",
+      "energy-storage",
+      "kokomo"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T22:20:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/"
+    },
+    "sources": [
+      {
+        "name": "Reuters - Samsung SDI to take full control of US battery venture with Stellantis",
+        "url": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/"
+      },
+      {
+        "name": "CNA - Samsung SDI to take full control of US battery venture with Stellantis",
+        "url": "https://www.channelnewsasia.com/business/samsung-sdi-take-full-control-us-battery-venture-stellantis-6742771"
+      },
+      {
+        "name": "The Detroit News via News USA Today - Stellantis agrees to sell StarPlus stake to Samsung SDI for $812 million",
+        "url": "https://news-usa.today/stellantis-agrees-sell-starplus-stake-samsung-sdi-812-million/"
+      },
+      {
+        "name": "Electric Vehicles (Cláudio Afonso) - Stellantis to exit US battery venture in $812 million Samsung SDI deal",
+        "url": "https://eletric-vehicles.com/stellantis/stellantis-to-exit-u-s-battery-venture-in-812-million-samsung-sdi-deal/"
+      },
+      {
+        "name": "Stellantis press release - Strategic agreement to sell StarPlus Energy stake to Samsung SDI",
+        "url": "https://media.stellantis.com/em-en/corporate/press/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi"
+      }
+    ],
+    "summary": "Stellantis agreed to sell its 49% stake in the StarPlus Energy battery joint venture to partner Samsung SDI for $812 million in cash, ending the automaker's direct equity role in North American battery manufacturing as the Kokomo plant pivots toward grid storage.",
+    "importance": 78,
+    "developing": false,
+    "wordCount": 402,
+    "editorialNote": "Written by the Daily Bugle AI Desk from Reuters and CNA reporting, with deal terms and financial detail from The Detroit News, MSN, Bloomberg and Stellantis' own press release as compiled by Electric Vehicles and News USA Today. Samsung SDI's Seoul filing is the price source; Stellantis did not disclose the figure in its statement. Closing remains subject to US Department of Energy approval and is expected in 2027.",
+    "image": {
+      "src": "/images/articles/2026-12-30-stellantis-sells-starplus-stake-to-samsung-sdi-for-812m-8c47ae15f3d1.jpg",
+      "alt": "An illustration of a carmaker handing over ownership of a battery factory cell to a chipmaker, a battery cell with a car silhouette exchanged for one with a circuit pattern on a factory line",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
+    "slug": "2026-12-30-stocks-drop-as-ai-uncertainty-mounts-reuters-9a1366b9c12d",
+    "headline": "Stocks drop as AI uncertainty mounts - Reuters",
+    "subheadline": "Stocks drop as AI uncertainty mounts Reuters",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T21:24:19.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5"
+      }
+    ],
+    "summary": "Stocks drop as AI uncertainty mounts Reuters",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 7,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-us-stock-market-today-dow-jones-and-s-p-500-declined-as-fed--cf288d924615",
+    "headline": "US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027 - Beinsure",
+    "subheadline": "US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027 Beinsure",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T21:23:57.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5"
+      }
+    ],
+    "summary": "US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027 Beinsure",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 19,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-india-s-digital-push-moves-from-foundations-to-delivery-in-2-8c5cecad2794",
+    "headline": "India’s Digital Push Moves from Foundations to Delivery in 2026 - Rising Kashmir",
+    "subheadline": "India’s Digital Push Moves from Foundations to Delivery in 2026 Rising Kashmir",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T21:23:37.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India AI",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2xYaE80Y2xiYmxfbHFUdFJoQXNQcGxjSWZxemhRR2FqdjU5VzlOWmZmQmZ6QXNLdXYxVFV5Sy1Ibkt4emZka2R6dTZXUHc1VkxILUdJMEVfQmxtaHM4XzZXeWw4NU8tWnY1XzBURFhqQ2ljWmxQaGlhSVd4R0xZSUk3OHRLellvVU50VXB4NFhveGxrNkdyTmhqSlN2NVdMX0hUX3FDWTQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India AI",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2xYaE80Y2xiYmxfbHFUdFJoQXNQcGxjSWZxemhRR2FqdjU5VzlOWmZmQmZ6QXNLdXYxVFV5Sy1Ibkt4emZka2R6dTZXUHc1VkxILUdJMEVfQmxtaHM4XzZXeWw4NU8tWnY1XzBURFhqQ2ljWmxQaGlhSVd4R0xZSUk3OHRLellvVU50VXB4NFhveGxrNkdyTmhqSlN2NVdMX0hUX3FDWTQ?oc=5"
+      }
+    ],
+    "summary": "India’s Digital Push Moves from Foundations to Delivery in 2026 Rising Kashmir",
+    "importance": 30,
+    "developing": true,
+    "wordCount": 12,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-rally-or-roller-coaster-what-could-make-or-break-markets-in--de311e821cd2",
+    "headline": "Rally or Roller Coaster? What Could Make or Break Markets in 2027. - The New York Times",
+    "subheadline": "Rally or Roller Coaster?",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T21:14:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODZSNG42amVNQUpZcTdmN0FRNHF1RmQ0YkN5QWNPcDBJUXRSbnRjcnR5b1oyTzE4TjZjSzVOS2ZhYndCNzJVaVBxVkRYb2Z3Tm1XY090TlJxSzRfTmZ5cW8wWUEtYjBOMERvNTV4dThJMldtZldHNDUyd0ZFNDJyd1NvSnBZT2lFam9qUTVR?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODZSNG42amVNQUpZcTdmN0FRNHF1RmQ0YkN5QWNPcDBJUXRSbnRjcnR5b1oyTzE4TjZjSzVOS2ZhYndCNzJVaVBxVkRYb2Z3Tm1XY090TlJxSzRfTmZ5cW8wWUEtYjBOMERvNTV4dThJMldtZldHNDUyd0ZFNDJyd1NvSnBZT2lFam9qUTVR?oc=5"
+      }
+    ],
+    "summary": "Rally or Roller Coaster? What Could Make or Break Markets in 2027. The New York Times",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 16,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
     "slug": "2026-12-30-apple-to-pay-samsung-30-more-for-mobile-dram-as-ai-server-demand-squeezes-supply-5e8a1c47b2f9",
     "headline": "Apple to pay Samsung about 30% more for mobile DRAM as AI server demand squeezes supply",
     "subheadline": "Sigmaintell says Samsung requested the increase and Apple accepted; Q1 2027 mobile DRAM contract prices are forecast to jump as much as 21%",
@@ -48,6 +256,168 @@
       "alt": "An illustration of a smartphone revealing a glowing memory chip, wired to AI server racks behind it with a rising price arrow",
       "credit": "Daily Bugle AI Desk"
     }
+  },
+  {
+    "slug": "2026-12-30-fed-minutes-show-nearly-all-officials-back-more-rate-hikes-s-e95c9761fd9a",
+    "headline": "Fed minutes show nearly all officials back more rate hikes, some weighed bigger moves - CEO Economy",
+    "subheadline": "Fed minutes show nearly all officials back more rate hikes, some weighed bigger moves CEO Economy",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T20:23:45.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdHdxRks2ZWg5M2U1SVcycTg0VW9nV0Q4bEJGZ3dZY0JIRkQ5QjNhaHg2bjJNSkp1eWx6ejNOSmp0a3lfMUNOWkJHVmlLZEZEU2xzaDhaX3JRTWNvMXY5d0dVcTFyYjBmOVRmNFJMWFB3alJKQmhmb3h4bVdqeTdHX3BMQXR2bUljNDVYdVlxQWdsRlYzQjZUVnViSDFJR3k5MTB3?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdHdxRks2ZWg5M2U1SVcycTg0VW9nV0Q4bEJGZ3dZY0JIRkQ5QjNhaHg2bjJNSkp1eWx6ejNOSmp0a3lfMUNOWkJHVmlLZEZEU2xzaDhaX3JRTWNvMXY5d0dVcTFyYjBmOVRmNFJMWFB3alJKQmhmb3h4bVdqeTdHX3BMQXR2bUljNDVYdVlxQWdsRlYzQjZUVnViSDFJR3k5MTB3?oc=5"
+      }
+    ],
+    "summary": "Fed minutes show nearly all officials back more rate hikes, some weighed bigger moves CEO Economy",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 16,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-fed-minutes-signal-potential-for-larger-rate-hikes-in-2027-b-d99efbd1ee74",
+    "headline": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027 - Barron's",
+    "subheadline": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027 Barron's",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T20:20:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0dzRmVzZmFtWDlDRm1EbWhZSW1HRTQ5SV83WW5QZ1E2ZEE0WkE0bFpobFhFZHdVcUtXMWN2bWQ5d1VwcG81dk51S3ZxazhzczRRN0ZWdV92U1VTUE5ZSV9Bb3BNOEd4WTNBRHUyenlBNzNWVlJ0S0VlQTFWTnhQOWRRTHJHeXM0bDR5bmNObGw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa0dzRmVzZmFtWDlDRm1EbWhZSW1HRTQ5SV83WW5QZ1E2ZEE0WkE0bFpobFhFZHdVcUtXMWN2bWQ5d1VwcG81dk51S3ZxazhzczRRN0ZWdV92U1VTUE5ZSV9Bb3BNOEd4WTNBRHUyenlBNzNWVlJ0S0VlQTFWTnhQOWRRTHJHeXM0bDR5bmNObGw?oc=5"
+      }
+    ],
+    "summary": "Fed Minutes Signal Potential for Larger Rate Hikes in 2027 Barron's",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 11,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-s-66c2f89b8b31",
+    "headline": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+    "subheadline": "Annualized revenue run-rate for Palantir&#x2019;s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair&#x20",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T20:11:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
+    },
+    "sources": [
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
+      }
+    ],
+    "summary": "Annualized revenue run-rate for Palantir&#x2019;s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair&#x2019;s Louie DiPalma.",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 26,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on--7a5a32e00edb",
+    "headline": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 - Yahoo Finance",
+    "subheadline": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 Yahoo Finance",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T19:56:13.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0VzWE1ZWjh0OTFxYkd3S2UtbnVoZXJLbF9HZi1BVk0wS3BCRUFOM1RhSjlESi1QMjRRSl9FSnJJd25ZTzBJM2U1dTZxdWtYR1ZtMnQySF8yUmEtcWhqeVc2cVhyWGIxNl9reWpvQmNhNFJpc19WMFQ5R2hOQ3RkQ3hGb2w1bmhXYVhJbXotNFZyZkszQ09RUTVkMkJuSUtEYmF0U0NLS0VoVjZ1RGV6VzNwd0hiNlNjWlRQZDU4ZThJZVlWTVJGVFZxS25pWHZJ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV0VzWE1ZWjh0OTFxYkd3S2UtbnVoZXJLbF9HZi1BVk0wS3BCRUFOM1RhSjlESi1QMjRRSl9FSnJJd25ZTzBJM2U1dTZxdWtYR1ZtMnQySF8yUmEtcWhqeVc2cVhyWGIxNl9reWpvQmNhNFJpc19WMFQ5R2hOQ3RkQ3hGb2w1bmhXYVhJbXotNFZyZkszQ09RUTVkMkJuSUtEYmF0U0NLS0VoVjZ1RGV6VzNwd0hiNlNjWlRQZDU4ZThJZVlWTVJGVFZxS25pWHZJ?oc=5"
+      }
+    ],
+    "summary": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027 Yahoo Finance",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 17,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-fed-officials-worried-this-month-that-inflation-progress-has-f8a078ebd7cf",
+    "headline": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
+    "subheadline": "Fed Officials Worried This Month That Inflation Progress Has Stalled WSJ",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T19:54:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5"
+      }
+    ],
+    "summary": "Fed Officials Worried This Month That Inflation Progress Has Stalled WSJ",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 11,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-prediction-market-traders-are-split-on-rate-outlook-for-2027-ba768e69fb81",
+    "headline": "Prediction market traders are split on rate outlook for 2027",
+    "subheadline": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T19:47:49.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+    },
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+      }
+    ],
+    "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 19,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
     "slug": "2026-12-30-fed-minutes-almost-all-officials-see-more-rate-hikes-9d7c2e51a4b8",
@@ -99,6 +469,114 @@
     }
   },
   {
+    "slug": "2026-12-30-fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-sessio-c5881c9c45b2",
+    "headline": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+    "subheadline": "\"Almost all\" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting.",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T19:32:04.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+    },
+    "sources": [
+      {
+        "name": "CoinDesk",
+        "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+      }
+    ],
+    "summary": "\"Almost all\" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting.",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 24,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-x2018-this-keeps-me-awake-at-night-x2019-could-rogue-ai-agen-b5613691af47",
+    "headline": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+    "subheadline": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T19:30:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+    },
+    "sources": [
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+      }
+    ],
+    "summary": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 16,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-the-fed-has-indicated-that-it-may-accelerate-the-pace-of-rat-0d147a4b8a9f",
+    "headline": "The Fed has indicated that it may accelerate the pace of rate hikes due to persistent inflation - Oninvest",
+    "subheadline": "The Fed has indicated that it may accelerate the pace of rate hikes due to persistent inflation Oninvest",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T19:28:20.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRlVxOGdqcEUwZ3BiUmxYRl9YM3hiYUc5enc3ZHY0TjdtVHczTjQyREpuSXhraUNNQy0wNUdNb2x6ZHlEd08wRGFxcW1ONFZmUnRCRGd6LTdVNGZ0RTBTSTM3RU9UVDExSVBEblc3N21xQmN4SnZaQTdWdDRGU2k5bXd4T25RckJQZXJ0ZExnVWNMU2VXMklYbGtQZkpVbnhRYmthc0k0WW9tTG1qQVJ1b2lXdGZ2bWVja2NldDRkVEMtSGo5LWc?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRlVxOGdqcEUwZ3BiUmxYRl9YM3hiYUc5enc3ZHY0TjdtVHczTjQyREpuSXhraUNNQy0wNUdNb2x6ZHlEd08wRGFxcW1ONFZmUnRCRGd6LTdVNGZ0RTBTSTM3RU9UVDExSVBEblc3N21xQmN4SnZaQTdWdDRGU2k5bXd4T25RckJQZXJ0ZExnVWNMU2VXMklYbGtQZkpVbnhRYmthc0k0WW9tTG1qQVJ1b2lXdGZ2bWVja2NldDRkVEMtSGo5LWc?oc=5"
+      }
+    ],
+    "summary": "The Fed has indicated that it may accelerate the pace of rate hikes due to persistent inflation Oninvest",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 18,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-is-the-stock-market-open-on-new-year-s-eve-and-is-the-day-a--24c175cdc730",
+    "headline": "Is the stock market open on New Year's Eve, and is the day a federal holiday? - NBC 5 Chicago",
+    "subheadline": "Is the stock market open on New Year's Eve, and is the day a federal holiday?",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T19:06:51.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmtDUGliZVljSUhON21XMkUtWjVDY2l4YjkwMlpRc1lta3NHYVh1NzBJN0dSYkxnTjJKTHk3Q1FzZ3pJaHNUdVdDM2VWTWhNMHhxeW53T3dnWFFpUHhjbUNObXpkQTd6a3BjUDVwenZCd0J5YzJ1cDlCMDVJbVJsZ1ozZmdHc2c1N3A1VlJMT2MwSzFHck1JaHNmaTVLRkZnVklmQk5oMl9JRDRqTkxVSC1fY2xWNHFJWExrY1p30gHGAUFVX3lxTE85S2JnbG1MN1pBUFFFSDczcXg0S1VONFJjTGtGR29aWkx5T3JJTFNlMGctUUJjZlJjQ2lISng4R3Q2eDc4dDBaVFFEUElHZ2FJOGpNbkl0eERoekJSYmRBWmx0aDlFdWo4RzNuQVZSSWZzN1pkTHViUGZ5QWF4RXdhWVFQNE9LbC1wV0JUUFNZakU3TUxOZUlfU2ZRWkY5dlY4S0t2XzdaWlgwZVh0UmR4d3FNU3FQM3lwcVFVRGF5bVJsdnp1dw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmtDUGliZVljSUhON21XMkUtWjVDY2l4YjkwMlpRc1lta3NHYVh1NzBJN0dSYkxnTjJKTHk3Q1FzZ3pJaHNUdVdDM2VWTWhNMHhxeW53T3dnWFFpUHhjbUNObXpkQTd6a3BjUDVwenZCd0J5YzJ1cDlCMDVJbVJsZ1ozZmdHc2c1N3A1VlJMT2MwSzFHck1JaHNmaTVLRkZnVklmQk5oMl9JRDRqTkxVSC1fY2xWNHFJWExrY1p30gHGAUFVX3lxTE85S2JnbG1MN1pBUFFFSDczcXg0S1VONFJjTGtGR29aWkx5T3JJTFNlMGctUUJjZlJjQ2lISng4R3Q2eDc4dDBaVFFEUElHZ2FJOGpNbkl0eERoekJSYmRBWmx0aDlFdWo4RzNuQVZSSWZzN1pkTHViUGZ5QWF4RXdhWVFQNE9LbC1wV0JUUFNZakU3TUxOZUlfU2ZRWkY5dlY4S0t2XzdaWlgwZVh0UmR4d3FNU3FQM3lwcVFVRGF5bVJsdnp1dw?oc=5"
+      }
+    ],
+    "summary": "Is the stock market open on New Year's Eve, and is the day a federal holiday? NBC 5 Chicago",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 19,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
     "slug": "2026-12-30-medicare-advantage-to-cut-back-on-drugstore-freebies-from-ba-08a02b8bd985",
     "headline": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins &#x2014; what&#x2019;s next?",
     "subheadline": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
@@ -126,6 +604,33 @@
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
+    "slug": "2026-12-30-geospatial-intelligence-the-next-big-layer-of-india-s-digita-7378ba4e65bc",
+    "headline": "Geospatial Intelligence: The Next Big Layer Of India's Digital Infrastructure - BW Businessworld",
+    "subheadline": "Geospatial Intelligence: The Next Big Layer Of India's Digital Infrastructure BW Businessworld",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T18:53:17.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India AI",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVWJXQzduaDlaSzhwcXVic2dUQkpGQlVjUUlFOEY4ck13S1gyZ3JsWTBhcUNsN3dqVm9pLW8ta0hBbVF6bUFKbmV4bEdJV1hTOFJQVFh4TUp5QTlkTTVyWDQ2Y203NUZfaDN3aURnRUxZNnQ2WWdKbWlVNC1BbXhEUktDNWMxSVFzY045cmhNNWdRbjFpczA5M2VwSnI2aTBmUmFSSzZpblJ3MlZoRmg4NE1wN2UxQjhTdlBkYw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India AI",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVWJXQzduaDlaSzhwcXVic2dUQkpGQlVjUUlFOEY4ck13S1gyZ3JsWTBhcUNsN3dqVm9pLW8ta0hBbVF6bUFKbmV4bEdJV1hTOFJQVFh4TUp5QTlkTTVyWDQ2Y203NUZfaDN3aURnRUxZNnQ2WWdKbWlVNC1BbXhEUktDNWMxSVFzY045cmhNNWdRbjFpczA5M2VwSnI2aTBmUmFSSzZpblJ3MlZoRmg4NE1wN2UxQjhTdlBkYw?oc=5"
+      }
+    ],
+    "summary": "Geospatial Intelligence: The Next Big Layer Of India's Digital Infrastructure BW Businessworld",
+    "importance": 30,
+    "developing": true,
+    "wordCount": 12,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
     "slug": "2026-12-30-trump-signs-ban-on-prediction-market-gambling-involving-war--bc25b8d46514",
     "headline": "Trump signs ban on prediction market gambling involving war and death",
     "subheadline": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered",
@@ -150,6 +655,33 @@
     "importance": 34,
     "developing": true,
     "wordCount": 56,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-cybersecurity-market-may-reach-26-65-bn-in-27-as-agentic-ai--6628666bd763",
+    "headline": "Cybersecurity market may reach $26.65 bn in '27 as agentic AI attacks rise - Business Standard",
+    "subheadline": "Cybersecurity market may reach $26.65 bn in '27 as agentic AI attacks rise Business Standard",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T18:12:02.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India AI",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNjVBQzNGQWdFbVl6THJzNWIxWDEtYVNYVjJIbGo5akFYVU5vdTZCb2Q1TGVfSWV3MC1QY2xTX0JmOEJvNUdHelJMUThPT2lFME85dU9RbDJaS2VGcEZQdmhhb3RHVm4yOUVnRFgyNjdpQzd5UExrTXhTb25VeGM3XzdmRlNlaElyWkxJQkN2bXI1VW1KejVMdkl4RXRkT29fSEVGaERjcU5Edmx6SXh1NHhtZC1OVXI3eXRiRHVOZWt4S1BZRVNPcnVjYkRzWk1fWmdYc2JkaUIzTW84VExMatIB5gFBVV95cUxNN1NQVVc0cndILW5zM3pTMl9PQXUwUy1YbzVVLVcyQmM5Zlp1NElzTmctSG53LUtQSHkwbmc3VFVTWnhuXzBZb0ZGZkZQRDNXU3V3dmtqSm1NelJjVG53ZlZ4dXhXaUpUaDRpaE9wM3VpcTJCZDZMa2xtOUl4TEsxUnRCb0dzTXliNEFneGxJOU9BQ0FWMnpKc0lyMHgyY0pmeElZZmN5RXJIaVFrRnRfVDg5aHNrMU5OZzRCN3cwM0x3aVpZTXpNN0RIMmVJSXRiSWpZYnltWkNIX3VRZ190dmF0bGhHUQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India AI",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNjVBQzNGQWdFbVl6THJzNWIxWDEtYVNYVjJIbGo5akFYVU5vdTZCb2Q1TGVfSWV3MC1QY2xTX0JmOEJvNUdHelJMUThPT2lFME85dU9RbDJaS2VGcEZQdmhhb3RHVm4yOUVnRFgyNjdpQzd5UExrTXhTb25VeGM3XzdmRlNlaElyWkxJQkN2bXI1VW1KejVMdkl4RXRkT29fSEVGaERjcU5Edmx6SXh1NHhtZC1OVXI3eXRiRHVOZWt4S1BZRVNPcnVjYkRzWk1fWmdYc2JkaUIzTW84VExMatIB5gFBVV95cUxNN1NQVVc0cndILW5zM3pTMl9PQXUwUy1YbzVVLVcyQmM5Zlp1NElzTmctSG53LUtQSHkwbmc3VFVTWnhuXzBZb0ZGZkZQRDNXU3V3dmtqSm1NelJjVG53ZlZ4dXhXaUpUaDRpaE9wM3VpcTJCZDZMa2xtOUl4TEsxUnRCb0dzTXliNEFneGxJOU9BQ0FWMnpKc0lyMHgyY0pmeElZZmN5RXJIaVFrRnRfVDg5aHNrMU5OZzRCN3cwM0x3aVpZTXpNN0RIMmVJSXRiSWpZYnltWkNIX3VRZ190dmF0bGhHUQ?oc=5"
+      }
+    ],
+    "summary": "Cybersecurity market may reach $26.65 bn in '27 as agentic AI attacks rise Business Standard",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 15,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
@@ -258,6 +790,60 @@
     "importance": 33,
     "developing": true,
     "wordCount": 20,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-rbi-flags-household-debt-risks-even-as-private-capex-shows-s-86491b63ab12",
+    "headline": "RBI flags household debt risks even as private capex shows signs of revival - Fortune India",
+    "subheadline": "RBI flags household debt risks even as private capex shows signs of revival Fortune India",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T17:48:02.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDlrLTU0aGtZTUhOa1NhRzNrVWVPR2hjQ05RVE9aUVc3aGJGTUN6VVdpQkE0bHRNRHZJV1dlWFBtUHo3Q2QxamExam9QN2FJTm1DX1B5eEwtZDdBSDkwVEZNUkNZRS1zeG9XeERSY3pDbWdWLTJLVkVnUWdBNjAtZGRWckRoRnM4U2E4eEh0QlZITklaRzVfVVpRVkY2U1R6MVMtTnlYeVZrajJKQXdOM293WVR2XzBCaEMw0gHIAUFVX3lxTE1YUUtCdi1sTVlBemlzR21kSjhaQ0JpN2N4MXVQMkJkczJBeER5ZGFnNHJ5M1VWZFUzRjJhTkkzVmZFb2pwQW1faURXVkRaQk9Ob2cybDZ3X0lqeml3R1NnOUFwb09SS21COXBTdVhleDJhNTd3VXo1bFNkcXdTU0VQcUNuMTFjejdWaENIZEVYU2ttVFptQ3g0RWdxU1J1d1lKM1NxT09rRjB3ZVhXMkJpNkhyVDc3WFJoRXdCUkI1Y29Gci0tbGJq?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDlrLTU0aGtZTUhOa1NhRzNrVWVPR2hjQ05RVE9aUVc3aGJGTUN6VVdpQkE0bHRNRHZJV1dlWFBtUHo3Q2QxamExam9QN2FJTm1DX1B5eEwtZDdBSDkwVEZNUkNZRS1zeG9XeERSY3pDbWdWLTJLVkVnUWdBNjAtZGRWckRoRnM4U2E4eEh0QlZITklaRzVfVVpRVkY2U1R6MVMtTnlYeVZrajJKQXdOM293WVR2XzBCaEMw0gHIAUFVX3lxTE1YUUtCdi1sTVlBemlzR21kSjhaQ0JpN2N4MXVQMkJkczJBeER5ZGFnNHJ5M1VWZFUzRjJhTkkzVmZFb2pwQW1faURXVkRaQk9Ob2cybDZ3X0lqeml3R1NnOUFwb09SS21COXBTdVhleDJhNTd3VXo1bFNkcXdTU0VQcUNuMTFjejdWaENIZEVYU2ttVFptQ3g0RWdxU1J1d1lKM1NxT09rRjB3ZVhXMkJpNkhyVDc3WFJoRXdCUkI1Y29Gci0tbGJq?oc=5"
+      }
+    ],
+    "summary": "RBI flags household debt risks even as private capex shows signs of revival Fortune India",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 15,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-japan-s-smbc-set-to-invest-up-to-5-7-billion-in-india-s-yes--d6bde4676a9e",
+    "headline": "Japan's SMBC set to invest up to $5.7 billion in India's Yes Bank in record cross-border deal - Reuters",
+    "subheadline": "Japan's SMBC set to invest up to $5.7 billion in India's Yes Bank in record cross-border deal Reuters",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T17:46:28.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters Technology (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1hsZVlWUlJFWUtRZEhVZEYydmxhMDFZQ1JOd0VodUViZDRvOWlYbHpxT05RUlpQTG5qbldTUjJIMGRxZGppZHNkanREU2RPMFdJZmF6a2Rod1N6MlhqdXQtUjd5ODhkbVd2MGhFOXB6RWQ1WnRZcTlTa2IwNU1lSERHTHZtWXRMYmRrUG5Zb3JRQVNjVHZSSnhvNzQ3Ry1ZcjRLM1JlZG1CRzdxM3c?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Reuters Technology (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1hsZVlWUlJFWUtRZEhVZEYydmxhMDFZQ1JOd0VodUViZDRvOWlYbHpxT05RUlpQTG5qbldTUjJIMGRxZGppZHNkanREU2RPMFdJZmF6a2Rod1N6MlhqdXQtUjd5ODhkbVd2MGhFOXB6RWQ1WnRZcTlTa2IwNU1lSERHTHZtWXRMYmRrUG5Zb3JRQVNjVHZSSnhvNzQ3Ry1ZcjRLM1JlZG1CRzdxM3c?oc=5"
+      }
+    ],
+    "summary": "Japan's SMBC set to invest up to $5.7 billion in India's Yes Bank in record cross-border deal Reuters",
+    "importance": 41,
+    "developing": true,
+    "wordCount": 18,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
@@ -743,6 +1329,33 @@
     "summary": "Nearly 45% of gold loans used for consumption, RBI warns of risks BusinessLine",
     "importance": 33,
     "developing": true,
+    "wordCount": 13,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-indians-turn-to-chatgpt-for-predictions-as-ai-challenges-tra-4d1609501540",
+    "headline": "Indians turn to ChatGPT for predictions as AI challenges traditional astrologers' business - DW.com",
+    "subheadline": "Indians turn to ChatGPT for predictions as AI challenges traditional astrologers' business DW.com",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T15:16:37.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India AI",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZm5qblNNNkU4VnRpbkZvc3JSaENGcTF3Umtsc1NnTGU4T0ozaWZ5TVUzUzNWZjlDNWdOd2F4T0ZLUmhtWTh0V0pLcXB3TkhvNWRjNHl3c1ZHcHdzT3hUWkNlcEJlQmswcE9BcnZKcFBlM3FpOFlHTzgwTXgtLVQ3TTBEWG9Gd9IBhgFBVV95cUxOSmt0em5ibzVsdjRWOFB2Ty1RNVhkUFdjRGdmWjFfTHM2WGVmUXRucEdXbkxDNU90Nno4amU1eFJFVi11ZVA0eUlMZkxKZ01rbXVnUWM4c1lLM013QU11Z1BfWlJuV3lKRE4xbHhudDFhX0EydWQtYkRqYlhxN0lyU2lRR0h1UQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India AI",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZm5qblNNNkU4VnRpbkZvc3JSaENGcTF3Umtsc1NnTGU4T0ozaWZ5TVUzUzNWZjlDNWdOd2F4T0ZLUmhtWTh0V0pLcXB3TkhvNWRjNHl3c1ZHcHdzT3hUWkNlcEJlQmswcE9BcnZKcFBlM3FpOFlHTzgwTXgtLVQ3TTBEWG9Gd9IBhgFBVV95cUxOSmt0em5ibzVsdjRWOFB2Ty1RNVhkUFdjRGdmWjFfTHM2WGVmUXRucEdXbkxDNU90Nno4amU1eFJFVi11ZVA0eUlMZkxKZ01rbXVnUWM4c1lLM013QU11Z1BfWlJuV3lKRE4xbHhudDFhX0EydWQtYkRqYlhxN0lyU2lRR0h1UQ?oc=5"
+      }
+    ],
+    "summary": "Indians turn to ChatGPT for predictions as AI challenges traditional astrologers' business DW.com",
+    "importance": 28,
+    "developing": false,
     "wordCount": 13,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
@@ -1272,6 +1885,33 @@
     "summary": "Is AI Running Loan Approvals At Indian Banks? RBI's Survey Offers Clues NDTV Profit",
     "importance": 43,
     "developing": true,
+    "wordCount": 14,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-ai-dependence-on-three-global-tech-firms-raises-concentratio-3f3b3194cc9f",
+    "headline": "AI dependence on three global tech firms raises concentration, data security risks: RBI - bfsi.economictimes.indiatimes.com",
+    "subheadline": "AI dependence on three global tech firms raises concentration, data security risks: RBI bfsi.economictimes.indiatimes.com",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T12:29:53.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONTdKdUNZNjFjc2YyYnhuMXllUzljQ1VmZUk1NDNVbi05WnVFOHJaNFliNFFPeHFtTzQyNnpGREtzX0hYYTdpZy1IQmRSZkh4V2F4NVJXUDhBU2xlOS1sY0ZRNDBCaGpLbDFfcHdxN3JibTk0S3FpV042UU9ROEs1ZkwwY2paVS1pelEzY0dFR291d01WRnFqeGhDVW5aUXFaX0VjUkNyU011c240ZlN2LXRmWUhQOHdNTUxRcWNNc2hNeUplTzN6cEd3VlB4NDlKc0VxY0x2R1RZWGQyTV9J0gHkAUFVX3lxTFA2NzNUWkpfTmJ0a0ljZGptX2hqM0ZzMXlHNjJQUTdSbUVMS1RVcGZjUlE0dmVTTzNoNGl2blBscW04SWx5QjZ5U1hQbjZDM01YeXN6QkRVMzdZdklQbGFOTmxDYnp0Z3JNWDkxbXpHSnctaHdZc1VXWGNSN2Z6dzJJbU5wRGpYb2xNeXZIdFVRNk1VNXprelBHc3h1ZDVVc2JhcFVGOEwxRVVzbDlJdXpWT3lnb3Z6T1hNeW1URENNMk9paGtWdjdzQ0Q4OWFpYmdqUEdlbm9PRkFqMVY4dlBtYS1neg?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONTdKdUNZNjFjc2YyYnhuMXllUzljQ1VmZUk1NDNVbi05WnVFOHJaNFliNFFPeHFtTzQyNnpGREtzX0hYYTdpZy1IQmRSZkh4V2F4NVJXUDhBU2xlOS1sY0ZRNDBCaGpLbDFfcHdxN3JibTk0S3FpV042UU9ROEs1ZkwwY2paVS1pelEzY0dFR291d01WRnFqeGhDVW5aUXFaX0VjUkNyU011c240ZlN2LXRmWUhQOHdNTUxRcWNNc2hNeUplTzN6cEd3VlB4NDlKc0VxY0x2R1RZWGQyTV9J0gHkAUFVX3lxTFA2NzNUWkpfTmJ0a0ljZGptX2hqM0ZzMXlHNjJQUTdSbUVMS1RVcGZjUlE0dmVTTzNoNGl2blBscW04SWx5QjZ5U1hQbjZDM01YeXN6QkRVMzdZdklQbGFOTmxDYnp0Z3JNWDkxbXpHSnctaHdZc1VXWGNSN2Z6dzJJbU5wRGpYb2xNeXZIdFVRNk1VNXprelBHc3h1ZDVVc2JhcFVGOEwxRVVzbDlJdXpWT3lnb3Z6T1hNeW1URENNMk9paGtWdjdzQ0Q4OWFpYmdqUEdlbm9PRkFqMVY4dlBtYS1neg?oc=5"
+      }
+    ],
+    "summary": "AI dependence on three global tech firms raises concentration, data security risks: RBI bfsi.economictimes.indiatimes.com",
+    "importance": 28,
+    "developing": false,
     "wordCount": 14,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },

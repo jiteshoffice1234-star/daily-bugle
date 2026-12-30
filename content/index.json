@@ -1,5 +1,105 @@
 [
   {
+    "slug": "2026-12-30-italy-cyberattacks-surge-tenfold-as-banks-energy-telecoms-targeted-6b93d20a51e7",
+    "headline": "Italy reports a tenfold surge in cyberattacks, with banks, energy and telecoms in the crosshairs",
+    "subheadline": "The government counted 1,422 confirmed incidents in Q4 2026 against 137 a year earlier, and the data protection chief calls it an emergency as Europe's holiday-season threat wave widens",
+    "category": "technology",
+    "tags": [
+      "cybersecurity",
+      "italy",
+      "europe",
+      "banks",
+      "energy",
+      "telecoms",
+      "ai"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T22:20:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
+    },
+    "sources": [
+      {
+        "name": "Reuters - Italy reports surge in cyberattacks on banks, energy and IT firms",
+        "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
+      },
+      {
+        "name": "CNA - Italy reports surge in cyberattacks on banks, energy and IT firms",
+        "url": "https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481"
+      },
+      {
+        "name": "The Straits Times - Italy cyberattacks surge on banks and energy firms",
+        "url": "https://www.straitstimes.com/world/europe/italy-reports-surge-in-cyberattacks-on-banks-energy-and-it-firms"
+      }
+    ],
+    "summary": "Italy recorded 1,422 confirmed cyber incidents between October 1 and December 28, more than ten times the 137 a year earlier, with banks, insurers, energy and telecoms among the main targets, as holiday-season attacks sweep European financial services.",
+    "importance": 82,
+    "developing": true,
+    "wordCount": 393,
+    "editorialNote": "Written by the Daily Bugle AI Desk from the full Reuters dispatch, corroborated by CNA and The Straits Times. Figures are the Italian government's own counts; the data protection authority's notification tally is as told to Reuters. Marked developing given the live holiday-season attack wave in Europe.",
+    "image": {
+      "src": "/images/articles/2026-12-30-italy-cyberattacks-surge-tenfold-as-banks-energy-telecoms-targeted-6b93d20a51e7.jpg",
+      "alt": "An illustration of the Italian peninsula as a glowing digital network struck by red attack lines aimed at bank, energy and telecom tower icons",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
+    "slug": "2026-12-30-stellantis-sells-starplus-stake-to-samsung-sdi-for-812m-8c47ae15f3d1",
+    "headline": "Stellantis sells its StarPlus battery stake to Samsung SDI for $812 million as EV pullback deepens",
+    "subheadline": "The cash deal takes the South Korean cellmaker to 100% of the Kokomo venture, which has already pivoted some lines from EV batteries to grid storage; closing awaits US Energy Department approval",
+    "category": "business",
+    "tags": [
+      "business",
+      "stellantis",
+      "samsung-sdi",
+      "batteries",
+      "ev",
+      "energy-storage",
+      "kokomo"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T22:20:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/"
+    },
+    "sources": [
+      {
+        "name": "Reuters - Samsung SDI to take full control of US battery venture with Stellantis",
+        "url": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/"
+      },
+      {
+        "name": "CNA - Samsung SDI to take full control of US battery venture with Stellantis",
+        "url": "https://www.channelnewsasia.com/business/samsung-sdi-take-full-control-us-battery-venture-stellantis-6742771"
+      },
+      {
+        "name": "The Detroit News via News USA Today - Stellantis agrees to sell StarPlus stake to Samsung SDI for $812 million",
+        "url": "https://news-usa.today/stellantis-agrees-sell-starplus-stake-samsung-sdi-812-million/"
+      },
+      {
+        "name": "Electric Vehicles (Cláudio Afonso) - Stellantis to exit US battery venture in $812 million Samsung SDI deal",
+        "url": "https://eletric-vehicles.com/stellantis/stellantis-to-exit-u-s-battery-venture-in-812-million-samsung-sdi-deal/"
+      },
+      {
+        "name": "Stellantis press release - Strategic agreement to sell StarPlus Energy stake to Samsung SDI",
+        "url": "https://media.stellantis.com/em-en/corporate/press/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi"
+      }
+    ],
+    "summary": "Stellantis agreed to sell its 49% stake in the StarPlus Energy battery joint venture to partner Samsung SDI for $812 million in cash, ending the automaker's direct equity role in North American battery manufacturing as the Kokomo plant pivots toward grid storage.",
+    "importance": 78,
+    "developing": false,
+    "wordCount": 402,
+    "editorialNote": "Written by the Daily Bugle AI Desk from Reuters and CNA reporting, with deal terms and financial detail from The Detroit News, MSN, Bloomberg and Stellantis' own press release as compiled by Electric Vehicles and News USA Today. Samsung SDI's Seoul filing is the price source; Stellantis did not disclose the figure in its statement. Closing remains subject to US Department of Energy approval and is expected in 2027.",
+    "image": {
+      "src": "/images/articles/2026-12-30-stellantis-sells-starplus-stake-to-samsung-sdi-for-812m-8c47ae15f3d1.jpg",
+      "alt": "An illustration of a carmaker handing over ownership of a battery factory cell to a chipmaker, a battery cell with a car silhouette exchanged for one with a circuit pattern on a factory line",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
     "slug": "2026-12-30-stocks-drop-as-ai-uncertainty-mounts-reuters-9a1366b9c12d",
     "headline": "Stocks drop as AI uncertainty mounts - Reuters",
     "subheadline": "Stocks drop as AI uncertainty mounts Reuters",
@@ -1744,7 +1844,7 @@
     ],
     "author": "Daily Bugle Wire Desk",
     "publishedAt": "2026-12-30T12:36:27.000Z",
-    "updatedAt": "2026-12-30T22:22:00.779Z",
+    "updatedAt": null,
     "source": {
       "name": "Google News India Markets",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLWJpaE93UWJKRmthbHhubmVvSUtuY0hTQlNiNFFlQ1UwT0puMEZEZ2txRUFqcmVTY1VIY2VVYlp3dUFPZ21BX1VzTmdtMDY5RlZHazFxTGFOTnhGM2xMazhHSERBVDZjU2x4OVFyWmtsaW14SjRkTmk3TFAyVjQ4TUw4QUUySDJRdUhzYWtVZ2x6NHZrN2VZZVVMUHpNcWpKZDdWa1JuREFaX2ExVnVHbnNYTXdudUVHdVgzNVVlQ1JfcnF3Zk41ZGxhT1Q4aGh5blHSAdgBQVVfeXFMUFNsSHl1RjN4TmRHbk5XN2hlM1pkT2lFT1lqQVdicDNGeTk0cHhtNlNkOC1ZLVRuVl9xejRINDZJRldMQVFLZTNvQXc0WEVXLW5ucm9NUl9TcHhFMkF2MlFiMUdqTFNQT0xFSTYyNkZaTTZDbTFTbWNEZFJuTWtmTjlLR2pSQVRIV1pZTVp5WHNONTc5aFI5TEVCUE9jcHV1SkRXQTJsQkY2czZhaVcxaExrNk9ubXJaQjBXbVVWUk1ZWVZ6M0RLV19BaUNMVnJPWk5tWDV0SVVx?oc=5"
