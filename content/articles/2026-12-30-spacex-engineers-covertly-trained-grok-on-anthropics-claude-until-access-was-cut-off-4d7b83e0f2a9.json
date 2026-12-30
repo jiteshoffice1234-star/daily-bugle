@@ -1,0 +1,58 @@
+{
+ "slug": "2026-12-30-spacex-engineers-covertly-trained-grok-on-anthropics-claude-until-access-was-cut-off-4d7b83e0f2a9",
+ "headline": "SpaceX engineers covertly trained Grok on Anthropic's Claude until access was cut off",
+ "subheadline": "The New York Times reports a year of 'distillation' through personal accounts and third-party services, an October Grok Bot hand-off that tipped Anthropic off, and a $120.5 billion compute deal now in question",
+ "category": "technology",
+ "tags": [
+  "technology",
+  "spacex",
+  "anthropic",
+  "openai",
+  "grok",
+  "ai",
+  "distillation"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-30T15:35:00.000Z",
+ "updatedAt": null,
+ "summary": "SpaceX engineers secretly used Anthropic's Claude models to train its rival chatbot Grok for over a year, The New York Times reported; Anthropic cut off SpaceX and Tesla access, and now holds audit rights while a $120.5 billion compute deal hangs over both firms.",
+ "importance": 85,
+ "developing": false,
+ "editorialNote": "Written by the Daily Bugle AI Desk from The New York Times' report of December 30, as detailed and corroborated by stockanalysis.com, Bloomberg and Reuters; the Times' original is paywalled.",
+ "body": [
+  {
+   "t": "p",
+   "text": "Engineers at Elon Musk's SpaceX secretly used AI models from Anthropic, the maker of Claude, to help train SpaceX's rival chatbot Grok for more than a year, The New York Times reported on Tuesday. Training one model on another model's answers is known as distillation. The practice is common in the industry, but Anthropic's terms of service forbid it, as do those of most AI companies."
+  },
+  {
+   "t": "h2",
+   "text": "How the access ran out"
+  },
+  {
+   "t": "p",
+   "text": "Senior Anthropic leaders complained to SpaceX's leaders last month, once they learned how far the work went, according to the Times. Engineers at SpaceX and Tesla were told their access to Anthropic's models would be \"disabled effective immediately.\" SpaceX shut down projects in which hundreds of workers had trained Grok on Claude. Tesla restored access a few days later, and some SpaceX engineers got it back, but those who worked on training Grok were cut off for good, and Anthropic gained the right to audit how SpaceX uses its models."
+  },
+  {
+   "t": "p",
+   "text": "It was not the first cutoff. In January, Tony Wu, a co-founder of SpaceX's AI division, told engineers in an internal memo that Anthropic had blocked the company's tools; some then used Claude through personal accounts, and when those were shut down, SpaceX turned to third-party services such as Blackbox AI. One project aimed to collect 1 million step-by-step examples of Claude completing coding tasks to train Grok's coding model, and stopped at 100,000. At Anthropic's standard prices, the full set could have cost millions of dollars, by the Times' estimate."
+  },
+  {
+   "t": "h2",
+   "text": "A $120.5 billion tie that cuts both ways"
+  },
+  {
+   "t": "p",
+   "text": "Relations improved in April, when SpaceX agreed to lease computing power to Anthropic for the first time and many engineers regained access. The latest dispute began after Grok Bot, SpaceX's AI assistant, started handing tasks to other companies' models in October, with Claude quickly becoming one of its main models; Anthropic executives warned within a month that the arrangement could give SpaceX a step-by-step record of how Claude completes tasks. SpaceX has since restricted OpenAI's models too, barring most employees this month and warning that using either rival's models could bring disciplinary action."
+  },
+  {
+   "t": "p",
+   "text": "The two companies remain tied by one of Anthropic's largest computing deals: Anthropic agreed to spend up to 120.5 billion dollars with SpaceX's AI unit over terms running into 2029, about 3.1 billion dollars a month once all capacity is delivered, which Anthropic expected this month, its registration statement shows. Either company can cancel with 90 days' notice after initial periods ending in January and March 2027, and the future of the deal is unclear, the Times reports. Musk has pushed engineers to improve SpaceX's AI so that Grok Bot no longer needs Anthropic's models."
+  }
+ ],
+ "image": {
+  "src": "/images/articles/2026-12-30-spacex-engineers-covertly-trained-grok-on-anthropics-claude-until-access-was-cut-off-4d7b83e0f2a9.jpg",
+  "alt": "Editorial illustration of a rocket launch tower receiving a beam of light from a glowing neural network sphere",
+  "credit": "Daily Bugle AI Desk (illustration)"
+ },
+ "wordCount": 448
+}

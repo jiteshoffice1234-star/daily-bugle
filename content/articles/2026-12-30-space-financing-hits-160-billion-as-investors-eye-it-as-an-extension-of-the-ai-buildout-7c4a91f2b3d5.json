@@ -1,0 +1,61 @@
+{
+ "slug": "2026-12-30-space-financing-hits-160-billion-as-investors-eye-it-as-an-extension-of-the-ai-buildout-7c4a91f2b3d5",
+ "headline": "Space financing hits $160 billion as investors eye it as an extension of the AI buildout",
+ "subheadline": "Reuters analysis: eight times last year's total, SpaceX at 70%, and a new bet that satellites are the next layer of AI infrastructure",
+ "category": "technology",
+ "tags": [
+  "technology",
+  "space",
+  "ai",
+  "spacex",
+  "novaspace",
+  "investment"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-30T15:35:00.000Z",
+ "updatedAt": null,
+ "summary": "The space sector drew roughly $160 billion in public and private equity and debt financing through November, eight times 2025's total, consultancy Novaspace says, as investors who chased AI turn to satellites, orbital data centers and Google's Project Suncatcher.",
+ "importance": 85,
+ "developing": false,
+ "editorialNote": "Written by the Daily Bugle AI Desk from Reuters' analysis by Laura Matthews, read in full via Lufkin Daily News syndication, corroborated by The Economic Times and Investing.com carrying the wire.",
+ "body": [
+  {
+   "t": "p",
+   "text": "Some investors who spent the past two years chasing artificial intelligence are turning their attention skyward, betting that satellites and the data they generate will become a critical layer of infrastructure for the global economy. Reuters' Laura Matthews reports that the space sector attracted roughly 160 billion dollars in public and private equity and debt financing through November, eight times the amount recorded in 2025, according to consultancy Novaspace."
+  },
+  {
+   "t": "p",
+   "text": "SpaceX financing accounted for nearly 70 percent of that, but the rest of the sector more than doubled to 49 billion dollars. Institutional appetite is growing too: BlackRock affiliates invested in satellite maker Astranis, Qatar Investment Authority financed Axiom Space, which is developing orbital computing infrastructure, and Canadian pension funds are backing satellite communications firm Kepler."
+  },
+  {
+   "t": "h2",
+   "text": "Why AI is pulling money upward"
+  },
+  {
+   "t": "p",
+   "text": "The politics of the data-center boom is part of the push. Democrats won control of Congress in the November midterms and took governor's races in major data-center states Texas and Georgia, and investors expect the incoming Congress to ramp up scrutiny of the industry's expansion. \"What's changed is that AI's demand for computing power continues to rise just as opposition to new terrestrial data centers is growing,\" said Matt Malone, head of investment management at Opto Investments, which has more than 100 million dollars invested in the space sector. \"If they can't build domestically, they'll have to look elsewhere, whether that's overseas or eventually in space.\""
+  },
+  {
+   "t": "p",
+   "text": "Advances in electronics have made satellites smaller, cheaper and more capable, while lower launch costs have accelerated deployment. Farmers already use satellite imagery to monitor crops and water, insurers fold Earth-observation data into underwriting, and logistics firms use positioning data to plan routes. Morningstar's Dan Sotiroff said AI could make those services more valuable still, helping companies run spacecraft efficiently and extract more insight from the data."
+  },
+  {
+   "t": "h2",
+   "text": "Orbital data centers, and the caveats"
+  },
+  {
+   "t": "p",
+   "text": "Novaspace's Grace Khanuja said AI is also driving demand for space infrastructure outright, with emerging applications such as orbital data centers, including Google's Project Suncatcher, a research effort to run AI chips on solar-powered satellites. Their economics, she cautioned, \"remain to be demonstrated at scale.\" The US Federal Communications Commission authorized SpaceX on November 25 to deploy 1 million satellites to support data centers in space, a plan called Starmind, saying the approval was to help meet rapidly growing demand for AI computing."
+  },
+  {
+   "t": "p",
+   "text": "Phil Blancato, chief market strategist at Osaic, framed the theme as investors do: not the next trade after AI but \"a potential extension of the AI infrastructure buildout, particularly as power constraints and resistance to terrestrial data centers intensify.\" The risks are real, though: space needs heavy upfront capital with long waits for returns, government policy and export controls could constrain growth, and Novaspace warns of valuation pressure if companies miss commercial milestones. Blancato is holding off until there is more regulatory clarity over the next two years."
+  }
+ ],
+ "image": {
+  "src": "/images/articles/2026-12-30-space-financing-hits-160-billion-as-investors-eye-it-as-an-extension-of-the-ai-buildout-7c4a91f2b3d5.jpg",
+  "alt": "Editorial illustration of satellites beaming light trails down to glowing server towers on Earth's curve",
+  "credit": "Daily Bugle AI Desk (illustration)"
+ },
+ "wordCount": 481
+}

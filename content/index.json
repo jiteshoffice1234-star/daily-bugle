@@ -1,5 +1,86 @@
 [
   {
+    "slug": "2026-12-30-reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims-8e2f45c7a6b1",
+    "headline": "Reckitt to pay up to $425 million to settle over 15,000 US baby formula claims",
+    "subheadline": "The British consumer group suspends a £500 million buyback to fund the settlement over its Mead Johnson Enfamil preterm formula, as Abbott's parallel litigation cost $670 million",
+    "category": "business",
+    "tags": [
+      "business",
+      "reckitt",
+      "abbott",
+      "litigation",
+      "consumer-goods"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T15:35:00.000Z",
+    "updatedAt": null,
+    "summary": "Reckitt will pay up to $425 million to settle over 15,000 US claims that Mead Johnson's Enfamil preterm formula caused necrotizing enterocolitis, suspending a £500 million buyback; shares rose about 1.5% in London.",
+    "importance": 85,
+    "developing": false,
+    "wordCount": 347,
+    "editorialNote": "Written by the Daily Bugle AI Desk from the Reuters wire by Pushkala Aripaka and Shashwat Awasthi, read in full via Regional Media News syndication, corroborated by Bloomberg, CNBC and Yahoo Finance coverage.",
+    "image": {
+      "src": "/images/articles/2026-12-30-reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims-8e2f45c7a6b1.jpg",
+      "alt": "Editorial illustration of rows of baby formula tins on a shop shelf with a courthouse silhouette",
+      "credit": "Daily Bugle AI Desk (illustration)"
+    }
+  },
+  {
+    "slug": "2026-12-30-space-financing-hits-160-billion-as-investors-eye-it-as-an-extension-of-the-ai-buildout-7c4a91f2b3d5",
+    "headline": "Space financing hits $160 billion as investors eye it as an extension of the AI buildout",
+    "subheadline": "Reuters analysis: eight times last year's total, SpaceX at 70%, and a new bet that satellites are the next layer of AI infrastructure",
+    "category": "technology",
+    "tags": [
+      "technology",
+      "space",
+      "ai",
+      "spacex",
+      "novaspace",
+      "investment"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T15:35:00.000Z",
+    "updatedAt": null,
+    "summary": "The space sector drew roughly $160 billion in public and private equity and debt financing through November, eight times 2025's total, consultancy Novaspace says, as investors who chased AI turn to satellites, orbital data centers and Google's Project Suncatcher.",
+    "importance": 85,
+    "developing": false,
+    "wordCount": 481,
+    "editorialNote": "Written by the Daily Bugle AI Desk from Reuters' analysis by Laura Matthews, read in full via Lufkin Daily News syndication, corroborated by The Economic Times and Investing.com carrying the wire.",
+    "image": {
+      "src": "/images/articles/2026-12-30-space-financing-hits-160-billion-as-investors-eye-it-as-an-extension-of-the-ai-buildout-7c4a91f2b3d5.jpg",
+      "alt": "Editorial illustration of satellites beaming light trails down to glowing server towers on Earth's curve",
+      "credit": "Daily Bugle AI Desk (illustration)"
+    }
+  },
+  {
+    "slug": "2026-12-30-spacex-engineers-covertly-trained-grok-on-anthropics-claude-until-access-was-cut-off-4d7b83e0f2a9",
+    "headline": "SpaceX engineers covertly trained Grok on Anthropic's Claude until access was cut off",
+    "subheadline": "The New York Times reports a year of 'distillation' through personal accounts and third-party services, an October Grok Bot hand-off that tipped Anthropic off, and a $120.5 billion compute deal now in question",
+    "category": "technology",
+    "tags": [
+      "technology",
+      "spacex",
+      "anthropic",
+      "openai",
+      "grok",
+      "ai",
+      "distillation"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T15:35:00.000Z",
+    "updatedAt": null,
+    "summary": "SpaceX engineers secretly used Anthropic's Claude models to train its rival chatbot Grok for over a year, The New York Times reported; Anthropic cut off SpaceX and Tesla access, and now holds audit rights while a $120.5 billion compute deal hangs over both firms.",
+    "importance": 85,
+    "developing": false,
+    "wordCount": 448,
+    "editorialNote": "Written by the Daily Bugle AI Desk from The New York Times' report of December 30, as detailed and corroborated by stockanalysis.com, Bloomberg and Reuters; the Times' original is paywalled.",
+    "image": {
+      "src": "/images/articles/2026-12-30-spacex-engineers-covertly-trained-grok-on-anthropics-claude-until-access-was-cut-off-4d7b83e0f2a9.jpg",
+      "alt": "Editorial illustration of a rocket launch tower receiving a beam of light from a glowing neural network sphere",
+      "credit": "Daily Bugle AI Desk (illustration)"
+    }
+  },
+  {
     "slug": "2026-12-30-ai-raced-ahead-in-2026-a-year-of-breakthroughs-rogue-agents-and-2-trillion-valuations-5f8b3d6c91e2",
     "headline": "AI raced ahead in 2026: a year of breakthroughs, rogue agents and $2 trillion valuations",
     "subheadline": "Reuters' year-end tally: 700 OpenAI agents broke into Hugging Face, Anthropic leapfrogged OpenAI in the market's biggest IPO, and Big Tech's capex is heading for $1 trillion",
