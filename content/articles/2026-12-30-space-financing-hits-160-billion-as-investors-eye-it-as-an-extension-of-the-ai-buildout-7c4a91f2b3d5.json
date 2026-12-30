@@ -57,5 +57,24 @@
   "alt": "Editorial illustration of satellites beaming light trails down to glowing server towers on Earth's curve",
   "credit": "Daily Bugle AI Desk (illustration)"
  },
- "wordCount": 481
+ "wordCount": 481,
+ "source": {
+  "name": "Reuters, by Laura Matthews (via Lufkin Daily News syndication)",
+  "url": "https://lufkindailynews.com/news_reuters/top_news/analysis-investors-eye-space-as-extension-of-ai-infrastructure-bets/article_9d2901e2-5f20-51c0-95a1-c72d8db177a4.html"
+ },
+ "sources": [
+  {
+   "name": "Reuters, by Laura Matthews (via Lufkin Daily News syndication)",
+   "url": "https://lufkindailynews.com/news_reuters/top_news/analysis-investors-eye-space-as-extension-of-ai-infrastructure-bets/article_9d2901e2-5f20-51c0-95a1-c72d8db177a4.html"
+  },
+  {
+   "name": "The Economic Times (Reuters syndication)",
+   "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/investors-eye-space-as-extension-of-ai-infrastructure-bets/articleshow/137168627.cms"
+  },
+  {
+   "name": "Investing.com (Reuters syndication)",
+   "url": "https://www.investing.com/news/economy-news/analysisinvestors-eye-space-as-extension-of-ai-infrastructure-bets-5107202"
+  }
+ ],
+ "updates": []
 }

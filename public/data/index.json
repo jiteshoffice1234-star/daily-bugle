@@ -14,6 +14,24 @@
     "author": "Daily Bugle AI Desk",
     "publishedAt": "2026-12-30T15:35:00.000Z",
     "updatedAt": null,
+    "source": {
+      "name": "Reuters, by Pushkala Aripaka and Shashwat Awasthi (via Regional Media News syndication)",
+      "url": "https://www.regionalmedianews.com/news/national/health/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims/"
+    },
+    "sources": [
+      {
+        "name": "Reuters, by Pushkala Aripaka and Shashwat Awasthi (via Regional Media News syndication)",
+        "url": "https://www.regionalmedianews.com/news/national/health/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims/"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/reckitt-settles-most-baby-formula-claims-for-up-to-425-million"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims.html"
+      }
+    ],
     "summary": "Reckitt will pay up to $425 million to settle over 15,000 US claims that Mead Johnson's Enfamil preterm formula caused necrotizing enterocolitis, suspending a £500 million buyback; shares rose about 1.5% in London.",
     "importance": 85,
     "developing": false,
@@ -41,6 +59,24 @@
     "author": "Daily Bugle AI Desk",
     "publishedAt": "2026-12-30T15:35:00.000Z",
     "updatedAt": null,
+    "source": {
+      "name": "Reuters, by Laura Matthews (via Lufkin Daily News syndication)",
+      "url": "https://lufkindailynews.com/news_reuters/top_news/analysis-investors-eye-space-as-extension-of-ai-infrastructure-bets/article_9d2901e2-5f20-51c0-95a1-c72d8db177a4.html"
+    },
+    "sources": [
+      {
+        "name": "Reuters, by Laura Matthews (via Lufkin Daily News syndication)",
+        "url": "https://lufkindailynews.com/news_reuters/top_news/analysis-investors-eye-space-as-extension-of-ai-infrastructure-bets/article_9d2901e2-5f20-51c0-95a1-c72d8db177a4.html"
+      },
+      {
+        "name": "The Economic Times (Reuters syndication)",
+        "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/investors-eye-space-as-extension-of-ai-infrastructure-bets/articleshow/137168627.cms"
+      },
+      {
+        "name": "Investing.com (Reuters syndication)",
+        "url": "https://www.investing.com/news/economy-news/analysisinvestors-eye-space-as-extension-of-ai-infrastructure-bets-5107202"
+      }
+    ],
     "summary": "The space sector drew roughly $160 billion in public and private equity and debt financing through November, eight times 2025's total, consultancy Novaspace says, as investors who chased AI turn to satellites, orbital data centers and Google's Project Suncatcher.",
     "importance": 85,
     "developing": false,
@@ -69,6 +105,24 @@
     "author": "Daily Bugle AI Desk",
     "publishedAt": "2026-12-30T15:35:00.000Z",
     "updatedAt": null,
+    "source": {
+      "name": "The New York Times, \"How Elon Musk Copied Anthropic's A.I. and Got Caught\"",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    "sources": [
+      {
+        "name": "The New York Times, \"How Elon Musk Copied Anthropic's A.I. and Got Caught\"",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      },
+      {
+        "name": "stockanalysis.com (detailed summary of the Times report)",
+        "url": "https://stockanalysis.com/news/spacex-trained-grok-anthropic-claude/"
+      },
+      {
+        "name": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+      }
+    ],
     "summary": "SpaceX engineers secretly used Anthropic's Claude models to train its rival chatbot Grok for over a year, The New York Times reported; Anthropic cut off SpaceX and Tesla access, and now holds audit rights while a $120.5 billion compute deal hangs over both firms.",
     "importance": 85,
     "developing": false,

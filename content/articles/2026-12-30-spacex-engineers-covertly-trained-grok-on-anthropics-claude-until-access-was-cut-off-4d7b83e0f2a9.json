@@ -54,5 +54,24 @@
   "alt": "Editorial illustration of a rocket launch tower receiving a beam of light from a glowing neural network sphere",
   "credit": "Daily Bugle AI Desk (illustration)"
  },
- "wordCount": 448
+ "wordCount": 448,
+ "source": {
+  "name": "The New York Times, \"How Elon Musk Copied Anthropic's A.I. and Got Caught\"",
+  "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+ },
+ "sources": [
+  {
+   "name": "The New York Times, \"How Elon Musk Copied Anthropic's A.I. and Got Caught\"",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+  },
+  {
+   "name": "stockanalysis.com (detailed summary of the Times report)",
+   "url": "https://stockanalysis.com/news/spacex-trained-grok-anthropic-claude/"
+  },
+  {
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
+  }
+ ],
+ "updates": []
 }

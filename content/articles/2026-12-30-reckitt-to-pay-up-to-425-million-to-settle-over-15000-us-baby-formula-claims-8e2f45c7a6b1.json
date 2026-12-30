@@ -52,5 +52,24 @@
   "alt": "Editorial illustration of rows of baby formula tins on a shop shelf with a courthouse silhouette",
   "credit": "Daily Bugle AI Desk (illustration)"
  },
- "wordCount": 347
+ "wordCount": 347,
+ "source": {
+  "name": "Reuters, by Pushkala Aripaka and Shashwat Awasthi (via Regional Media News syndication)",
+  "url": "https://www.regionalmedianews.com/news/national/health/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims/"
+ },
+ "sources": [
+  {
+   "name": "Reuters, by Pushkala Aripaka and Shashwat Awasthi (via Regional Media News syndication)",
+   "url": "https://www.regionalmedianews.com/news/national/health/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims/"
+  },
+  {
+   "name": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/reckitt-settles-most-baby-formula-claims-for-up-to-425-million"
+  },
+  {
+   "name": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims.html"
+  }
+ ],
+ "updates": []
 }
