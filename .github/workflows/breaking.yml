@@ -1,0 +1,44 @@
+name: Breaking news scan
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: newsroom
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Scan for breaking developments
+        id: scan
+        env:
+          NEXT_PUBLIC_SITE_URL: https://jiteshoffice1234-star.github.io/daily-bugle
+        run: node scripts/check-breaking.mjs
+      - name: Commit breaking state
+        run: |
+          git config user.name "daily-bugle-bot"
+          git config user.email "newsroom@daily-bugle.invalid"
+          git add content
+          if ! git diff --cached --quiet; then
+            git commit -m "newsroom: breaking scan [skip ci]"
+            git push
+          fi
+      - name: Trigger full publish if breaking
+        if: steps.scan.outputs.trigger == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --ref main

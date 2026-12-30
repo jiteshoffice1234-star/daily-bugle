@@ -1,0 +1,75 @@
+[
+  {
+    "slug": "about",
+    "title": "About Daily Bugle",
+    "updated": "2026-12-30",
+    "paragraphs": [
+      "DAILY BUGLE is an independent, automated digital newspaper covering artificial intelligence, financial markets, business, economics and technology, with particular attention to India and global developments. Our tagline is simple: The World Moves. We Report.",
+      "The newsroom pipeline monitors official company newsrooms, regulators (RBI, SEBI, SEC, the Federal Reserve), wire services and established technology and business publications around the clock. Stories are collected, deduplicated, ranked, written up and published automatically, and every article carries its sources so you can read the original reporting yourself.",
+      "The publication is edited by the Daily Bugle automated desk. Where an article is an automated compilation rather than original reporting, that is stated plainly in the article's editorial note. Corrections are welcome and handled promptly on the Corrections page."
+    ]
+  },
+  {
+    "slug": "editorial-policy",
+    "title": "Editorial Policy",
+    "updated": "2026-12-30",
+    "paragraphs": [
+      "Sources first. Every article links to its original sources. Official announcements and primary documents are preferred over commentary. Claims that we could not verify are not stated as fact.",
+      "No fabrication. We do not invent quotes, statistics, experts or source links. Where we summarise a source, the summary stays inside what that source says and the original is one click away.",
+      "Clearly labelled. Briefs compiled from wires are marked as such; AI-assisted drafts state that they were compiled automatically from the listed primary sources and are pending editorial review; analysis is labelled as analysis. Speculation is never dressed up as confirmed news.",
+      "Markets are not advice. Market data shown on the site is delayed and indicative. Nothing on Daily Bugle is a recommendation to buy or sell any security.",
+      "Updates, never rewrites of history. When a story develops, the original publication timestamp stands and an update line is added with its own timestamp. The full archive is preserved."
+    ]
+  },
+  {
+    "slug": "corrections",
+    "title": "Corrections",
+    "updated": "2026-12-30",
+    "paragraphs": [
+      "If a Daily Bugle article contains a factual error, we want to fix it. Open an issue on the newsroom repository or write to the contact address on the Contact page, quoting the article headline and the line that is wrong.",
+      "Confirmed corrections are appended to the affected article with a timestamp, so the record shows both what was originally published and what changed. We do not silently edit published facts."
+    ]
+  },
+  {
+    "slug": "contact",
+    "title": "Contact",
+    "updated": "2026-12-30",
+    "paragraphs": [
+      "The fastest route to the newsroom is the GitHub repository: open an issue and it lands on the editor's desk with the rest of the pipeline's logs.",
+      "For corrections, include the article headline and the specific claim in question. For rights and licensing queries about images or source material, include the article link.",
+      "We do not accept payment for coverage, placement or link insertion, and we do not respond to link-exchange or paid-placement pitches."
+    ]
+  },
+  {
+    "slug": "privacy",
+    "title": "Privacy",
+    "updated": "2026-12-30",
+    "paragraphs": [
+      "Daily Bugle sets no advertising or third-party tracking cookies. The site is a static publication: reading it does not create a profile of you.",
+      "The only personal data the site can hold is an email address you type into the newsletter form, and only once a newsletter provider is connected. It is used solely to send the newsletter and is deleted when you unsubscribe.",
+      "The newsroom pipeline fetches public RSS feeds and public market-data endpoints; it does not collect data about readers. Server logs, if any, are held by the hosting provider under its own policy."
+    ]
+  },
+  {
+    "slug": "terms",
+    "title": "Terms of Use",
+    "updated": "2026-12-30",
+    "paragraphs": [
+      "Daily Bugle is provided as-is, with no warranty of accuracy, completeness or availability. News summarised here reflects the cited sources at their publication time and can change.",
+      "Nothing on this site is financial, legal or investment advice. Market data is delayed and indicative; do not trade on it.",
+      "Original Daily Bugle code is open source under the repository licence. Headlines and summaries drawn from other publications belong to their publishers and are linked, not republished in full; quoted extracts are short and attributed.",
+      "Automated scraping of this site at high volume is discouraged; the RSS feed exists for exactly that purpose."
+    ]
+  },
+  {
+    "slug": "sources",
+    "title": "Sources We Monitor",
+    "updated": "2026-12-30",
+    "paragraphs": [
+      "The pipeline monitors official primary sources first: OpenAI, Anthropic, Google DeepMind and Google AI blogs, the NVIDIA newsroom, the Hugging Face blog, the Federal Reserve and SEC press feeds, and the IMF news feed.",
+      "Wire and established secondary sources include TechCrunch, The Verge, VentureBeat, MIT Technology Review, CNBC, MarketWatch, Yahoo Finance, the Economic Times, Moneycontrol, Business Standard, the Financial Express, BBC Business, The Guardian, and CoinDesk, plus targeted Google News queries for Indian markets, AI, IPOs and crypto.",
+      "The authoritative, machine-readable list lives in content/sources.json in the repository, along with per-run status in the pipeline logs: if a source failed or returned nothing, the run log records it.",
+      "We respect robots directives and access controls: feeds are fetched via their published RSS endpoints, never behind paywalls or logins."
+    ]
+  }
+]

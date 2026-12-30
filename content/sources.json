@@ -1,0 +1,182 @@
+[
+  {
+    "name": "OpenAI Newsroom",
+    "url": "https://openai.com/news/rss.xml",
+    "category": "ai",
+    "tier": "primary"
+  },
+  {
+    "name": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "category": "ai",
+    "tier": "primary"
+  },
+  {
+    "name": "Google AI Blog",
+    "url": "https://blog.google/technology/ai/rss/",
+    "category": "ai",
+    "tier": "primary"
+  },
+  {
+    "name": "NVIDIA Newsroom",
+    "url": "https://nvidianews.nvidia.com/releases.xml",
+    "category": "ai",
+    "tier": "primary"
+  },
+  {
+    "name": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "category": "ai",
+    "tier": "primary"
+  },
+  {
+    "name": "arXiv cs.AI",
+    "url": "http://export.arxiv.org/rss/cs.AI",
+    "category": "ai",
+    "tier": "secondary"
+  },
+  {
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/feed/",
+    "category": "ai",
+    "tier": "wire"
+  },
+  {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/feed/",
+    "category": "technology",
+    "tier": "wire"
+  },
+  {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "category": "technology",
+    "tier": "wire"
+  },
+  {
+    "name": "VentureBeat AI",
+    "url": "https://venturebeat.com/category/ai/feed/",
+    "category": "ai",
+    "tier": "wire"
+  },
+  {
+    "name": "Reuters Technology (via Google News)",
+    "url": "https://news.google.com/rss/search?q=when:1d+site:reuters.com+technology&hl=en-IN&gl=IN&ceid=IN:en",
+    "category": "technology",
+    "tier": "wire"
+  },
+  {
+    "name": "Google News India AI",
+    "url": "https://news.google.com/rss/search?q=when:1d+artificial+intelligence+india&hl=en-IN&gl=IN&ceid=IN:en",
+    "category": "ai",
+    "tier": "wire"
+  },
+  {
+    "name": "Google News India Markets",
+    "url": "https://news.google.com/rss/search?q=when:1d+nifty+OR+sensex+OR+sebi+OR+rbi&hl=en-IN&gl=IN&ceid=IN:en",
+    "category": "markets",
+    "tier": "wire"
+  },
+  {
+    "name": "Google News Global Markets",
+    "url": "https://news.google.com/rss/search?q=when:1d+stock+market+OR+federal+reserve+OR+inflation&hl=en-US&gl=US&ceid=US:en",
+    "category": "markets",
+    "tier": "wire"
+  },
+  {
+    "name": "Google News IPO & Funding",
+    "url": "https://news.google.com/rss/search?q=when:1d+IPO+OR+startup+funding+OR+venture+capital&hl=en-IN&gl=IN&ceid=IN:en",
+    "category": "business",
+    "tier": "wire"
+  },
+  {
+    "name": "Google News Crypto",
+    "url": "https://news.google.com/rss/search?q=when:1d+bitcoin+OR+cryptocurrency+regulation&hl=en-IN&gl=IN&ceid=IN:en",
+    "category": "finance",
+    "tier": "wire"
+  },
+  {
+    "name": "CNBC Top News",
+    "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+    "category": "markets",
+    "tier": "wire"
+  },
+  {
+    "name": "CNBC Economy",
+    "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
+    "category": "finance",
+    "tier": "wire"
+  },
+  {
+    "name": "MarketWatch Top Stories",
+    "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+    "category": "markets",
+    "tier": "wire"
+  },
+  {
+    "name": "Economic Times Markets",
+    "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021506.cms",
+    "category": "markets",
+    "tier": "wire"
+  },
+  {
+    "name": "Economic Times Economy",
+    "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms",
+    "category": "finance",
+    "tier": "wire"
+  },
+  {
+    "name": "Moneycontrol Latest",
+    "url": "https://www.moneycontrol.com/rss/latestnews.xml",
+    "category": "finance",
+    "tier": "wire"
+  },
+  {
+    "name": "Moneycontrol Business",
+    "url": "https://www.moneycontrol.com/rss/businessnews.xml",
+    "category": "business",
+    "tier": "wire"
+  },
+  {
+    "name": "Business Standard Home",
+    "url": "https://www.business-standard.com/rss/home_page_top_stories.rss",
+    "category": "finance",
+    "tier": "wire"
+  },
+  {
+    "name": "SEC Press Releases",
+    "url": "https://www.sec.gov/news/pressreleases.rss",
+    "category": "finance",
+    "tier": "primary"
+  },
+  {
+    "name": "BBC Business",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "category": "business",
+    "tier": "wire"
+  },
+  {
+    "name": "Guardian Business",
+    "url": "https://www.theguardian.com/uk/business/rss",
+    "category": "business",
+    "tier": "wire"
+  },
+  {
+    "name": "Guardian Technology",
+    "url": "https://www.theguardian.com/uk/technology/rss",
+    "category": "technology",
+    "tier": "wire"
+  },
+  {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    "category": "finance",
+    "tier": "wire"
+  },
+  {
+    "name": "Hacker News Front Page",
+    "url": "https://hnrss.org/frontpage",
+    "category": "technology",
+    "tier": "secondary"
+  }
+]
