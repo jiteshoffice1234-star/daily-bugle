@@ -1,0 +1,74 @@
+{
+ "slug": "2026-12-30-musk-altman-zuckerberg-pichai-and-amodei-to-testify-at-house-ai-hearing-feb-9-4c18b6e77a02",
+ "headline": "Musk, Altman, Zuckerberg, Pichai and Amodei to testify at House AI hearing on February 9",
+ "subheadline": "The House Energy and Commerce Committee's first major AI hearing of the new session puts five frontier-lab chiefs on one panel",
+ "category": "technology",
+ "tags": [
+  "technology",
+  "ai",
+  "congress",
+  "regulation",
+  "openai",
+  "anthropic",
+  "google",
+  "meta",
+  "spacex"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-30T10:40:00.000Z",
+ "updatedAt": null,
+ "source": {
+  "name": "House Energy and Commerce Committee (Democratic) press release",
+  "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+ },
+ "sources": [
+  {
+   "name": "House Energy and Commerce Committee (Democratic) press release, December 29, 2026",
+   "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+  },
+  {
+   "name": "Euronews",
+   "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+  }
+ ],
+ "summary": "Incoming chairman Frank Pallone announced a February 9, 2027 hearing with the CEOs of Anthropic, Google, Meta, OpenAI and SpaceX. Pallone promised strong, enforceable AI guardrails; the session follows a year of mounting security concerns, including the Gemini code theft.",
+ "importance": 92,
+ "developing": true,
+ "editorialNote": "Written by the Daily Bugle AI Desk from the committee's own press release of December 29, 2026 (primary source) with Euronews as an independent second account.",
+ "body": [
+  {
+   "t": "p",
+   "text": "The CEOs of five of the world's most prominent AI companies will appear before one congressional panel on February 9, 2027. Frank Pallone Jr., the incoming chairman of the House Energy and Commerce Committee, announced on Monday, December 29 that Dario Amodei (Anthropic), Sundar Pichai (Google and Alphabet), Mark Zuckerberg (Meta), Sam Altman (OpenAI) and Elon Musk (SpaceX) will testify at the committee's first major AI hearing of the new session."
+  },
+  {
+   "t": "p",
+   "text": "\"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,\" Pallone said in the announcement. \"Congress has a responsibility to establish governing rules for AI, and I'm hopeful these companies will be a productive part of that process.\""
+  },
+  {
+   "t": "p",
+   "text": "Between them, the five witnesses run the frontier-model labs, the largest AI cloud and search business, the biggest social platform and a rocket-and-satellite venture, so the panel will put nearly every major strand of the American AI economy in one room. The announcement came days before the new congressional session gets under way in January."
+  },
+  {
+   "t": "h2",
+   "text": "A sharper backdrop than the last round of hearings"
+  },
+  {
+   "t": "p",
+   "text": "The hearing lands amid mounting security concerns around frontier AI. Days earlier, Google disclosed that a hacker stole code for two Gemini 4 models from a cloud testing environment, and the year saw repeated warnings about AI safety from the labs themselves even as they shipped more powerful models. Congressional Democrats are preparing to pursue stronger federal regulation, and a single panel holding all five executives at once is unusual in scale."
+  },
+  {
+   "t": "p",
+   "text": "For the industry, the session will be a test of how the new Congress frames AI oversight: whether it centres on security, consumer protection or competition. The committee's jurisdiction spans commerce, technology and consumer protection, the areas most of these companies' AI products touch."
+  },
+  {
+   "t": "note",
+   "text": "February 9 is six weeks out. Watch for the companies' prepared testimony and any further security disclosures before then."
+  }
+ ],
+ "image": {
+  "src": "/images/articles/2026-12-30-musk-altman-zuckerberg-pichai-and-amodei-to-testify-at-house-ai-hearing-feb-9-4c18b6e77a02.jpg",
+  "alt": "Editorial illustration of five empty chairs before a raised dais in a grand congressional hearing room under a skylight",
+  "credit": "Daily Bugle AI Desk (illustration)"
+ },
+ "wordCount": 320
+}
