@@ -18,6 +18,14 @@ export function stripHtml(html) {
     .replace(/&#39;|&apos;/g, "'")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
+    .replace(/&#(\d+);/g, (_, n) => {
+      const cp = Number(n);
+      return Number.isInteger(cp) && cp >= 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : " ";
+    })
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, n) => {
+      const cp = parseInt(n, 16);
+      return Number.isInteger(cp) && cp >= 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : " ";
+    })
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -103,15 +111,32 @@ export function isFresh(date, maxAgeMs) {
 }
 
 export function nextScheduledRuns(from = new Date(), count = 3) {
-  // cron "30 */2 * * *" in UTC == even IST hours at :00
+  // cron "30 * * * *" in UTC == every hour at :00 IST (UTC+5:30)
   const out = [];
   const d = new Date(from.getTime());
   d.setUTCMinutes(30, 0, 0);
   if (d.getTime() <= from.getTime()) d.setUTCHours(d.getUTCHours() + 1);
-  while (d.getUTCHours() % 2 !== 0) d.setUTCHours(d.getUTCHours() + 1);
   for (let i = 0; i < count; i++) {
     out.push(new Date(d.getTime()));
-    d.setUTCHours(d.getUTCHours() + 2);
+    d.setUTCHours(d.getUTCHours() + 1);
   }
   return out;
+}
+
+// Discovery sources (e.g. There's An AI For That) supply story LEADS only.
+// They are never published directly: an editor must verify the lead against
+// the primary source and link that primary source before anything runs.
+export function isDiscoverySource(src) {
+  return !!src && (src.role === "discovery" || src.tier === "discovery");
+}
+
+export function discoveryLead(item) {
+  return {
+    title: item.title,
+    url: item.url,
+    source: item.source || "There's An AI For That (TAAFT)",
+    publishedAt: item.publishedAt instanceof Date ? item.publishedAt.toISOString() : item.publishedAt,
+    status: "needs-primary-verification",
+    note: "Discovery lead only \u2014 verify against the primary source and link that source before publishing.",
+  };
 }

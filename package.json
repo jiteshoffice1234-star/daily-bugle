@@ -10,7 +10,7 @@
     "postbuild": "node scripts/emit-web-files.mjs",
     "collect": "node scripts/collect.mjs",
     "check-breaking": "node scripts/check-breaking.mjs",
-    "test": "node --test scripts/tests/"
+    "test": "node --test scripts/tests/pipeline.test.mjs"
   },
   "dependencies": {
     "fast-xml-parser": "^4.4.1",

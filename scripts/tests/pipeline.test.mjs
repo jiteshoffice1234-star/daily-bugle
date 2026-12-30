@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   stripHtml, normalizeTitle, jaccard, slugify, parseDate,
   classifyCategory, scoreItem, isFresh, nextScheduledRuns, hashId,
+  isDiscoverySource, discoveryLead,
 } from "../lib/util.mjs";
 
 test("stripHtml removes tags and entities", () => {
@@ -51,15 +52,33 @@ test("isFresh window boundaries", () => {
   assert.ok(!isFresh(null, 1000));
 });
 
-test("nextScheduledRuns lands on :30 even UTC hours", () => {
+test("nextScheduledRuns lands hourly on :30 UTC (on the hour IST)", () => {
   const runs = nextScheduledRuns(new Date("2026-12-30T04:36:00Z"), 3);
-  for (const r of runs) {
-    assert.equal(r.getUTCMinutes(), 30);
-    assert.equal(r.getUTCHours() % 2, 0);
-  }
-  // even UTC hours :30 == even IST hours :00
+  for (const r of runs) assert.equal(r.getUTCMinutes(), 30);
+  assert.equal(runs[1].getTime() - runs[0].getTime(), 3600 * 1000);
+  assert.equal(runs[2].getTime() - runs[1].getTime(), 3600 * 1000);
+  // :30 UTC == :00 IST
   const ist = new Intl.DateTimeFormat("en-IN", { timeZone: "Asia/Kolkata", hour: "numeric", minute: "2-digit", hour12: false }).format(runs[0]);
-  assert.equal(ist.replace(/\s/g, ""), "12:00");
+  assert.equal(ist.replace(/\s/g, ""), "11:00");
+});
+
+test("stripHtml decodes numeric entities from raw feeds", () => {
+  assert.equal(stripHtml("There&#39;s &#x41;I news"), "There's AI news");
+});
+
+test("discovery sources are leads, never publishable articles", () => {
+  assert.ok(isDiscoverySource({ tier: "discovery", role: "discovery" }));
+  assert.ok(isDiscoverySource({ role: "discovery" }));
+  assert.ok(!isDiscoverySource({ tier: "primary" }));
+  assert.ok(!isDiscoverySource({ tier: "wire" }));
+  assert.ok(!isDiscoverySource(null));
+  const lead = discoveryLead({
+    title: "New model released", url: "https://example.com/post",
+    source: "There's An AI For That (TAAFT)", publishedAt: new Date("2026-12-30T00:30:39Z"),
+  });
+  assert.equal(lead.status, "needs-primary-verification");
+  assert.equal(lead.publishedAt, "2026-12-30T00:30:39.000Z");
+  assert.match(lead.note, /primary source/);
 });
 
 test("hashId is stable and short", () => {

@@ -72,7 +72,7 @@ export default function AdminClient() {
           <tr><th>Published in the last 24h</th><td>{stats.today}</td></tr>
           <tr><th>Updated in the last 24h</th><td>{stats.updatedToday}</td></tr>
           <tr><th>Last successful pipeline run</th><td>{stats.last ? formatWhen(stats.last.finishedAt) : "none yet"}</td></tr>
-          <tr><th>Next scheduled update</th><td>every 2 hours on even IST hours (00:00, 02:00 … 22:00); runs may slip a few minutes on shared runners</td></tr>
+          <tr><th>Next scheduled update</th><td>every hour on the hour IST; runs may slip a few minutes on shared runners</td></tr>
           <tr><th>Recorded pipeline errors</th><td>{stats.failures}</td></tr>
         </tbody>
       </table>
