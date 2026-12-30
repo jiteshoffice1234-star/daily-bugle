@@ -1,0 +1,88 @@
+{
+ "slug": "2026-12-30-google-gemini-code-stolen-in-cloud-breach-alphabet-discloses-hack-04d1c88f2b17",
+ "headline": "Hacker stole code for two Gemini 4 AI models, Google discloses",
+ "subheadline": "Intrusion hit a standalone cloud testing environment on December 24 and 25; Google says no customer data or unreleased models were touched",
+ "category": "tech",
+ "tags": [
+  "tech",
+  "ai",
+  "security",
+  "google",
+  "gemini",
+  "cybersecurity"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-30T06:22:00.000Z",
+ "updatedAt": null,
+ "source": {
+  "name": "Google blog (primary source)",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+ },
+ "sources": [
+  {
+   "name": "Google blog (primary source)",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  {
+   "name": "Reuters",
+   "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+  }
+ ],
+ "summary": "Google disclosed that a hacker exploited an employee-credential vulnerability to steal code copies of two widely available Gemini 4 models from a cloud testing environment on December 24-25, 2026. It says customer data, training data and unreleased models were untouched.",
+ "importance": 92,
+ "developing": true,
+ "editorialNote": "Written by the Daily Bugle AI Desk from Google's own disclosure and Reuters coverage. Facts verified against Google's blog post of December 29, 2026, and Reuters reporting the same day.",
+ "body": [
+  {
+   "t": "p",
+   "text": "Google has disclosed that an unknown attacker stole copies of code from two of its widely available Gemini 4 AI models by breaching a standalone cloud testing environment on December 24 and 25, 2026."
+  },
+  {
+   "t": "p",
+   "text": "In a post signed by Heather Adkins, VP of Security Engineering, and Chris Betz, Chief Information Security Officer of Google Cloud, the company said the intruder exploited a vulnerability involving an employee credential to get into the isolated test environment. From there the attacker obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon."
+  },
+  {
+   "t": "h2",
+   "text": "What Google says was not taken"
+  },
+  {
+   "t": "p",
+   "text": "Google says its security teams blocked the attacker's access to the environment, and that it has seen no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. It adds that there is no indication the intruder reached any other models, including Google's unreleased next-generation offerings, and that products and operations continue to run normally."
+  },
+  {
+   "t": "p",
+   "text": "The company says it is working with law enforcement to investigate the incident and identify the attacker. It has not named any suspect or described the attacker's origin."
+  },
+  {
+   "t": "h2",
+   "text": "A pattern, not a one-off"
+  },
+  {
+   "t": "p",
+   "text": "Google framed the breach as part of a wider campaign. It said it has seen numerous attempts to access, distill, or exfiltrate AI model code at Google and other AI companies, and that it counters these with automated detection, anti-distillation sampling and rapid account enforcement under its Secure AI Framework (SAIF), alongside threat-intelligence sharing with partners."
+  },
+  {
+   "t": "p",
+   "text": "The disclosure, made in a blog post and a regulatory filing on Tuesday, December 29, moved markets the same day. Alphabet shares closed 1.6 percent lower in New York, the biggest drag on the Dow Jones Industrial Average, while other technology megacaps also fell."
+  },
+  {
+   "t": "note",
+   "text": "Security researchers will watch for follow-up disclosures about how an employee credential was abused. The attack landed over the Christmas holiday, when attacker activity against corporate environments often peaks."
+  },
+  {
+   "t": "list",
+   "items": [
+    "The breach hit a standalone cloud testing environment, not production systems serving users, according to Google.",
+    "Copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon were taken.",
+    "Google says there is no sign of tampering with the models, no insider involvement, and no access to customer or training data.",
+    "Law enforcement is involved; the attacker has not been publicly identified."
+   ]
+  }
+ ],
+ "image": {
+  "src": "/images/articles/2026-12-30-google-gemini-code-stolen-in-cloud-breach-alphabet-discloses-hack-04d1c88f2b17.jpg",
+  "alt": "Editorial illustration of a locked cloud data vault with a Gemini-like cipher glyph, a shadowy silhouette retreating with a glowing data core",
+  "credit": "Daily Bugle AI Desk (illustration)"
+ },
+ "wordCount": 384
+}

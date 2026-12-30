@@ -1,5 +1,88 @@
 [
   {
+    "slug": "2026-12-30-google-gemini-code-stolen-in-cloud-breach-alphabet-discloses-hack-04d1c88f2b17",
+    "headline": "Hacker stole code for two Gemini 4 AI models, Google discloses",
+    "subheadline": "Intrusion hit a standalone cloud testing environment on December 24 and 25; Google says no customer data or unreleased models were touched",
+    "category": "tech",
+    "tags": [
+      "tech",
+      "ai",
+      "security",
+      "google",
+      "gemini",
+      "cybersecurity"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T06:22:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google blog (primary source)",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    "sources": [
+      {
+        "name": "Google blog (primary source)",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      },
+      {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+      }
+    ],
+    "summary": "Google disclosed that a hacker exploited an employee-credential vulnerability to steal code copies of two widely available Gemini 4 models from a cloud testing environment on December 24-25, 2026. It says customer data, training data and unreleased models were untouched.",
+    "importance": 92,
+    "developing": true,
+    "wordCount": 384,
+    "editorialNote": "Written by the Daily Bugle AI Desk from Google's own disclosure and Reuters coverage. Facts verified against Google's blog post of December 29, 2026, and Reuters reporting the same day.",
+    "image": {
+      "src": "/images/articles/2026-12-30-google-gemini-code-stolen-in-cloud-breach-alphabet-discloses-hack-04d1c88f2b17.jpg",
+      "alt": "Editorial illustration of a locked cloud data vault with a Gemini-like cipher glyph, a shadowy silhouette retreating with a glowing data core",
+      "credit": "Daily Bugle AI Desk (illustration)"
+    }
+  },
+  {
+    "slug": "2026-12-30-oracle-arranges-nearly-16-billion-broadcom-loan-to-buy-openai-jalapeno-chips-8a3e19c4d205",
+    "headline": "Oracle arranges nearly $16 billion Broadcom loan to buy OpenAI's custom chips",
+    "subheadline": "The deal would let Oracle own OpenAI's Jalapeño inference chips outright and lease them back, The Information reports",
+    "category": "business",
+    "tags": [
+      "business",
+      "ai",
+      "oracle",
+      "openai",
+      "broadcom",
+      "finance",
+      "semiconductors"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-30T06:22:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "The Information (original report)",
+      "url": "https://www.theinformation.com/"
+    },
+    "sources": [
+      {
+        "name": "The Information (original report)",
+        "url": "https://www.theinformation.com/"
+      },
+      {
+        "name": "Reuters (via The Hindu BusinessLine)",
+        "url": "https://www.thehindubusinessline.com/info-tech/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips/article71871244.ece"
+      }
+    ],
+    "summary": "Oracle has arranged to borrow nearly $16 billion from Broadcom to buy OpenAI's custom-designed Jalapeño chips, in what would be the first such financing arrangement for the AI developer. The structure could see Oracle own the chips outright and lease them back to OpenAI.",
+    "importance": 88,
+    "developing": true,
+    "wordCount": 325,
+    "editorialNote": "Written by the Daily Bugle AI Desk from The Information's report of December 29, 2026, as carried by Reuters. Neither Oracle, Broadcom nor OpenAI has commented; Reuters could not independently verify the report.",
+    "image": {
+      "src": "/images/articles/2026-12-30-oracle-arranges-nearly-16-billion-broadcom-loan-to-buy-openai-jalapeno-chips-8a3e19c4d205.jpg",
+      "alt": "Editorial illustration of glowing AI chips stacked in a data center, tied together with a golden loan contract ribbon",
+      "credit": "Daily Bugle AI Desk (illustration)"
+    }
+  },
+  {
     "slug": "2026-12-30-rbi-banking-changes-7-rules-on-digital-fraud-fixed-deposits--dc3306e699a4",
     "headline": "RBI banking changes: 7 rules on digital fraud, fixed deposits, UPI payments and ATM withdrawals to know before 2027 - Livemint",
     "subheadline": "RBI banking changes: 7 rules on digital fraud, fixed deposits, UPI payments and ATM withdrawals to know before 2027 Livemint",

@@ -1,0 +1,80 @@
+{
+ "slug": "2026-12-30-oracle-arranges-nearly-16-billion-broadcom-loan-to-buy-openai-jalapeno-chips-8a3e19c4d205",
+ "headline": "Oracle arranges nearly $16 billion Broadcom loan to buy OpenAI's custom chips",
+ "subheadline": "The deal would let Oracle own OpenAI's Jalapeño inference chips outright and lease them back, The Information reports",
+ "category": "business",
+ "tags": [
+  "business",
+  "ai",
+  "oracle",
+  "openai",
+  "broadcom",
+  "finance",
+  "semiconductors"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-30T06:22:00.000Z",
+ "updatedAt": null,
+ "source": {
+  "name": "The Information (original report)",
+  "url": "https://www.theinformation.com/"
+ },
+ "sources": [
+  {
+   "name": "The Information (original report)",
+   "url": "https://www.theinformation.com/"
+  },
+  {
+   "name": "Reuters (via The Hindu BusinessLine)",
+   "url": "https://www.thehindubusinessline.com/info-tech/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips/article71871244.ece"
+  }
+ ],
+ "summary": "Oracle has arranged to borrow nearly $16 billion from Broadcom to buy OpenAI's custom-designed Jalapeño chips, in what would be the first such financing arrangement for the AI developer. The structure could see Oracle own the chips outright and lease them back to OpenAI.",
+ "importance": 88,
+ "developing": true,
+ "editorialNote": "Written by the Daily Bugle AI Desk from The Information's report of December 29, 2026, as carried by Reuters. Neither Oracle, Broadcom nor OpenAI has commented; Reuters could not independently verify the report.",
+ "body": [
+  {
+   "t": "p",
+   "text": "Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI's custom-designed Jalapeño chips, in the first financing arrangement of its kind for the AI developer, according to a report by The Information published Tuesday."
+  },
+  {
+   "t": "p",
+   "text": "Citing people familiar with the matter, the report says Broadcom has agreed to provide Oracle a loan of up to $15.7 billion to finance the chip purchases, under a structure that could see Oracle own the chips outright and lease them back to OpenAI. The total value of Oracle's chip purchases could exceed the loan amount."
+  },
+  {
+   "t": "p",
+   "text": "The report has not been confirmed by the companies. Reuters says it could not immediately verify it, and Oracle, Broadcom and OpenAI did not respond to requests for comment outside regular business hours."
+  },
+  {
+   "t": "h2",
+   "text": "The paper trail supports the outline"
+  },
+  {
+   "t": "p",
+   "text": "Public filings back part of the outline. Oracle disclosed a loan agreement for up to $15.7 billion in a filing earlier this month without naming the supplier. Broadcom separately disclosed in its own filing a loan of the same size to finance a customer's AI equipment purchases, also without naming the customer."
+  },
+  {
+   "t": "h2",
+   "text": "Why it matters"
+  },
+  {
+   "t": "p",
+   "text": "OpenAI unveiled Jalapeño in June 2026 as its first custom AI chip, designed with Broadcom for AI inference, the task of crunching data to answer queries in applications such as ChatGPT. A vendor-financed purchase would put OpenAI-designed silicon into Oracle's data centers through debt, adding another credit-funded leg to an AI infrastructure buildout already drawing scrutiny over its returns."
+  },
+  {
+   "t": "p",
+   "text": "Oracle's stock has been under pressure as investors weigh its debt-funded AI expansion; the company has said it does not plan further capital raises until 2030. News of the loan lands as US Treasury yields have climbed, with the benchmark 10-year briefly above 5.1 percent on Tuesday, raising the cost of large borrowings."
+  },
+  {
+   "t": "note",
+   "text": "The Information's report is not yet confirmed by the companies involved. Watch Oracle's next filings and any Broadcom disclosure for confirmation of the loan's final terms."
+  }
+ ],
+ "image": {
+  "src": "/images/articles/2026-12-30-oracle-arranges-nearly-16-billion-broadcom-loan-to-buy-openai-jalapeno-chips-8a3e19c4d205.jpg",
+  "alt": "Editorial illustration of glowing AI chips stacked in a data center, tied together with a golden loan contract ribbon",
+  "credit": "Daily Bugle AI Desk (illustration)"
+ },
+ "wordCount": 325
+}
