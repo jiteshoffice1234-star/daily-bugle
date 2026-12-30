@@ -50,11 +50,12 @@ jobs:
             git push
           fi
       - name: Configure admin password hash
-        if: ${{ secrets.ADMIN_PASSWORD != '' }}
         env:
           ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
         run: |
-          node -e "const c=require('crypto'); process.stdout.write('NEXT_PUBLIC_ADMIN_PASSWORD_HASH='+c.createHash('sha256').update(process.env.ADMIN_PASSWORD).digest('hex')+'\\n')" >> "$GITHUB_ENV"
+          if [ -n "$ADMIN_PASSWORD" ]; then
+            node -e "const c=require('crypto'); process.stdout.write('NEXT_PUBLIC_ADMIN_PASSWORD_HASH='+c.createHash('sha256').update(process.env.ADMIN_PASSWORD).digest('hex')+'\\n')" >> "$GITHUB_ENV"
+          fi
       - name: Build site
         env:
           NEXT_PUBLIC_SITE_URL: https://jiteshoffice1234-star.github.io/daily-bugle
