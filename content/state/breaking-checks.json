@@ -1,6 +1,12 @@
 {
   "checks": [
     {
+      "at": "2026-12-31T07:42:02.530Z",
+      "scanned": 190,
+      "urgent": 0,
+      "triggered": "no"
+    },
+    {
       "at": "2026-12-31T00:54:01.487Z",
       "scanned": 205,
       "urgent": 0,
