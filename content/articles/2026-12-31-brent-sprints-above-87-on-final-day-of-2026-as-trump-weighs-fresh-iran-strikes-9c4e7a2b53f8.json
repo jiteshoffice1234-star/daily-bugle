@@ -15,7 +15,7 @@
  ],
  "author": "Daily Bugle AI Desk",
  "publishedAt": "2026-12-31T05:50:00.000Z",
- "updatedAt": "2026-12-31T05:50:00.000Z",
+ "updatedAt": "2026-12-31T10:05:00.000Z",
  "source": {
   "name": "Free Malaysia Today (Bloomberg)",
   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-braces-for-2027-surplus-as-year-ends-on-fresh-iran-threats/"
@@ -32,10 +32,22 @@
   {
    "name": "Free Press Journal - Rupee slips 14 paise to 93.85 against US dollar, year-end blues deepen as crude oil prices surge (crude, US yields and dollar demand cited as pressure)",
    "url": "https://www.freepressjournal.in/business/rupee-slips-14-paise-to-9385-against-us-dollar-year-end-blues-deepen-as-crude-oil-prices-surge"
+  },
+  {
+   "name": "Moneycontrol (Reuters wire)",
+   "url": "https://www.moneycontrol.com/world/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes-article-14114541.html"
+  },
+  {
+   "name": "Asharq Al-Awsat (Reuters syndicated)",
+   "url": "https://english.aawsat.com/business/5358797-oil-prices-5-after-report-us-weighing-new-iran-strikes"
+  },
+  {
+   "name": "Reuters",
+   "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
   }
  ],
  "summary": "Brent crude rallied above $87 on the final trading day of 2026 after a New York Times report that President Trump is weighing a return to major strikes on Iran, adding to gains from fresh Houthi attacks on Saudi energy sites. Brent ended the year up 44%, its biggest annual rise in five years.",
- "importance": 85,
+ "importance": 88,
  "developing": true,
  "editorialNote": "Written by the Daily Bugle AI Desk from Reuters data carried by Iran International and Bloomberg coverage carried by Free Malaysia Today, both read Dec 31, 2026; the New York Times report of the White House weighing fresh strikes is cited as carried by those reports and was not read directly. Rupee figure from Free Press Journal. This is a developing story.",
  "body": [
@@ -64,14 +76,24 @@
    "text": "The irony of the final-day rally is that the supply and demand models point to a glut for a third straight year in 2027. Flows from the Middle East are near their prewar levels, rival sellers are being forced to slash prices, and lacklustre demand has already produced surpluses in some corners of the market."
   },
   {
+   "type": "p",
+   "text": "By the European afternoon both benchmarks were up 5%, with Brent on track for its biggest annual gain since 2021 at about 45% for 2026 and US crude close to 40%. The Houthis claimed intensified attacks on Saudi energy facilities in Najran and Jazan and an Aramco pumping station east of Yanbu, while Riyadh said its coalition intercepted a ballistic missile over the capital. US crude stocks rose 5 million barrels to 428.3 million in the latest week, but thin holiday liquidity amplified the geopolitical bid."
+  },
+  {
    "t": "p",
    "text": "In Mumbai, the rupee opened 14 paise lower at 93.85 against the dollar on the final day, with rising crude, elevated US Treasury yields and dollar demand all weighing on the currency into the year-end close."
   }
  ],
- "wordCount": 346,
+ "wordCount": 432,
  "image": {
   "src": "/images/articles/2026-12-31-brent-sprints-above-87-on-final-day-of-2026-as-trump-weighs-fresh-iran-strikes-9c4e7a2b53f8.jpg",
   "alt": "Illustration of an oil tanker on a dark sea at dusk with a rising red price line and a burning flare on the horizon",
   "credit": "Daily Bugle AI"
- }
+ },
+ "updates": [
+  {
+   "text": "Afternoon update (9:30 p.m. IST Dec 31): The rally extended through the day. Reuters put both benchmarks up 5% by the European afternoon, on track for their biggest annual jump since 2021 - Brent up about 45% for 2026, US crude near 40%. The Houthis claimed intensified attacks on energy facilities in Saudi Arabia's Najran and Jazan regions and an Aramco pumping station east of Yanbu, the kingdom's key Red Sea export hub, and the Saudi-led coalition said it intercepted a ballistic missile over Riyadh. The NYT reported Trump is 'seriously weighing' a return to major strikes; he has not decided, and a week ago had said the US had no immediate plan for new action, a remark that had knocked Brent down 3.3%. Iranian forces have effectively blocked the Strait of Hormuz to Gulf tanker traffic since the late-February US-Israeli strikes; Iran's army said 13 vessels struck naval mines over the past two nights. US crude stocks rose 5 million barrels to 428.3 million in the week to Dec 25, but low holiday liquidity amplified the geopolitical bid.",
+   "at": "2026-12-31T10:05:00.000Z"
+  }
+ ]
 }
