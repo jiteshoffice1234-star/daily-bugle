@@ -1,5 +1,48 @@
 [
   {
+    "slug": "2026-12-31-korea-s-kospi-ends-a-roller-coaster-2026-up-22-9-after-swinging-from-9-000-to-5-000-7b3e5c1a92d4",
+    "headline": "Korea's Kospi ends a roller-coaster 2026 up 22.9% after swinging from 9,000 to 5,000",
+    "subheadline": "The index doubled in the first half, then gave back nearly 39% after the summer, as foreigners sold a record 232 trillion won and chipmakers faded into year-end",
+    "category": "markets",
+    "tags": [
+      "kospi",
+      "korea",
+      "markets",
+      "year-end",
+      "semiconductors",
+      "samsung",
+      "sk-hynix",
+      "kosdaq"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-31T04:20:00.000Z",
+    "updatedAt": "2026-12-31T04:20:00.000Z",
+    "source": {
+      "name": "The Herald Business (Korea Herald)",
+      "url": "https://biz.heraldcorp.com/article/10984425"
+    },
+    "sources": [
+      {
+        "name": "The Herald Business - Kospi ends 'roller-coaster' year at 5,177 after swinging from 9,000 to 5,000 (5,177.80, -1.16%; Kosdaq 779.11, +2.27%)",
+        "url": "https://biz.heraldcorp.com/article/10984425"
+      },
+      {
+        "name": "SBS News English - KOSPI, which hit 9,000 this year, closes 2026 at 5,177 with annual gain of 22.9% (from 4,214.17; H1 +101.1%, H2 -38.9%)",
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916943"
+      }
+    ],
+    "summary": "South Korea's Kospi closed 2026 at 5,177.80, up 22.9% for the year, but the ride was wild: the index more than doubled in the first half, then lost 38.9% after the summer. The Kosdaq rose 2.27% on the final day but fell 15.8% for the year.",
+    "importance": 80,
+    "developing": false,
+    "wordCount": 360,
+    "editorialNote": "Written by the Daily Bugle AI Desk from Korea Herald Business and SBS News English coverage of the Korea Exchange's final 2026 session, both read Dec 31, 2026. Figures for the final session agree across both reports.",
+    "image": {
+      "src": "/images/articles/2026-12-31-korea-s-kospi-ends-a-roller-coaster-2026-up-22-9-after-swinging-from-9-000-to-5-000-7b3e5c1a92d4.jpg",
+      "alt": "Illustration of the Kospi's roller-coaster 2026: a chart line rising to a peak then falling over the Seoul skyline",
+      "credit": "Daily Bugle AI"
+    }
+  },
+  {
     "slug": "2026-12-31-india-s-household-debt-climbs-to-45-9-of-gdp-rbi-warns-of-mu-46f4ab0383d4",
     "headline": "India’s household debt climbs to 45.9% of GDP; RBI warns of multiple loans and pressure on borrowers’ repayment capacity - Livemint",
     "subheadline": "India’s household debt climbs to 45.9% of GDP; RBI warns of multiple loans and pressure on borrowers’ repayment capacity Livemint",
