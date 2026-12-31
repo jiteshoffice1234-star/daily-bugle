@@ -1,5 +1,52 @@
 [
   {
+    "slug": "2026-12-31-brent-sprints-above-87-on-final-day-of-2026-as-trump-weighs-fresh-iran-strikes-9c4e7a2b53f8",
+    "headline": "Brent sprints above $87 on the final day of 2026 as Trump weighs fresh strikes on Iran",
+    "subheadline": "A New York Times report of a possible return to major attacks, plus new Houthi hits on Saudi Arabia, gave crude one last twist in a year that delivered a 44% annual gain",
+    "category": "markets",
+    "tags": [
+      "oil",
+      "brent",
+      "iran",
+      "houthis",
+      "saudi-arabia",
+      "strait-of-hormuz",
+      "markets",
+      "year-end"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-31T05:50:00.000Z",
+    "updatedAt": "2026-12-31T05:50:00.000Z",
+    "source": {
+      "name": "Free Malaysia Today (Bloomberg)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-braces-for-2027-surplus-as-year-ends-on-fresh-iran-threats/"
+    },
+    "sources": [
+      {
+        "name": "Iran International (Reuters data) - Oil prices rise more than 2% following fresh Houthi attacks on Saudi Arabia (Brent $86.33 +2.4%, WTI $78.18 +2.4% at 0115 GMT; four Saudi sites; Aramco Red Sea refinery tanker; Riyadh alert)",
+        "url": "https://www.iranintl.com/en/202612316752"
+      },
+      {
+        "name": "Free Malaysia Today (Bloomberg) - Oil braces for 2027 surplus as year ends on fresh Iran threats (NYT report; Brent above $87; Brent +44% in 2026, peak $126.41 in April; US diesel above $6.50; tanker earnings ~7x; Hormuz de facto closure; 2027 glut forecast)",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-braces-for-2027-surplus-as-year-ends-on-fresh-iran-threats/"
+      },
+      {
+        "name": "Free Press Journal - Rupee slips 14 paise to 93.85 against US dollar, year-end blues deepen as crude oil prices surge (crude, US yields and dollar demand cited as pressure)",
+        "url": "https://www.freepressjournal.in/business/rupee-slips-14-paise-to-9385-against-us-dollar-year-end-blues-deepen-as-crude-oil-prices-surge"
+      }
+    ],
+    "summary": "Brent crude rallied above $87 on the final trading day of 2026 after a New York Times report that President Trump is weighing a return to major strikes on Iran, adding to gains from fresh Houthi attacks on Saudi energy sites. Brent ended the year up 44%, its biggest annual rise in five years.",
+    "importance": 85,
+    "developing": true,
+    "wordCount": 346,
+    "editorialNote": "Written by the Daily Bugle AI Desk from Reuters data carried by Iran International and Bloomberg coverage carried by Free Malaysia Today, both read Dec 31, 2026; the New York Times report of the White House weighing fresh strikes is cited as carried by those reports and was not read directly. Rupee figure from Free Press Journal. This is a developing story.",
+    "image": {
+      "src": "/images/articles/2026-12-31-brent-sprints-above-87-on-final-day-of-2026-as-trump-weighs-fresh-iran-strikes-9c4e7a2b53f8.jpg",
+      "alt": "Illustration of an oil tanker on a dark sea at dusk with a rising red price line and a burning flare on the horizon",
+      "credit": "Daily Bugle AI"
+    }
+  },
+  {
     "slug": "2026-12-31-trump-signs-legislation-to-ban-chinese-cars-from-us-market-4cde75a1bd59",
     "headline": "Trump signs legislation to ban Chinese cars from US market",
     "subheadline": "The measure is one of the most significant motor industry actions by Washington in decades.",
