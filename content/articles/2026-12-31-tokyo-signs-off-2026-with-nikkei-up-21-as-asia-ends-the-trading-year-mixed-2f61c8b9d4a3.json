@@ -1,0 +1,82 @@
+{
+ "slug": "2026-12-31-tokyo-signs-off-2026-with-nikkei-up-21-as-asia-ends-the-trading-year-mixed-2f61c8b9d4a3",
+ "headline": "Tokyo signs off 2026 with the Nikkei up 21% as Asia ends the trading year mixed",
+ "subheadline": "Japan's market closes its campaign at 61,060 with chipmakers finishing the year more than 20% higher, while Seoul's Kospi drops 1.2% on its penultimate session",
+ "category": "markets",
+ "tags": [
+  "markets",
+  "nikkei",
+  "kospi",
+  "asia",
+  "japan",
+  "south-korea",
+  "year-end",
+  "ai",
+  "chips"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2026-12-31T00:15:00.000Z",
+ "updatedAt": null,
+ "source": {
+  "name": "AFP",
+  "url": "https://www.afp.com/en/asian-stocks-mixed-traders-weigh-ai-outlook-cuba-and-fed"
+ },
+ "sources": [
+  {
+   "name": "AFP - Stocks wobble as investors eye US rates (Wednesday closes: Nikkei 61,060.46, Kospi 5,177.80)",
+   "url": "https://www.afp.com/en/asian-stocks-mixed-traders-weigh-ai-outlook-cuba-and-fed"
+  },
+  {
+   "name": "ZeroHedge - Futures flat ahead of Fed minutes as Google hack lifts cyber stocks (Nikkei +0.5% at 61,060, +21.3% for 2026)",
+   "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides"
+  },
+  {
+   "name": "Yahoo Finance/Investing.com - Asia stocks mixed as AI concerns weigh on chipmakers",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-concerns-040624658.html"
+  }
+ ],
+ "summary": "Japan's Nikkei 225 rose 0.5% to 61,060.46 in its final session of 2026, capping a 21.3% annual gain, while South Korea's Kospi fell 1.2% to 5,177.80 and Hong Kong and Shanghai ended higher as Asia's tech-heavy markets closed the year up more than 20%.",
+ "importance": 74,
+ "developing": false,
+ "editorialNote": "Written by the Daily Bugle AI Desk from AFP's Wednesday market closes, with the Nikkei's 2026 annual figure corroborated by ZeroHedge and the Asia session read cross-checked against Yahoo Finance/Investing.com. US closing figures belong to the separate Wall Street wrap published earlier in the day.",
+ "body": [
+  {
+   "t": "p",
+   "text": "Tokyo has rung down its 2026 trading year on a quiet high. The Nikkei 225 rose 0.5% on Wednesday to close at 61,060.46, sealing a 21.3% annual gain, while the broader Topix added 0.6%. The market is now shut for the New Year break."
+  },
+  {
+   "t": "p",
+   "text": "The rest of Asia ended its penultimate session of the year mixed. South Korea's Kospi fell 1.2% to 5,177.80, with chipmakers under pressure as investors weighed new US chip export controls and the outlook for AI spending. Hong Kong's Hang Seng gained 1.0% to 22,723.81 and Shanghai's Composite added 0.6% to 3,583.57."
+  },
+  {
+   "t": "h2",
+   "text": "A tech-led year that carried both markets"
+  },
+  {
+   "t": "p",
+   "text": "Japan and South Korea, home to chip heavyweights from Samsung to SK hynix, ended the trading year with annual gains of more than 20 percent, driven by the same AI boom that has lifted memory and equipment makers worldwide. But the final weeks of the year showed how fragile that trade has become: chip-related names in Tokyo underperformed even as the broader index rose, and Seoul's late-year sessions have been wobbly on export-control worries."
+  },
+  {
+   "t": "p",
+   "text": "The AI trade has also taken heavier losses in recent months amid the turmoil around chip titan Nvidia, and cybersecurity scares, including Google's disclosure that a hacker copied code from two of its Gemini models in a cloud testing environment, have added a fresh risk line for the sector heading into 2027."
+  },
+  {
+   "t": "h2",
+   "text": "What the region watches next"
+  },
+  {
+   "t": "p",
+   "text": "Attention now shifts to how Asian markets digest the Federal Reserve's hawkish December minutes, which confirmed almost all officials back more rate hikes in 2027, and to currency pressure: the dollar's 2026 surge has kept Asian central banks busy. India's Sensex and Nifty, which slid for a second straight session on Wednesday, resume the new year on Thursday, while the dollar held near 162.38 yen at the Tokyo close."
+  },
+  {
+   "t": "p",
+   "text": "For the region's equity year, the scoreboard reads clearly: Tokyo up more than a fifth, Seoul and Hong Kong carried by tech, and the open question for 2027 is whether the AI capex wave can keep outrunning higher rates."
+  }
+ ],
+ "wordCount": 342,
+ "image": {
+  "src": "/images/articles/2026-12-31-tokyo-signs-off-2026-with-nikkei-up-21-as-asia-ends-the-trading-year-mixed-2f61c8b9d4a3.jpg",
+  "alt": "A minimal illustration of a rising market line climbing toward a crimson sun above Tokyo tower silhouettes",
+  "credit": "Daily Bugle AI Desk"
+ }
+}

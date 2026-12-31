@@ -1,5 +1,53 @@
 [
   {
+    "slug": "2026-12-31-tokyo-signs-off-2026-with-nikkei-up-21-as-asia-ends-the-trading-year-mixed-2f61c8b9d4a3",
+    "headline": "Tokyo signs off 2026 with the Nikkei up 21% as Asia ends the trading year mixed",
+    "subheadline": "Japan's market closes its campaign at 61,060 with chipmakers finishing the year more than 20% higher, while Seoul's Kospi drops 1.2% on its penultimate session",
+    "category": "markets",
+    "tags": [
+      "markets",
+      "nikkei",
+      "kospi",
+      "asia",
+      "japan",
+      "south-korea",
+      "year-end",
+      "ai",
+      "chips"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-31T00:15:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "AFP",
+      "url": "https://www.afp.com/en/asian-stocks-mixed-traders-weigh-ai-outlook-cuba-and-fed"
+    },
+    "sources": [
+      {
+        "name": "AFP - Stocks wobble as investors eye US rates (Wednesday closes: Nikkei 61,060.46, Kospi 5,177.80)",
+        "url": "https://www.afp.com/en/asian-stocks-mixed-traders-weigh-ai-outlook-cuba-and-fed"
+      },
+      {
+        "name": "ZeroHedge - Futures flat ahead of Fed minutes as Google hack lifts cyber stocks (Nikkei +0.5% at 61,060, +21.3% for 2026)",
+        "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides"
+      },
+      {
+        "name": "Yahoo Finance/Investing.com - Asia stocks mixed as AI concerns weigh on chipmakers",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-concerns-040624658.html"
+      }
+    ],
+    "summary": "Japan's Nikkei 225 rose 0.5% to 61,060.46 in its final session of 2026, capping a 21.3% annual gain, while South Korea's Kospi fell 1.2% to 5,177.80 and Hong Kong and Shanghai ended higher as Asia's tech-heavy markets closed the year up more than 20%.",
+    "importance": 74,
+    "developing": false,
+    "wordCount": 342,
+    "editorialNote": "Written by the Daily Bugle AI Desk from AFP's Wednesday market closes, with the Nikkei's 2026 annual figure corroborated by ZeroHedge and the Asia session read cross-checked against Yahoo Finance/Investing.com. US closing figures belong to the separate Wall Street wrap published earlier in the day.",
+    "image": {
+      "src": "/images/articles/2026-12-31-tokyo-signs-off-2026-with-nikkei-up-21-as-asia-ends-the-trading-year-mixed-2f61c8b9d4a3.jpg",
+      "alt": "A minimal illustration of a rising market line climbing toward a crimson sun above Tokyo tower silhouettes",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
     "slug": "2026-12-30-italy-cyberattacks-surge-tenfold-as-banks-energy-telecoms-targeted-6b93d20a51e7",
     "headline": "Italy reports a tenfold surge in cyberattacks, with banks, energy and telecoms in the crosshairs",
     "subheadline": "The government counted 1,422 confirmed incidents in Q4 2026 against 137 a year earlier, and the data protection chief calls it an emergency as Europe's holiday-season threat wave widens",
@@ -98,6 +146,33 @@
       "alt": "An illustration of a carmaker handing over ownership of a battery factory cell to a chipmaker, a battery cell with a car silhouette exchanged for one with a circuit pattern on a factory line",
       "credit": "Daily Bugle AI Desk"
     }
+  },
+  {
+    "slug": "2026-12-30-snap-to-pay-up-to-500-million-overhaul-platform-to-settle-us-231b2bc53f38",
+    "headline": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims - Reuters",
+    "subheadline": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims Reuters",
+    "category": "technology",
+    "tags": [
+      "technology"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T21:36:49.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters Technology (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajIxeTRsMDd2QkdGWG9nc09mbjNscTZNQ01XenZJNU15V3ZLMnowTW1kRzBPRTlaMC1MQjc1bmhEaGc5ZUNiMldtalRZOU01c3N5RkVIRWR1YnVCb01TZ2xzenFCbTVVMUhMMThlVXdYUGNpbmFra0FXQmNkOUFSQ0M3WXNjeWw3cEVpNUN3RllldTNJSjg2TWdDQU1mTVBaMDFaN2p2TzZrRUQ5R0Z6amctN0pRY2s?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Reuters Technology (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajIxeTRsMDd2QkdGWG9nc09mbjNscTZNQ01XenZJNU15V3ZLMnowTW1kRzBPRTlaMC1MQjc1bmhEaGc5ZUNiMldtalRZOU01c3N5RkVIRWR1YnVCb01TZ2xzenFCbTVVMUhMMThlVXdYUGNpbmFra0FXQmNkOUFSQ0M3WXNjeWw3cEVpNUN3RllldTNJSjg2TWdDQU1mTVBaMDFaN2p2TzZrRUQ5R0Z6amctN0pRY2s?oc=5"
+      }
+    ],
+    "summary": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims Reuters",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 16,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
     "slug": "2026-12-30-stocks-drop-as-ai-uncertainty-mounts-reuters-9a1366b9c12d",
@@ -205,6 +280,33 @@
     "importance": 28,
     "developing": true,
     "wordCount": 16,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-stocks-drop-as-ai-uncertainty-mounts-yahoo-finance-6b66d2501ea0",
+    "headline": "Stocks drop as AI uncertainty mounts - Yahoo Finance",
+    "subheadline": "Stocks drop as AI uncertainty mounts Yahoo Finance",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T21:00:45.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVTdFN3I0MzBqT256dDdtcjhVcHpRQ3NabmI5UlhMRXhOZkhfQ0JoQUs3anltTHVnN2F6LXJVMml6a2ZiMlhRa2RfRnhJMGkzcWpyUXhCbS05M2RDQWVzNUJKZldoUkd2T25ZdjVsSlRkb1BTbTBpaW5SdFZXXzhqblllU01Tbm8tUl9ZdXFSb3F4b2pCV2c?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVTdFN3I0MzBqT256dDdtcjhVcHpRQ3NabmI5UlhMRXhOZkhfQ0JoQUs3anltTHVnN2F6LXJVMml6a2ZiMlhRa2RfRnhJMGkzcWpyUXhCbS05M2RDQWVzNUJKZldoUkd2T25ZdjVsSlRkb1BTbTBpaW5SdFZXXzhqblllU01Tbm8tUl9ZdXFSb3F4b2pCV2c?oc=5"
+      }
+    ],
+    "summary": "Stocks drop as AI uncertainty mounts Yahoo Finance",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 8,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
@@ -574,6 +676,33 @@
     "importance": 28,
     "developing": true,
     "wordCount": 19,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-ask-hn-which-linux-distros-are-your-favs-e1754d2ca619",
+    "headline": "Ask HN: Which Linux distros are your favs?",
+    "subheadline": "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me.",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T19:03:14.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Hacker News Front Page",
+      "url": "https://news.ycombinator.com/item?id=51122670"
+    },
+    "sources": [
+      {
+        "name": "Hacker News Front Page",
+        "url": "https://news.ycombinator.com/item?id=51122670"
+      }
+    ],
+    "summary": "Personally, I've only used cachyos and linux mint, but both of them have been very useful to me. I'm planning to try Arch too, what ones would you guys recommend? Comments URL: https://news.ycombinator.com/item?id=51122670 Points: 34 # Comments: 63",
+    "importance": 14,
+    "developing": true,
+    "wordCount": 38,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
@@ -979,6 +1108,33 @@
     "importance": 18,
     "developing": true,
     "wordCount": 11,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-top-stories-yes-bank-smbc-deal-rbi-flags-gold-loan-stress-ai-5d59435f3f6f",
+    "headline": "Top Stories | YES Bank-SMBC deal, RBI flags gold loan stress; AI cyber risks raise alarm - LinkedIn",
+    "subheadline": "Top Stories | YES Bank-SMBC deal, RBI flags gold loan stress; AI cyber risks raise alarm LinkedIn",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T16:30:21.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY1ZBYVhKQVNheWxsQ05ZaEVac0xFTFcySzVDOE5JREFUQTdPRzMtc3JRMUdJd25iVFdjaVJuX09aZElhdTlGY0htc2V1cy0yRVI4ZVYweEdRMGFlNmcybjc2M2lTNmJETFB2NVZjMkpmQ0lXY1ZjYWpwaHotUWRMMzhNYjJPY05iTXpGdGxPdF8tc2tKQnBYRklYLTFOZw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY1ZBYVhKQVNheWxsQ05ZaEVac0xFTFcySzVDOE5JREFUQTdPRzMtc3JRMUdJd25iVFdjaVJuX09aZElhdTlGY0htc2V1cy0yRVI4ZVYweEdRMGFlNmcybjc2M2lTNmJETFB2NVZjMkpmQ0lXY1ZjYWpwaHotUWRMMzhNYjJPY05iTXpGdGxPdF8tc2tKQnBYRklYLTFOZw?oc=5"
+      }
+    ],
+    "summary": "Top Stories | YES Bank-SMBC deal, RBI flags gold loan stress; AI cyber risks raise alarm LinkedIn",
+    "importance": 32,
+    "developing": false,
+    "wordCount": 17,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
@@ -3507,6 +3663,33 @@
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
+    "slug": "2026-12-30-china-s-factory-sector-expected-to-extend-declines-in-decemb-78b809ffa397",
+    "headline": "China's factory sector expected to extend declines in December: Reuters poll - Reuters",
+    "subheadline": "China's factory sector expected to extend declines in December: Reuters poll Reuters",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T04:59:15.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters Technology (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzEtbEFzS0tydlQ1ZkZKMzhWMkJOb0hSWnItX0psQV9oYTlJbm9sYW4wekpXeVV0dkRmU1ZpbUdxM1ZMUWpqaWlLOW1fLWhBVEljVkVrUlp5bUV4dWRtd2dGR1B3TWhyeEIyazVyaHROZURwSFlVVThSc0E3eHI0aXhGa3lJOVZMdER5YUM5QWNFWGZQNmxrU2JOakpHbUJNTDdTeHY3aw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Reuters Technology (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzEtbEFzS0tydlQ1ZkZKMzhWMkJOb0hSWnItX0psQV9oYTlJbm9sYW4wekpXeVV0dkRmU1ZpbUdxM1ZMUWpqaWlLOW1fLWhBVEljVkVrUlp5bUV4dWRtd2dGR1B3TWhyeEIyazVyaHROZURwSFlVVThSc0E3eHI0aXhGa3lJOVZMdER5YUM5QWNFWGZQNmxrU2JOakpHbUJNTDdTeHY3aw?oc=5"
+      }
+    ],
+    "summary": "China's factory sector expected to extend declines in December: Reuters poll Reuters",
+    "importance": 20,
+    "developing": false,
+    "wordCount": 12,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
     "slug": "2026-12-30-13-winning-years-1-losing-year-nifty-s-record-faces-a-2026-t-8fb6f3d0c963",
     "headline": "13 Winning Years, 1 Losing Year: Nifty's Record Faces A 2026 Test - NDTV",
     "subheadline": "13 Winning Years, 1 Losing Year: Nifty's Record Faces A 2026 Test NDTV",
@@ -4037,6 +4220,33 @@
     "importance": 34,
     "developing": true,
     "wordCount": 23,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-venezuela-requires-crypto-holdings-in-annual-asset-disclosur-6e5724f87cf6",
+    "headline": "Venezuela Requires Crypto Holdings in Annual Asset Disclosures - TOKENPOST",
+    "subheadline": "Venezuela Requires Crypto Holdings in Annual Asset Disclosures TOKENPOST",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T01:10:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Crypto",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2amdVeDBZYzhjYVRSSHlYdS10UXkxSVAwRHVjOGlBaUhjdjVlOEkwNkREc2loY1lrVi1ONFhXNDY4Yk5JRXJ1a0o5S1dvREpVMDNRNzRyUHM3aGc?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Crypto",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2amdVeDBZYzhjYVRSSHlYdS10UXkxSVAwRHVjOGlBaUhjdjVlOEkwNkREc2loY1lrVi1ONFhXNDY4Yk5JRXJ1a0o5S1dvREpVMDNRNzRyUHM3aGc?oc=5"
+      }
+    ],
+    "summary": "Venezuela Requires Crypto Holdings in Annual Asset Disclosures TOKENPOST",
+    "importance": 20,
+    "developing": false,
+    "wordCount": 9,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {

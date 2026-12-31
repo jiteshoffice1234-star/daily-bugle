@@ -1,5 +1,53 @@
 [
   {
+    "slug": "2026-12-31-tokyo-signs-off-2026-with-nikkei-up-21-as-asia-ends-the-trading-year-mixed-2f61c8b9d4a3",
+    "headline": "Tokyo signs off 2026 with the Nikkei up 21% as Asia ends the trading year mixed",
+    "subheadline": "Japan's market closes its campaign at 61,060 with chipmakers finishing the year more than 20% higher, while Seoul's Kospi drops 1.2% on its penultimate session",
+    "category": "markets",
+    "tags": [
+      "markets",
+      "nikkei",
+      "kospi",
+      "asia",
+      "japan",
+      "south-korea",
+      "year-end",
+      "ai",
+      "chips"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-31T00:15:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "AFP",
+      "url": "https://www.afp.com/en/asian-stocks-mixed-traders-weigh-ai-outlook-cuba-and-fed"
+    },
+    "sources": [
+      {
+        "name": "AFP - Stocks wobble as investors eye US rates (Wednesday closes: Nikkei 61,060.46, Kospi 5,177.80)",
+        "url": "https://www.afp.com/en/asian-stocks-mixed-traders-weigh-ai-outlook-cuba-and-fed"
+      },
+      {
+        "name": "ZeroHedge - Futures flat ahead of Fed minutes as Google hack lifts cyber stocks (Nikkei +0.5% at 61,060, +21.3% for 2026)",
+        "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides"
+      },
+      {
+        "name": "Yahoo Finance/Investing.com - Asia stocks mixed as AI concerns weigh on chipmakers",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-concerns-040624658.html"
+      }
+    ],
+    "summary": "Japan's Nikkei 225 rose 0.5% to 61,060.46 in its final session of 2026, capping a 21.3% annual gain, while South Korea's Kospi fell 1.2% to 5,177.80 and Hong Kong and Shanghai ended higher as Asia's tech-heavy markets closed the year up more than 20%.",
+    "importance": 74,
+    "developing": false,
+    "wordCount": 342,
+    "editorialNote": "Written by the Daily Bugle AI Desk from AFP's Wednesday market closes, with the Nikkei's 2026 annual figure corroborated by ZeroHedge and the Asia session read cross-checked against Yahoo Finance/Investing.com. US closing figures belong to the separate Wall Street wrap published earlier in the day.",
+    "image": {
+      "src": "/images/articles/2026-12-31-tokyo-signs-off-2026-with-nikkei-up-21-as-asia-ends-the-trading-year-mixed-2f61c8b9d4a3.jpg",
+      "alt": "A minimal illustration of a rising market line climbing toward a crimson sun above Tokyo tower silhouettes",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
     "slug": "2026-12-30-italy-cyberattacks-surge-tenfold-as-banks-energy-telecoms-targeted-6b93d20a51e7",
     "headline": "Italy reports a tenfold surge in cyberattacks, with banks, energy and telecoms in the crosshairs",
     "subheadline": "The government counted 1,422 confirmed incidents in Q4 2026 against 137 a year earlier, and the data protection chief calls it an emergency as Europe's holiday-season threat wave widens",
