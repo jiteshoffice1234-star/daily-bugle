@@ -1,5 +1,52 @@
 [
   {
+    "slug": "2026-12-31-dollar-signs-off-2026-with-its-best-year-since-2015-as-fed-repricing-redraws-the-currency-map-4c81e2f6b9d7",
+    "headline": "The dollar signs off 2026 with its best year since 2015 as the Fed's rate path redraws the currency map",
+    "subheadline": "The dollar index is up about 9% for the year, its biggest annual gain in over a decade, while the euro heads for its worst year and the yen sits near intervention territory",
+    "category": "markets",
+    "tags": [
+      "dollar",
+      "fed",
+      "currencies",
+      "euro",
+      "yen",
+      "rupee",
+      "interest-rates",
+      "year-end"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2026-12-31T02:45:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters (via Economic Times)",
+      "url": "https://economictimes.indiatimes.com/world/business/fed-minutes-today-us-dollar-jumps-to-22-month-high-against-euro-ahead-of-federal-reserve-key-documents-usd-index-heads-for-best-year-since-2015/articleshow/137179392.cms"
+    },
+    "sources": [
+      {
+        "name": "Economic Times (Reuters) - US dollar jumps to 22-month high, USD index heads for best year since 2015 (index 106.81, euro $1.0618)",
+        "url": "https://economictimes.indiatimes.com/world/business/fed-minutes-today-us-dollar-jumps-to-22-month-high-against-euro-ahead-of-federal-reserve-key-documents-usd-index-heads-for-best-year-since-2015/articleshow/137179392.cms"
+      },
+      {
+        "name": "Yahoo Finance/Reuters - Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms (index 106.92; 10-year 5.076%)",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-near-22-month-high-053729001.html"
+      },
+      {
+        "name": "Gulf Today (Reuters) - Dollar near 22-month high, set for best year in over a decade",
+        "url": "https://www.gulftoday.ae/business/2026/12/30/dollar-near-22-month-high-setfor-best-year-in-over-a-decade"
+      }
+    ],
+    "summary": "The US dollar ends 2026 on course for an 8.7% to 9% annual gain, its biggest since 2015, as traders price an 83.8% chance of another Fed rate hike in January and at least two more in 2027. The euro is set for its worst year in a decade and the yen for a fourth-straight loss.",
+    "importance": 76,
+    "developing": false,
+    "wordCount": 375,
+    "editorialNote": "Written by the Daily Bugle AI Desk from Reuters copy carried by the Economic Times, Yahoo Finance and Gulf Today, all read on Dec 31, 2026; levels and pricing odds agree across all three. Rate odds are market pricing, not Fed guidance.",
+    "image": {
+      "src": "/images/articles/2026-12-31-dollar-signs-off-2026-with-its-best-year-since-2015-as-fed-repricing-redraws-the-currency-map-4c81e2f6b9d7.jpg",
+      "alt": "A gold dollar coin with a rising market arrow while other currency symbols scatter away",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
     "slug": "2026-12-31-tokyo-signs-off-2026-with-nikkei-up-21-as-asia-ends-the-trading-year-mixed-2f61c8b9d4a3",
     "headline": "Tokyo signs off 2026 with the Nikkei up 21% as Asia ends the trading year mixed",
     "subheadline": "Japan's market closes its campaign at 61,060 with chipmakers finishing the year more than 20% higher, while Seoul's Kospi drops 1.2% on its penultimate session",
@@ -46,6 +93,249 @@
       "alt": "A minimal illustration of a rising market line climbing toward a crimson sun above Tokyo tower silhouettes",
       "credit": "Daily Bugle AI Desk"
     }
+  },
+  {
+    "slug": "2026-12-30-stock-futures-are-flat-as-traders-limp-into-final-trading-da-d2ea4e1e8647",
+    "headline": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
+    "subheadline": "The S&P 500 and Nasdaq Composite both dropped 0.8% during the regular session, while the Dow slid nearly 1%.",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T23:59:53.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+    },
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+      }
+    ],
+    "summary": "The S&P 500 and Nasdaq Composite both dropped 0.8% during the regular session, while the Dow slid nearly 1%.",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 19,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-gaps-in-public-sector-banks-cyber-resilience-rbi-the-times-o-498e46d9c305",
+    "headline": "Gaps in public sector banks cyber resilience: RBI - The Times of India",
+    "subheadline": "Gaps in public sector banks cyber resilience: RBI The Times of India",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T23:44:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa195NjZTdlg5QkJGMFEydUtGQnN6YWNhNGtsUlROd04zcnI3Y2pjX2FiNHh6emhFanFVZS1yc2xzR2hJMlU5NXFMaUd1UjNkMGRaZXVWaXFsSHEwRW51djhPUGFJdWJWeHpGbVZtZGExRUJXcU9lNUdUSUxVUXNYQzd1UzBWcUlieUUyUTZvNk1PQ1p3NGVCamd3cW5Ub3FXX3R5Vk5lcFp1eVFxSkhEV0R3bW9aSE9xMTEwRzhWM2d5NlRRQ3ZkN2l2RjFOR1HSAdQBQVVfeXFMTzNkX19ndG9PdFUxOFhxQ0ZLeW9LWW1JOEdia0hYWnhCOGhvZW40dzJHS3B2OTBiWG9iTVdNbnVKTnliVzREYjlzQWNta3R1ckx2ZklTQTlwc0pmY3M5WVpPdHI5eW8tXzNYLXZXbTRRN0s1d3k4ZVRLY25WU01HTy1iSy1McU1oNkhETTl1LW9MS2xXSkd6aGpZVU1MYWtXWEtLRWFWdDFlSzFzZ1lYX2JTS1NUV1JBU3NKd3I2ZG55SWt0VnRackp3S3loS3lhSzJlbHI?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa195NjZTdlg5QkJGMFEydUtGQnN6YWNhNGtsUlROd04zcnI3Y2pjX2FiNHh6emhFanFVZS1yc2xzR2hJMlU5NXFMaUd1UjNkMGRaZXVWaXFsSHEwRW51djhPUGFJdWJWeHpGbVZtZGExRUJXcU9lNUdUSUxVUXNYQzd1UzBWcUlieUUyUTZvNk1PQ1p3NGVCamd3cW5Ub3FXX3R5Vk5lcFp1eVFxSkhEV0R3bW9aSE9xMTEwRzhWM2d5NlRRQ3ZkN2l2RjFOR1HSAdQBQVVfeXFMTzNkX19ndG9PdFUxOFhxQ0ZLeW9LWW1JOEdia0hYWnhCOGhvZW40dzJHS3B2OTBiWG9iTVdNbnVKTnliVzREYjlzQWNta3R1ckx2ZklTQTlwc0pmY3M5WVpPdHI5eW8tXzNYLXZXbTRRN0s1d3k4ZVRLY25WU01HTy1iSy1McU1oNkhETTl1LW9MS2xXSkd6aGpZVU1MYWtXWEtLRWFWdDFlSzFzZ1lYX2JTS1NUV1JBU3NKd3I2ZG55SWt0VnRackp3S3loS3lhSzJlbHI?oc=5"
+      }
+    ],
+    "summary": "Gaps in public sector banks cyber resilience: RBI The Times of India",
+    "importance": 35,
+    "developing": true,
+    "wordCount": 12,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-this-tiny-asian-country-is-set-to-be-the-first-to-fly-touris-343a9d57dd64",
+    "headline": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+    "subheadline": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T23:13:14.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
+    },
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html"
+      }
+    ],
+    "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 20,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-the-epa-won-t-pull-the-plug-on-its-online-archive-just-yet-96841d53f4b5",
+    "headline": "The EPA won’t pull the plug on its online archive just yet",
+    "subheadline": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of ten",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T22:59:07.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+    },
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+      }
+    ],
+    "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on [&#8230;]",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 56,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-stock-market-today-dec-30-opendoor-slides-as-rate-concerns-c-b5fd8dbef96a",
+    "headline": "Stock Market Today, Dec. 30: Opendoor Slides as Rate Concerns Cloud Housing Outlook - Nasdaq",
+    "subheadline": "Stock Market Today, Dec.",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T22:59:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRDNCd3FhV0dKdExEWUI1TlZkRmgwSzg5aXE2Zl93NDFXaWZpcXVoNUtBaUM4WTFLQTMwOVZtdXdIZVF1OHkxMGZOb3dURUcweGVEdnA0blhJblRXY0Z5U3JLTnhuM3ZNalg3SmZzWm1nd0R0ZXBnOXc3Vm9SRXhEaTdIdUNxdF9WYldmbXVKYUZMX2hXbldnQWtNSkRKdWhLUzlqbnhvSl9sWmZXWGc?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRDNCd3FhV0dKdExEWUI1TlZkRmgwSzg5aXE2Zl93NDFXaWZpcXVoNUtBaUM4WTFLQTMwOVZtdXdIZVF1OHkxMGZOb3dURUcweGVEdnA0blhJblRXY0Z5U3JLTnhuM3ZNalg3SmZzWm1nd0R0ZXBnOXc3Vm9SRXhEaTdIdUNxdF9WYldmbXVKYUZMX2hXbldnQWtNSkRKdWhLUzlqbnhvSl9sWmZXWGc?oc=5"
+      }
+    ],
+    "summary": "Stock Market Today, Dec. 30: Opendoor Slides as Rate Concerns Cloud Housing Outlook Nasdaq",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 14,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-asian-stocks-set-to-drop-after-hawkish-fed-minutes-markets-w-7501b21e821d",
+    "headline": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap - Bloomberg",
+    "subheadline": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap Bloomberg",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T22:53:03.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5"
+      }
+    ],
+    "summary": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap Bloomberg",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 12,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-the-fed-hiked-rates-again-and-history-says-stocks-often-wobb-14e9cab52053",
+    "headline": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now. - The Motley Fool",
+    "subheadline": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble.",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T22:45:02.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc?oc=5"
+      }
+    ],
+    "summary": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now. The Motley Fool",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 23,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-re-a6770e444279",
+    "headline": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the &#x2018;tip of the iceberg&#x2019;",
+    "subheadline": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+    "category": "technology",
+    "tags": [
+      "technology"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T22:42:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
+    },
+    "sources": [
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
+      }
+    ],
+    "summary": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 27,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2026-12-30-fed-signals-more-rate-hikes-semafor-928b1d3f8819",
+    "headline": "Fed signals more rate hikes - Semafor",
+    "subheadline": "Fed signals more rate hikes Semafor",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T22:26:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rMnRMb3NYV0kxYUtZTjhIY3paNWIyNHR1M1pwWThYT2RsRW96dS11RGJSSllaU28yZjRVdmxpQjlScEJZY3NDOGtBcFNiQ05lQmt0eHIwWDladlgtdUFZRWs4YTlMNnFZZTZtV284N2pLNVRZZmdNUFp3?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rMnRMb3NYV0kxYUtZTjhIY3paNWIyNHR1M1pwWThYT2RsRW96dS11RGJSSllaU28yZjRVdmxpQjlScEJZY3NDOGtBcFNiQ05lQmt0eHIwWDladlgtdUFZRWs4YTlMNnFZZTZtV284N2pLNVRZZmdNUFp3?oc=5"
+      }
+    ],
+    "summary": "Fed signals more rate hikes Semafor",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 6,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
     "slug": "2026-12-30-italy-cyberattacks-surge-tenfold-as-banks-energy-telecoms-targeted-6b93d20a51e7",
@@ -146,6 +436,33 @@
       "alt": "An illustration of a carmaker handing over ownership of a battery factory cell to a chipmaker, a battery cell with a car silhouette exchanged for one with a circuit pattern on a factory line",
       "credit": "Daily Bugle AI Desk"
     }
+  },
+  {
+    "slug": "2026-12-30-us-stocks-fall-sharply-as-fed-signals-further-rate-hikes-ana-cb8dbb4c2f49",
+    "headline": "US stocks fall sharply as Fed signals further rate hikes - Anadolu Ajansı",
+    "subheadline": "US stocks fall sharply as Fed signals further rate hikes Anadolu Ajansı",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2026-12-30T21:59:37.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News Global Markets",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUtSUUJ4eUdxcjJSelNTM1FRZmtSdklFT2VJRG4xenJCVkZidzJZNWx1OFB4QXE1S3otUXVidUJGNlZOUEYxbFFUaVBzOW1lcWJMN3JRU01UZEtBLTliZG1yazliWGxFcmJLQUtvdXJON01OY3BiS2lRRlptMG1nd0k3cFBWbUhOaWJ4SnpoMnM3SzMxUl9GdWlWREwxUQ?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News Global Markets",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLUtSUUJ4eUdxcjJSelNTM1FRZmtSdklFT2VJRG4xenJCVkZidzJZNWx1OFB4QXE1S3otUXVidUJGNlZOUEYxbFFUaVBzOW1lcWJMN3JRU01UZEtBLTliZG1yazliWGxFcmJLQUtvdXJON01OY3BiS2lRRlptMG1nd0k3cFBWbUhOaWJ4SnpoMnM3SzMxUl9GdWlWREwxUQ?oc=5"
+      }
+    ],
+    "summary": "US stocks fall sharply as Fed signals further rate hikes Anadolu Ajansı",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 12,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
     "slug": "2026-12-30-snap-to-pay-up-to-500-million-overhaul-platform-to-settle-us-231b2bc53f38",
