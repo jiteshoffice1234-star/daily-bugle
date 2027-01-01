@@ -1,5 +1,221 @@
 [
   {
+    "slug": "2027-01-01-plaud-says-a-hacker-may-have-accessed-your-private-recording-51d23a277cd2",
+    "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "subheadline": "Has someone ever recorded you with a Plaud AI voice recorder?",
+    "category": "technology",
+    "tags": [
+      "technology"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T21:08:31.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    "sources": [
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+      }
+    ],
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+    "importance": 37,
+    "developing": true,
+    "wordCount": 56,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2027-01-01-us-chip-curbs-on-china-set-to-become-law-risking-renewed-tra-56ac824caf7e",
+    "headline": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
+    "subheadline": "US chip curbs on China set to become law, risking renewed trade tensions Reuters",
+    "category": "technology",
+    "tags": [
+      "technology"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T20:49:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters Technology (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Reuters Technology (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5"
+      }
+    ],
+    "summary": "US chip curbs on China set to become law, risking renewed trade tensions Reuters",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 14,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2027-01-01-my-husband-has-two-kids-should-they-get-a-share-of-his-650-0-2b7d78c409ba",
+    "headline": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+    "subheadline": "&#x201c;After we married, we both started saving for retirement.&#x201d;",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T20:30:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories"
+    },
+    "sources": [
+      {
+        "name": "MarketWatch Top Stories",
+        "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories"
+      }
+    ],
+    "summary": "&#x201c;After we married, we both started saving for retirement.&#x201d;",
+    "importance": 31,
+    "developing": true,
+    "wordCount": 9,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2027-01-01-adani-group-picks-5-long-term-bets-from-ai-data-centres-to-n-dfffc160d247",
+    "headline": "Adani Group picks 5 long-term bets from AI data centres to nuclear power - The Economic Times",
+    "subheadline": "Adani Group picks 5 long-term bets from AI data centres to nuclear power The Economic Times",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T18:41:53.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India AI",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOXzlkYUlxNkNqWDhjdHlXckljTjZOZ18xVkN3MEtRSVZXVXdwbko2QS1qVmVpbW9EUUUxMkR0VmlaTEhIUEtkVEJxZnRpNy1HeXRlNUJtQWs2d0NPVzhIeXh4MjJCLUhtRFhnWGNKTjdQckV1TFRzWWpoS3VXNDhDbFZTV1NZbEZhMXhyZ3M3WDBrYTdLVUNxQnJmMWVaT3BZbmQwQVBuZWVfakZ4Y1QxRk9BREY0bVFrc3NiZDdMS19hZWdqekcyOUtsRDZkV2x6OTdoZzlfQ2VKVFZtZllWdkpPNjBzMVRyOGFaZNIB8gFBVV95cUxQb2pLWFBKejNXWkh1a2xPSncwZWg4eDl0X2I0TXh0Q3AtVm15NW1acU51OC1ubU1LSHVVTTg4RUpNZkRDZkRpaEFwV3czZkx2MXdZT21tNjBXWll3cVo3bnEwUFBoekZsZEtFeUgwSGptVnVCOGhaM0p5aFNLek5NejFKcHJJallNNHNmQ3VSUkxwcnBYWXJFMlB6aDRkS1pRRXlGdGtOb2c2T3FpVXljN0VkcExxNXNNT1JQMHpsaE5NdXU2YmtOTmVOT292NC1LeURUOVpDQmktSG82enplLW52ZVc0ZGlKcmlpZjNEcmd1dw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India AI",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOXzlkYUlxNkNqWDhjdHlXckljTjZOZ18xVkN3MEtRSVZXVXdwbko2QS1qVmVpbW9EUUUxMkR0VmlaTEhIUEtkVEJxZnRpNy1HeXRlNUJtQWs2d0NPVzhIeXh4MjJCLUhtRFhnWGNKTjdQckV1TFRzWWpoS3VXNDhDbFZTV1NZbEZhMXhyZ3M3WDBrYTdLVUNxQnJmMWVaT3BZbmQwQVBuZWVfakZ4Y1QxRk9BREY0bVFrc3NiZDdMS19hZWdqekcyOUtsRDZkV2x6OTdoZzlfQ2VKVFZtZllWdkpPNjBzMVRyOGFaZNIB8gFBVV95cUxQb2pLWFBKejNXWkh1a2xPSncwZWg4eDl0X2I0TXh0Q3AtVm15NW1acU51OC1ubU1LSHVVTTg4RUpNZkRDZkRpaEFwV3czZkx2MXdZT21tNjBXWll3cVo3bnEwUFBoekZsZEtFeUgwSGptVnVCOGhaM0p5aFNLek5NejFKcHJJallNNHNmQ3VSUkxwcnBYWXJFMlB6aDRkS1pRRXlGdGtOb2c2T3FpVXljN0VkcExxNXNNT1JQMHpsaE5NdXU2YmtOTmVOT292NC1LeURUOVpDQmktSG82enplLW52ZVc0ZGlKcmlpZjNEcmd1dw?oc=5"
+      }
+    ],
+    "summary": "Adani Group picks 5 long-term bets from AI data centres to nuclear power The Economic Times",
+    "importance": 30,
+    "developing": true,
+    "wordCount": 16,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2027-01-01-dc-edit-india-s-triple-threat-debt-cyberattacks-and-ai-stres-9570f027321f",
+    "headline": "DC Edit | India’s Triple Threat: Debt, Cyberattacks and AI Stress - Deccan Chronicle",
+    "subheadline": "DC Edit | India’s Triple Threat: Debt, Cyberattacks and AI Stress Deccan Chronicle",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T18:41:21.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India AI",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLXJPR3hyay1LX3EteDNiQW5RRUlEMnJJeHNQZThpT2hPbFhQajJJQ2hUTi1sS3E2bW1hdnljbm1zSGNsbDZ3Nkg0ZkdiY2lNOGxJMzN0N0dNVXJ2UmlrU3BDMGlyVzBpUDR0RmdxY2ZQcXJmdVg5amhGR0dWZUEtWmhRckFpcjdMQjBoelVjbkJzRzJ1ekZXMDEydHJyMk5Dam9faDNDU1NsTVBVTENZZDBTZjRqU3hjTlB30gHAAUFVX3lxTE02UHRoeWlKbUZwd3RDTTZZLUE4LXkwQlhwUkc0dlNld3lNcXhtbGFGem9MMXhUYzVvYWtrcG9LTTR4TnN6dmVZb1kxQ09wMzlTbjZKYjVld2FUOHdzNmdvakZaeGhvVUxJQ0NVUF9jWk55R05wRTZPNVQxRmtaY3dVYW8yWDNLbkNhcURSOU1IY09tQ0k1YWtvMVc0c202eGI0OXMxMndQV2tDNTlReUg4Sml1bDJ4OUE0SldGazNtYw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India AI",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLXJPR3hyay1LX3EteDNiQW5RRUlEMnJJeHNQZThpT2hPbFhQajJJQ2hUTi1sS3E2bW1hdnljbm1zSGNsbDZ3Nkg0ZkdiY2lNOGxJMzN0N0dNVXJ2UmlrU3BDMGlyVzBpUDR0RmdxY2ZQcXJmdVg5amhGR0dWZUEtWmhRckFpcjdMQjBoelVjbkJzRzJ1ekZXMDEydHJyMk5Dam9faDNDU1NsTVBVTENZZDBTZjRqU3hjTlB30gHAAUFVX3lxTE02UHRoeWlKbUZwd3RDTTZZLUE4LXkwQlhwUkc0dlNld3lNcXhtbGFGem9MMXhUYzVvYWtrcG9LTTR4TnN6dmVZb1kxQ09wMzlTbjZKYjVld2FUOHdzNmdvakZaeGhvVUxJQ0NVUF9jWk55R05wRTZPNVQxRmtaY3dVYW8yWDNLbkNhcURSOU1IY09tQ0k1YWtvMVc0c202eGI0OXMxMndQV2tDNTlReUg4Sml1bDJ4OUE0SldGazNtYw?oc=5"
+      }
+    ],
+    "summary": "DC Edit | India’s Triple Threat: Debt, Cyberattacks and AI Stress Deccan Chronicle",
+    "importance": 30,
+    "developing": true,
+    "wordCount": 13,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2027-01-01-hunting-for-unclaimed-money-rbi-s-udgam-2-0-opens-centralise-3d82c8230638",
+    "headline": "Hunting For Unclaimed Money? RBI’s UDGAM 2.0 Opens Centralised Search Across 40 Banks - NDTV Profit",
+    "subheadline": "Hunting For Unclaimed Money?",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T18:02:57.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOC01c1VKR1A1NUFjZUljMllvZzRLTENSUEx1eGJSRTNLZVNoZlhiVExtQVU2RjNLZE5GRWtIVHY2OFZwcTBuMG1oZXFHMEQxRGJwbkpQdUw4dGk4WFkxTTdZaU5BSUJKZURZdEkwMXVwdTNpXzV2RjJmMU5pOXdNOS1mai00dEZZOEVfTTBmT2Jyamg5QjhwMjA0VWRrdFBvZXZLR3QxNmJSbm83OF9uT21QbHg2Sk5Kck01dW9kN2RlVlhpbzJz0gHPAUFVX3lxTE1RRUw4LUtPMVlzQVJtUEtZRmtOOGlxY2lrRHB2aXhiYURPa0FVVjFaQjNDTkd2Y09laEx1cHdfVHJXSlBfR1ZKdDdoMXo4Umt3UlZLX0M2aW5uLTZrZUNzd2hSTTFveGsycGtYZWVKQXJCZ2FqbFNvUlNEUVpKWFdYdXZtZWQ1YjFIeWltVk1rU0EwQUhqWDh1eElxMFdLNlJUN2RoNXZWUmRqd1BsN2g2MVdSMTFVS2c1Y3FRdDUyb2lZSUh6TWtoVk9HSWdjYw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOC01c1VKR1A1NUFjZUljMllvZzRLTENSUEx1eGJSRTNLZVNoZlhiVExtQVU2RjNLZE5GRWtIVHY2OFZwcTBuMG1oZXFHMEQxRGJwbkpQdUw4dGk4WFkxTTdZaU5BSUJKZURZdEkwMXVwdTNpXzV2RjJmMU5pOXdNOS1mai00dEZZOEVfTTBmT2Jyamg5QjhwMjA0VWRrdFBvZXZLR3QxNmJSbm83OF9uT21QbHg2Sk5Kck01dW9kN2RlVlhpbzJz0gHPAUFVX3lxTE1RRUw4LUtPMVlzQVJtUEtZRmtOOGlxY2lrRHB2aXhiYURPa0FVVjFaQjNDTkd2Y09laEx1cHdfVHJXSlBfR1ZKdDdoMXo4Umt3UlZLX0M2aW5uLTZrZUNzd2hSTTFveGsycGtYZWVKQXJCZ2FqbFNvUlNEUVpKWFdYdXZtZWQ1YjFIeWltVk1rU0EwQUhqWDh1eElxMFdLNlJUN2RoNXZWUmRqd1BsN2g2MVdSMTFVS2c1Y3FRdDUyb2lZSUh6TWtoVk9HSWdjYw?oc=5"
+      }
+    ],
+    "summary": "Hunting For Unclaimed Money? RBI’s UDGAM 2.0 Opens Centralised Search Across 40 Banks NDTV Profit",
+    "importance": 32,
+    "developing": true,
+    "wordCount": 15,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2027-01-01-indian-economy-strong-but-global-situation-remains-fragile-t-96718f5a83f3",
+    "headline": "Indian economy strong, but global situation remains fragile: Tata Steel MD",
+    "subheadline": "Tata Steel MD TV Narendran says strong domestic steel demand supports the growth outlook, but flags global uncertainty, Chinese exports and iron ore availability after 2030 as key ",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T17:49:15.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Business Standard Home",
+      "url": "https://www.business-standard.com/companies/news/indian-economy-strong-but-global-situation-remains-fragile-tata-steel-md-127010101035_1.html"
+    },
+    "sources": [
+      {
+        "name": "Business Standard Home",
+        "url": "https://www.business-standard.com/companies/news/indian-economy-strong-but-global-situation-remains-fragile-tata-steel-md-127010101035_1.html"
+      }
+    ],
+    "summary": "Tata Steel MD TV Narendran says strong domestic steel demand supports the growth outlook, but flags global uncertainty, Chinese exports and iron ore availability after 2030 as key challenges.",
+    "importance": 30,
+    "developing": true,
+    "wordCount": 29,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2027-01-01-chartered-speed-files-preliminary-papers-with-sebi-for-rs-60-e999a9129480",
+    "headline": "Chartered Speed Files Preliminary Papers With SEBI For Rs 600 Crore IPO - NDTV Profit",
+    "subheadline": "Chartered Speed Files Preliminary Papers With SEBI For Rs 600 Crore IPO NDTV Profit",
+    "category": "markets",
+    "tags": [
+      "markets"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T17:37:50.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeTlZU2wwdkJGeHdWWjJVdGdmNUdKTm1oSnEzSnZsRTBaNmxxNVJDb1UwYmJXVUg1Ync3WVRTanRmVWpfeC1DaVNBUnV2QjFzVUtPbGhyTE9pYUdZdzhDTXl6UDVuaXg4YW9HQnh5blkwOUVaclNXRTF4cDRvX3lxdVh4YTVQX2s5NHVCd01XYjFreDAxQ3VMa1FFeHp3ZDg4SnBUVnIzOUZLMWpaRmh0d01DYnJFQdIBvgFBVV95cUxOcENtMjdPa1RRdmRwU0RwSXNNT0drTTRCRE16MGxEMklFQmNyLWNvQzhfMldxbEhFcUc5WjBVSlV5UUhWVEwzZEM0MTB5MlJpcmZfQWd5dm11eFd6dHJ1TXUzWS0yQWRESHpfSFVWNWZvUU03al9hREN6Z2RoTDJfN1ExTTZSaVhiUkRlN081QUh0aVpRd1lNdmhHd0E3bHJ3RWhoa21fQm5LMlA3eVF5TmUzOFo4eFFCQ0x6VjhB?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeTlZU2wwdkJGeHdWWjJVdGdmNUdKTm1oSnEzSnZsRTBaNmxxNVJDb1UwYmJXVUg1Ync3WVRTanRmVWpfeC1DaVNBUnV2QjFzVUtPbGhyTE9pYUdZdzhDTXl6UDVuaXg4YW9HQnh5blkwOUVaclNXRTF4cDRvX3lxdVh4YTVQX2s5NHVCd01XYjFreDAxQ3VMa1FFeHp3ZDg4SnBUVnIzOUZLMWpaRmh0d01DYnJFQdIBvgFBVV95cUxOcENtMjdPa1RRdmRwU0RwSXNNT0drTTRCRE16MGxEMklFQmNyLWNvQzhfMldxbEhFcUc5WjBVSlV5UUhWVEwzZEM0MTB5MlJpcmZfQWd5dm11eFd6dHJ1TXUzWS0yQWRESHpfSFVWNWZvUU03al9hREN6Z2RoTDJfN1ExTTZSaVhiUkRlN081QUh0aVpRd1lNdmhHd0E3bHJ3RWhoa21fQm5LMlA3eVF5TmUzOFo4eFFCQ0x6VjhB?oc=5"
+      }
+    ],
+    "summary": "Chartered Speed Files Preliminary Papers With SEBI For Rs 600 Crore IPO NDTV Profit",
+    "importance": 32,
+    "developing": true,
+    "wordCount": 14,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
     "slug": "2027-01-01-spacs-are-back-and-robot-makers-are-lining-up-to-use-them-5090f6b18d17",
     "headline": "SPACs are back, and robot makers are lining up to use them",
     "subheadline": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
@@ -51,6 +267,33 @@
     "importance": 35,
     "developing": true,
     "wordCount": 16,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2027-01-01-rbi-to-upgrade-rs-10-rs-20-and-rs-100-notes-with-new-securit-f26a6c7fe07e",
+    "headline": "RBI to upgrade Rs 10, Rs 20 and Rs 100 notes with new security, durability features - The Indian Express",
+    "subheadline": "RBI to upgrade Rs 10, Rs 20 and Rs 100 notes with new security, durability features The Indian Express",
+    "category": "finance",
+    "tags": [
+      "finance"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T16:36:40.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India Markets",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeFN0U0FoUGtNYno3Uk5PWnZUeHZOZGxmNVowT1V2dWxNamZHWjF6NmZLei04WkNqWkpIc1dLWHdDUGVCeDVEazBOWGl6U1VtTmpBdjduU0RTOVFGQVFRQ2VGUEhremRQZEZYTGlVMFZQa05DY1pPWmc3MEdVaFFZTS1NSG9sVGNmSHAtdDNpS2pWYkd4VnfSAZwBQVVfeXFMTkhZQ1pzeDFwdWltbUw5cG91N0ZpVm9jcWwyTUEtbElCMlhBbEs4ZzMwM05HYXc2SEF5bTFnNS02SDQ5ajZKRE1LLWRxeDVBZkxhQXRKc0FZc1VXWXkwNC1fbUFTS3Y5NHNoaHNBYl81UGZSbWJlY0ZqT3RRZGZ5MlpWR2l0ME4xdTkxcDJUMm5CckphSmJQLWJRQ09v?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India Markets",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeFN0U0FoUGtNYno3Uk5PWnZUeHZOZGxmNVowT1V2dWxNamZHWjF6NmZLei04WkNqWkpIc1dLWHdDUGVCeDVEazBOWGl6U1VtTmpBdjduU0RTOVFGQVFRQ2VGUEhremRQZEZYTGlVMFZQa05DY1pPWmc3MEdVaFFZTS1NSG9sVGNmSHAtdDNpS2pWYkd4VnfSAZwBQVVfeXFMTkhZQ1pzeDFwdWltbUw5cG91N0ZpVm9jcWwyTUEtbElCMlhBbEs4ZzMwM05HYXc2SEF5bTFnNS02SDQ5ajZKRE1LLWRxeDVBZkxhQXRKc0FZc1VXWXkwNC1fbUFTS3Y5NHNoaHNBYl81UGZSbWJlY0ZqT3RRZGZ5MlpWR2l0ME4xdTkxcDJUMm5CckphSmJQLWJRQ09v?oc=5"
+      }
+    ],
+    "summary": "RBI to upgrade Rs 10, Rs 20 and Rs 100 notes with new security, durability features The Indian Express",
+    "importance": 30,
+    "developing": true,
+    "wordCount": 19,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
@@ -132,6 +375,33 @@
     "importance": 36,
     "developing": true,
     "wordCount": 16,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2027-01-01-saudi-arabia-approves-67-billion-borrowing-plan-for-2027-as--afa578b151ea",
+    "headline": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
+    "subheadline": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure Reuters",
+    "category": "technology",
+    "tags": [
+      "technology"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T16:08:07.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Reuters Technology (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Reuters Technology (via Google News)",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5"
+      }
+    ],
+    "summary": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure Reuters",
+    "importance": 30,
+    "developing": true,
+    "wordCount": 15,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
@@ -1197,7 +1467,7 @@
     ],
     "author": "Daily Bugle Wire Desk",
     "publishedAt": "2027-01-01T08:47:55.000Z",
-    "updatedAt": null,
+    "updatedAt": "2027-01-01T21:26:55.239Z",
     "source": {
       "name": "Business Standard Home",
       "url": "https://www.business-standard.com/companies/news/zepto-raises-444-cr-from-investors-in-first-tranche-of-pre-ipo-placement-127010100398_1.html"

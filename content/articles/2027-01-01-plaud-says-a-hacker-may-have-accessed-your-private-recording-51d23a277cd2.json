@@ -1,0 +1,38 @@
+{
+  "slug": "2027-01-01-plaud-says-a-hacker-may-have-accessed-your-private-recording-51d23a277cd2",
+  "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "subheadline": "Has someone ever recorded you with a Plaud AI voice recorder?",
+  "category": "technology",
+  "tags": [
+    "technology"
+  ],
+  "author": "Daily Bugle Wire Desk",
+  "publishedAt": "2027-01-01T21:08:31.000Z",
+  "updatedAt": null,
+  "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+  },
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    }
+  ],
+  "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+  "importance": 37,
+  "developing": true,
+  "wordCount": 56,
+  "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending.",
+  "body": [
+    {
+      "type": "p",
+      "text": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]"
+    },
+    {
+      "type": "note",
+      "text": "This is a wire brief generated from the source below, not a full Daily Bugle report. Nothing here is independently verified by our desk yet."
+    }
+  ],
+  "updates": []
+}
