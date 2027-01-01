@@ -1,5 +1,42 @@
 [
   {
+    "slug": "2027-01-02-wall-street-opens-2027-optimistic-on-paper-two-fed-hikes-priced-sp-targets-near-8400-and-a-widening-bear-camp-de02141b7b5d",
+    "headline": "Wall Street opens 2027 optimistic on paper: two Fed hikes priced, S&P 500 targets near 8,400 and a widening bear camp",
+    "subheadline": "The average bank target sees a 15% gain even as Goldman trims US growth to 2% and Capital Economics warns of a slide to 6,500",
+    "category": "economy",
+    "tags": [
+      "US markets",
+      "S&P 500",
+      "Federal Reserve",
+      "2027 outlook",
+      "AI investment",
+      "global economy"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2027-01-01T23:20:00.000Z",
+    "updatedAt": "2027-01-01T23:20:00.000Z",
+    "sources": [
+      {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy"
+      },
+      {
+        "name": "International Business Times UK",
+        "url": "https://www.ibtimes.co.uk/goldman-sachs-cuts-us-2027-growth-forecast-1842344"
+      }
+    ],
+    "summary": "Major banks' year-ahead outlooks average an S&P 500 target of about 8,400, yet futures price two Fed hikes, Goldman cut its US 2027 growth forecast to 2%, and Capital Economics sees the index at 6,500. The bull-bear gap over AI valuations and policy is unusually wide for a new year.",
+    "importance": 58,
+    "developing": false,
+    "wordCount": 496,
+    "editorialNote": "Compiled from year-ahead analyst outlooks published January 1, 2027; verified against The Guardian's City and Wall Street roundup and IBTimes UK's coverage of Goldman's revised forecast. Analyst targets are dated statements of intent, not market prices.",
+    "image": {
+      "src": "/images/articles/2027-01-02-wall-street-opens-2027-optimistic-on-paper-two-fed-hikes-priced-sp-targets-near-8400-and-a-widening-bear-camp-de02141b7b5d.jpg",
+      "alt": "Editorial illustration of a scale weighing a rising market arrow against interest-rate symbols under a split sky",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
     "slug": "2027-01-01-plaud-says-a-hacker-may-have-accessed-your-private-recording-51d23a277cd2",
     "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
     "subheadline": "Has someone ever recorded you with a Plaud AI voice recorder?",
@@ -1467,7 +1504,7 @@
     ],
     "author": "Daily Bugle Wire Desk",
     "publishedAt": "2027-01-01T08:47:55.000Z",
-    "updatedAt": "2027-01-01T21:26:55.239Z",
+    "updatedAt": null,
     "source": {
       "name": "Business Standard Home",
       "url": "https://www.business-standard.com/companies/news/zepto-raises-444-cr-from-investors-in-first-tranche-of-pre-ipo-placement-127010100398_1.html"

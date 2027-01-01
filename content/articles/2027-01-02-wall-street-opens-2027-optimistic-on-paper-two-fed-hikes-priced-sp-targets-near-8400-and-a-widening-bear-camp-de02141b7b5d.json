@@ -1,0 +1,92 @@
+{
+  "slug": "2027-01-02-wall-street-opens-2027-optimistic-on-paper-two-fed-hikes-priced-sp-targets-near-8400-and-a-widening-bear-camp-de02141b7b5d",
+  "headline": "Wall Street opens 2027 optimistic on paper: two Fed hikes priced, S&P 500 targets near 8,400 and a widening bear camp",
+  "subheadline": "The average bank target sees a 15% gain even as Goldman trims US growth to 2% and Capital Economics warns of a slide to 6,500",
+  "category": "economy",
+  "tags": [
+    "US markets",
+    "S&P 500",
+    "Federal Reserve",
+    "2027 outlook",
+    "AI investment",
+    "global economy"
+  ],
+  "author": "Daily Bugle AI Desk",
+  "publishedAt": "2027-01-01T23:20:00.000Z",
+  "updatedAt": "2027-01-01T23:20:00.000Z",
+  "developing": false,
+  "importance": 58,
+  "wordCount": 496,
+  "summary": "Major banks' year-ahead outlooks average an S&P 500 target of about 8,400, yet futures price two Fed hikes, Goldman cut its US 2027 growth forecast to 2%, and Capital Economics sees the index at 6,500. The bull-bear gap over AI valuations and policy is unusually wide for a new year.",
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy"
+    },
+    {
+      "name": "International Business Times UK",
+      "url": "https://www.ibtimes.co.uk/goldman-sachs-cuts-us-2027-growth-forecast-1842344"
+    }
+  ],
+  "editorialNote": "Compiled from year-ahead analyst outlooks published January 1, 2027; verified against The Guardian's City and Wall Street roundup and IBTimes UK's coverage of Goldman's revised forecast. Analyst targets are dated statements of intent, not market prices.",
+  "image": {
+    "src": "/images/articles/2027-01-02-wall-street-opens-2027-optimistic-on-paper-two-fed-hikes-priced-sp-targets-near-8400-and-a-widening-bear-camp-de02141b7b5d.jpg",
+    "alt": "Editorial illustration of a scale weighing a rising market arrow against interest-rate symbols under a split sky",
+    "credit": "Daily Bugle AI Desk"
+  },
+  "body": [
+    {
+      "type": "p",
+      "text": "The year has opened with an unusual split at the top of the market: Wall Street's strategists, on average, expect the S&P 500 to finish 2027 about 15% higher near 8,400 points, yet futures markets are simultaneously pricing two Federal Reserve rate increases into 2027 and Goldman Sachs has just trimmed its US growth forecast. The consensus view, assembled in year-ahead outlooks published through New Year's Day, is steady global growth, disinflation and a soft landing for the AI boom. The dissent, and it is growing louder, is that jitters over AI valuations and a more hawkish Fed could spoil the landing."
+    },
+    {
+      "type": "h2",
+      "text": "The S&P 500 scorecard"
+    },
+    {
+      "type": "p",
+      "text": "Every major investment bank publishing a target expects the index to end 2027 above where it closed. That is a high bar to clear from here: late-December losses had pulled the S&P 500 to about 7,300 points, well off October's record high of 7,844, after a surprisingly hawkish Federal Reserve rattled risk appetite."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Deutsche Bank holds the most bullish call at 9,000 points, a rise of almost 25%.",
+        "The bank average sits near 8,400 points, roughly a 15% gain.",
+        "JP Morgan cut its year-end forecast from 8,200 to 7,700 points in mid-December, citing Fed policy and AI-investment risks, Reuters reported.",
+        "Capital Economics is the notable bear, predicting the index will sink to 6,500 points by end-2027."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Tom Stevenson, investment director at Fidelity International, warned that strategists may be looking at 2027 through \"rose-tinted glasses\" given slowing earnings, potentially less AI investment and rising interest rates."
+    },
+    {
+      "type": "h2",
+      "text": "Goldman trims the US outlook"
+    },
+    {
+      "type": "p",
+      "text": "Goldman Sachs lowered its 2027 US growth forecast to 2% from 2.3%, citing uncertainty around AI investment and tighter financial conditions. Other forecasters remain firmer: Oxford Economics, UniCredit's Investment Institute and UBS all see solid global expansion in 2027, albeit at a more moderate pace than 2026 as higher rates bite. Syz Group chief investment officer Charles-Henry Monchau expects growth to dip early in the year as high price levels weigh on demand, then re-accelerate in the second half as energy prices normalise."
+    },
+    {
+      "type": "h2",
+      "text": "Markets and economists disagree on the Fed"
+    },
+    {
+      "type": "p",
+      "text": "Money markets are pricing two Federal Reserve increases in 2027, and the Bank of England faces a similar two-hike expectation, a reading driven by the Fed's hawkish turn late last year. Economists are not convinced. Fidelity bond portfolio manager Mike Riddell argues markets overestimate the chance of further hikes, while Capital Economics' Neil Shearing suspects global growth could be slowing by late 2027, prompting central banks to start cutting again."
+    },
+    {
+      "type": "h2",
+      "text": "AI capex: still rising, but slower"
+    },
+    {
+      "type": "p",
+      "text": "Spending by the largest technology companies is expected to keep climbing even as its growth cools. Morningstar projects Alphabet, Microsoft, Amazon, Meta, SpaceX and Oracle will spend a cumulative $1.2 trillion on capital expenditure in 2027, up from $900 billion in 2026. A Deutsche Bank survey of more than 400 market participants found their biggest fear is a major cyber-attack, with a plunge in AI-related tech valuations the second-largest worry. Geopolitics supplies the rest of the risk list: Monchau's reminder that \"a year ago, few forecasters had the Strait of Hormuz closing in their scenarios\" captures how quickly 2026's assumptions aged."
+    },
+    {
+      "type": "note",
+      "text": "Figures are drawn from year-ahead outlook roundups and bank notes published on December 31, 2026 and January 1, 2027. Forecasts are the institutions' own; targets and growth estimates will be revised as Q4 earnings season opens."
+    }
+  ]
+}
