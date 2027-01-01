@@ -1,5 +1,32 @@
 [
   {
+    "slug": "2027-01-01-until-breathing-feels-good-e4da0e864a27",
+    "headline": "Until breathing feels good",
+    "subheadline": "“Potential homicide on a farm,” Huxley says from the wallscreen.",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T10:00:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+    },
+    "sources": [
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+      }
+    ],
+    "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track&#8230;",
+    "importance": 28,
+    "developing": true,
+    "wordCount": 55,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
     "slug": "2027-01-01-from-voluntary-guidelines-to-binding-rules-the-future-of-ai--bbc088a443ef",
     "headline": "From Voluntary Guidelines to Binding Rules: The Future of AI Regulation in India - DD News",
     "subheadline": "From Voluntary Guidelines to Binding Rules: The Future of AI Regulation in India DD News",
@@ -189,6 +216,33 @@
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
+    "slug": "2027-01-01-ai-governance-in-india-balancing-innovation-with-public-safe-7fc8632114c8",
+    "headline": "AI Governance in India: Balancing Innovation with Public Safety - DD India",
+    "subheadline": "AI Governance in India: Balancing Innovation with Public Safety DD India",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T08:24:00.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India AI",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdlNYQWRvTDlaU1U1MVJqaWVHSEQ4blhpZlNnZWxNdXBIOFFrM1FELTlUeTRwMV95bVhqLTllSld2UmdDNE5UWmFlWktjS3ZRWERhRjdkRjJ6OEQ3WmtENGc4Wk5YTFlTcEUxNldrX2J2RnZQYmU3Mlh1a01tS3JudG9LTEZSbmpmbnpya3ZOYnB6a2V3SWFDTw?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India AI",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdlNYQWRvTDlaU1U1MVJqaWVHSEQ4blhpZlNnZWxNdXBIOFFrM1FELTlUeTRwMV95bVhqLTllSld2UmdDNE5UWmFlWktjS3ZRWERhRjdkRjJ6OEQ3WmtENGc4Wk5YTFlTcEUxNldrX2J2RnZQYmU3Mlh1a01tS3JudG9LTEZSbmpmbnpya3ZOYnB6a2V3SWFDTw?oc=5"
+      }
+    ],
+    "summary": "AI Governance in India: Balancing Innovation with Public Safety DD India",
+    "importance": 30,
+    "developing": true,
+    "wordCount": 11,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
     "slug": "2027-01-01-rbi-to-issue-new-10-20-and-100-currency-notes-do-you-need-to-94e06a429db1",
     "headline": "RBI to issue new ₹10, ₹20 and ₹100 currency notes: Do you need to exchange old notes at banks? Find all details here - Livemint",
     "subheadline": "RBI to issue new ₹10, ₹20 and ₹100 currency notes: Do you need to exchange old notes at banks?",
@@ -213,6 +267,33 @@
     "importance": 33,
     "developing": true,
     "wordCount": 24,
+    "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
+  },
+  {
+    "slug": "2027-01-01-ai-could-displace-20-lakh-tech-jobs-in-india-by-2031-create--8c3a353ae77f",
+    "headline": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt - BW Businessworld",
+    "subheadline": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt BW Businessworld",
+    "category": "ai",
+    "tags": [
+      "ai"
+    ],
+    "author": "Daily Bugle Wire Desk",
+    "publishedAt": "2027-01-01T08:18:14.000Z",
+    "updatedAt": null,
+    "source": {
+      "name": "Google News India AI",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGNfclRKNWRZbURfU3hHR2ZiVDNHX0hXVzhEODBUNWhqWE1QNTFKYnAwRzZBVDYtVExzdGNEbnlxN0FLVTdReVVjbWZraEN6a21vcU1BQTdmcWxiNFc3dnItc1E5ZzNkZ2Mzc1ZqTl9JX2lvb3NwdVg0WS0zQ1ZXSC0tTXMzWGpSeUxlUk1uNmhSWTF4RVZVckZ0TmplNWVlNGUzeVF6aXRfNXNlOXU4TDBFU1luNmp6WVUwa3BBQW0tdk9i?oc=5"
+    },
+    "sources": [
+      {
+        "name": "Google News India AI",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGNfclRKNWRZbURfU3hHR2ZiVDNHX0hXVzhEODBUNWhqWE1QNTFKYnAwRzZBVDYtVExzdGNEbnlxN0FLVTdReVVjbWZraEN6a21vcU1BQTdmcWxiNFc3dnItc1E5ZzNkZ2Mzc1ZqTl9JX2lvb3NwdVg0WS0zQ1ZXSC0tTXMzWGpSeUxlUk1uNmhSWTF4RVZVckZ0TmplNWVlNGUzeVF6aXRfNXNlOXU4TDBFU1luNmp6WVUwa3BBQW0tdk9i?oc=5"
+      }
+    ],
+    "summary": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt BW Businessworld",
+    "importance": 30,
+    "developing": true,
+    "wordCount": 19,
     "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending."
   },
   {
