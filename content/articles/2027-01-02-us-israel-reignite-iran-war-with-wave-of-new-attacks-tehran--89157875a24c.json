@@ -8,7 +8,7 @@
  ],
  "author": "Daily Bugle Wire Desk",
  "publishedAt": "2027-01-02T01:46:06.000Z",
- "updatedAt": "2027-01-02T08:10:00.000Z",
+ "updatedAt": "2027-01-02T14:10:00.000Z",
  "source": {
   "name": "Business Standard Home",
   "url": "https://www.business-standard.com/world-news/us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran-retaliates-127010200057_1.html"
@@ -57,12 +57,28 @@
   {
    "name": "Politico",
    "url": "https://www.politico.com/news/2027/01/01/trump-iran-attacks-oil-prices-higher-01147270"
+  },
+  {
+   "name": "BBC News",
+   "url": "https://www.bbc.com/news/articles/ck9ddqxx042do"
+  },
+  {
+   "name": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+  },
+  {
+   "name": "AP News",
+   "url": "https://apnews.com/live/iran-trump-strikes-israel-attack-01-01-2027"
+  },
+  {
+   "name": "NPR",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
   }
  ],
  "summary": "The US and Israel resumed large-scale strikes on Iran on Saturday, with CENTCOM confirming major combat operations against the IRGC. Iran answered with missiles at US bases and Israeli targets overnight, and oil futures jumped in thin weekend trading ahead of a pivotal Monday open, with Brent last settled at $90.33 a barrel.",
  "importance": "high",
  "developing": true,
- "wordCount": 851,
+ "wordCount": 1037,
  "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending.",
  "body": [
   {
@@ -126,6 +142,15 @@
   {
    "at": "2027-01-02T08:10:00.000Z",
    "text": "Iran's Revolutionary Guards announced a ban on tankers docking at oil terminals in the Gulf and the Gulf of Oman from 5 pm Tehran time (1330 GMT) Saturday, warning that any terminal defying the order would be considered a legitimate target, Iranian state TV said. Trump is due to hold a press conference with top military officials at 9 am ET, and has threatened Iran's own energy infrastructure would be 'simultaneously obliterated' if regional energy assets are attacked."
+  },
+  {
+   "time": "2027-01-02T14:10:00.000Z",
+   "h2": "Strike aimed at the supreme leader, and a ban now in force",
+   "paras": [
+    "The Israeli military confirmed it targeted Iran's supreme leader, Mojtaba Khamenei, in the overnight strikes near Mashhad, while his fate remained not immediately known, wire agencies reported. In a New York Times interview, President Trump put the odds that Khamenei and IRGC chief Ahmad Vahidi were killed at \"50-50, maybe 70-30\", though no confirmation has come from either side.",
+    "The IRGC's ban on tanker dockings at Gulf and Gulf-of-Oman oil terminals took effect at 13:30 GMT, and markets are watching whether loading stops or defies the order; terminal compliance is the tell for whether the disruption widens beyond the strait itself. Mr Trump's press conference at Mar-a-Lago, due 14:00 GMT alongside General Caine, Pete Hegseth and intelligence chiefs, was under way as this update was filed.",
+    "The strikes drew sharp criticism from incoming Democratic congressional leadership, with Senator Chuck Schumer writing on X that the new Senate majority would use \"every constitutional tool\" to rein the administration in; the new Congress convenes Sunday at noon Eastern."
+   ]
   }
  ],
  "image": {
