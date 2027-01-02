@@ -1,5 +1,184 @@
 [
   {
+    "runId": "20270102T04422",
+    "startedAt": "2027-01-02T04:42:22.304Z",
+    "trigger": "push",
+    "counts": {
+      "fetched": 466,
+      "fresh": 194,
+      "briefs": 8,
+      "llmArticles": 0,
+      "updated": 0
+    },
+    "sources": [
+      {
+        "name": "OpenAI Newsroom",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "Google DeepMind Blog",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "Google AI Blog",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "NVIDIA Newsroom",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "Hugging Face Blog",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "arXiv cs.AI",
+        "status": "empty",
+        "items": 0
+      },
+      {
+        "name": "MIT Technology Review",
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "name": "TechCrunch",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "The Verge",
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "name": "VentureBeat AI",
+        "status": "fail",
+        "items": 0
+      },
+      {
+        "name": "Reuters Technology (via Google News)",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "Google News India AI",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "Google News India Markets",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "Google News Global Markets",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "Google News IPO & Funding",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "Google News Crypto",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "CNBC Top News",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "CNBC Economy",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "MarketWatch Top Stories",
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "name": "Economic Times Markets",
+        "status": "empty",
+        "items": 0
+      },
+      {
+        "name": "Economic Times Economy",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "Moneycontrol Latest",
+        "status": "ok",
+        "items": 15
+      },
+      {
+        "name": "Moneycontrol Business",
+        "status": "fail",
+        "items": 0
+      },
+      {
+        "name": "Business Standard Home",
+        "status": "ok",
+        "items": 6
+      },
+      {
+        "name": "SEC Press Releases",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "BBC Business",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "Guardian Business",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "Guardian Technology",
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "name": "CoinDesk",
+        "status": "ok",
+        "items": 15
+      },
+      {
+        "name": "Hacker News Front Page",
+        "status": "ok",
+        "items": 20
+      }
+    ],
+    "market": {
+      "ok": 9,
+      "failures": 0
+    },
+    "errors": [
+      "source VentureBeat AI: HTTP 429",
+      "source Moneycontrol Business: HTTP 503"
+    ],
+    "duplicatesRemoved": 0,
+    "finishedAt": "2027-01-02T04:42:24.645Z",
+    "nextRunsIst": [
+      "2 Jan, 12:00 pm",
+      "2 Jan, 2:00 pm",
+      "2 Jan, 4:00 pm"
+    ]
+  },
+  {
     "runId": "20270102T04204",
     "startedAt": "2027-01-02T04:20:45.606Z",
     "trigger": "push",
