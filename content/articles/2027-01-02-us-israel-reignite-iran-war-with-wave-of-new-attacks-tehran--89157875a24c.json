@@ -1,38 +1,92 @@
 {
-  "slug": "2027-01-02-us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran--89157875a24c",
-  "headline": "US, Israel reignite Iran war with wave of new attacks; Tehran retaliates",
-  "subheadline": "Explosions were reported in Tehran, Isfahan and Mashhad as Iran targeted US bases and launched missiles towards Israeli cities; Trump said that major combat operations are underway",
-  "category": "business",
-  "tags": [
-    "business"
-  ],
-  "author": "Daily Bugle Wire Desk",
-  "publishedAt": "2027-01-02T01:46:06.000Z",
-  "updatedAt": null,
-  "source": {
-    "name": "Business Standard Home",
-    "url": "https://www.business-standard.com/world-news/us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran-retaliates-127010200057_1.html"
+ "slug": "2027-01-02-us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran--89157875a24c",
+ "headline": "US and Israel resume strikes on Iran; oil markets brace as Hormuz tensions return",
+ "subheadline": "CENTCOM confirmed major combat operations against the IRGC and the use of a GBU-43 'mother of all bombs' on an IRGC island; Iranian media reported presidential candidate Saeed Jalili among those killed; oil futures are shut for the New Year weekend, leaving Brent at its December 31 close of $90.33",
+ "category": "business",
+ "tags": [
+  "business"
+ ],
+ "author": "Daily Bugle Wire Desk",
+ "publishedAt": "2027-01-02T01:46:06.000Z",
+ "updatedAt": "2027-01-02T04:20:00.000Z",
+ "source": {
+  "name": "Business Standard Home",
+  "url": "https://www.business-standard.com/world-news/us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran-retaliates-127010200057_1.html"
+ },
+ "sources": [
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html"
   },
-  "sources": [
-    {
-      "name": "Business Standard Home",
-      "url": "https://www.business-standard.com/world-news/us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran-retaliates-127010200057_1.html"
-    }
-  ],
-  "summary": "Explosions were reported in Tehran, Isfahan and Mashhad as Iran targeted US bases and launched missiles towards Israeli cities; Trump said that major combat operations are underway",
-  "importance": 31,
-  "developing": true,
-  "wordCount": 27,
-  "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending.",
-  "body": [
-    {
-      "type": "p",
-      "text": "Explosions were reported in Tehran, Isfahan and Mashhad as Iran targeted US bases and launched missiles towards Israeli cities; Trump said that major combat operations are underway"
-    },
-    {
-      "type": "note",
-      "text": "This is a wire brief generated from the source below, not a full Daily Bugle report. Nothing here is independently verified by our desk yet."
-    }
-  ],
-  "updates": []
+  {
+   "name": "NBC News",
+   "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+  },
+  {
+   "name": "The Age (AP)",
+   "url": "https://www.theage.com.au/world/middle-east/us-attacks-iran-live-updates-trump-orders-new-strikes-on-tehran-20270102-p61pie.html"
+  },
+  {
+   "name": "Business Standard",
+   "url": "https://www.business-standard.com/world-news/us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran-retaliates-127010200057_1.html"
+  },
+  {
+   "name": "The Indian Express",
+   "url": "https://indianexpress.com/article/world/us-iran-war-live-updates-israel-launch-fresh-strikes-on-tehran-attack-hormuz-shipping-india-oil-prices-11030048/"
+  },
+  {
+   "name": "ThisDay Live",
+   "url": "https://www.thisdaylive.com/2027/01/02/us-israel-launch-fresh-strikes-on-iran-trump-threatens-to-obliterate-energy-infrastructure/"
+  }
+ ],
+ "summary": "The US and Israel resumed large-scale strikes on Iran on Saturday, with CENTCOM confirming major combat operations against the IRGC. Iranian retaliation threats and a shut oil futures market set up a pivotal Monday open, with Brent frozen at $90.33 a barrel.",
+ "importance": "high",
+ "developing": true,
+ "wordCount": 534,
+ "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending.",
+ "body": [
+  {
+   "type": "p",
+   "text": "The United States and Israel resumed large-scale military operations against Iran on Saturday, opening 2027 with a return to open conflict in the Gulf. US Central Command said it had initiated \"major combat operations against Iran's Islamic Revolutionary Guard Corps\" at the direction of President Donald Trump, and confirmed that US forces dropped a GBU-43 Massive Ordnance Air Blast munition, the 10,000-kg weapon known as the \"mother of all bombs\", on an IRGC-held island used to threaten shipping through the Strait of Hormuz."
+  },
+  {
+   "type": "p",
+   "text": "Announcing the strikes, Trump cited what he called Iran's \"increasingly brazen conduct in recent months\", including a claimed assassination plot against US officials, a \"rapid development of chemical weapons\" and attacks on global shipping, including the reported mining and closure of the Strait of Hormuz. He provided no public evidence for the claims. US Secretary of War Pete Hegseth said any threats to Americans would be met with \"overwhelming force\". Israeli Prime Minister Gadi Eisenkot warned the operation \"may be a prolonged effort\". Reports quoting Iranian media said presidential candidate Saeed Jalili was among those killed in the strikes; that has not been independently confirmed."
+  },
+  {
+   "type": "p",
+   "text": "Iran promised a response. State-linked messaging threatened a \"crushing and decisive response\", and in past rounds of the conflict US bases and energy infrastructure in Bahrain and Saudi Arabia came under sustained Iranian attack. Iranian forces have previously attacked tankers transiting Hormuz, the waterway that carried more than a fifth of the world's energy supply before the war. The US has responded with a naval blockade of Iranian ports that, by a US military estimate cited by Business Standard, has cost Iran more than $35 billion in oil revenue."
+  },
+  {
+   "type": "h2",
+   "text": "Markets watch a shut tape"
+  },
+  {
+   "type": "p",
+   "text": "Global oil futures were closed for the New Year weekend when the strikes began, leaving benchmark prices frozen at their December 31 closes: Brent at $90.33 a barrel and WTI at $80.87. Crude had already climbed more than 5% on December 31 on escalation fears, and traders will get their first chance to price the new round of hostilities when futures reopen on Monday. Oil had surged to multi-year highs earlier in the conflict when Iran moved against Hormuz shipping, and the resumption of strikes raises the prospect of renewed disruption to global energy supplies."
+  },
+  {
+   "type": "h2",
+   "text": "The read for India"
+  },
+  {
+   "type": "p",
+   "text": "India imports most of its crude from the Gulf, so a fresh Hormuz squeeze would show up quickly in its import bill, inflation maths and the rupee. South Korea's trade ministry convened an emergency oil supply meeting on Saturday and said refiners had secured December and January crude at up to 90% of 2025 average import volumes, a signal of how seriously Asia's importers are treating the escalation. Trump separately threatened to \"obliterate\" Iran's energy infrastructure should Iranian retaliation target oil and gas assets in the region."
+  },
+  {
+   "type": "note",
+   "text": "Developing story. The Daily Bugle first carried a wire brief on the initial strikes; this report consolidates the confirmed details from US and Iranian official statements as reported by Yahoo Finance, NBC News, The Age, Business Standard, The Indian Express and ThisDay Live. Claims made by Washington without published evidence are attributed as claims. Saeed Jalili's reported death rests on Iranian media accounts and remains unconfirmed."
+  }
+ ],
+ "updates": [
+  {
+   "at": "2027-01-02T04:20:00.000Z",
+   "text": "Upgraded the overnight wire brief into a full report: CENTCOM confirmed major combat operations resumed against the IRGC and the GBU-43 strike on an IRGC island; Trump's stated justification; Israeli PM Eisenkot's \"prolonged effort\" warning; Iranian \"crushing and decisive response\" threat; oil futures shut for the holiday with Brent at $90.33; Korea's emergency oil meeting; India exposure."
+  }
+ ],
+ "image": {
+  "src": "/images/articles/2027-01-02-us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran--89157875a24c.jpg",
+  "alt": "Editorial illustration of tanker ships queuing at a strait under smoke on the horizon, a frozen price dial beside them",
+  "credit": "Daily Bugle AI Desk"
+ }
 }
