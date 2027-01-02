@@ -8,7 +8,7 @@
  ],
  "author": "Daily Bugle Wire Desk",
  "publishedAt": "2027-01-02T01:46:06.000Z",
- "updatedAt": "2027-01-02T04:20:00.000Z",
+ "updatedAt": "2027-01-02T06:10:00.000Z",
  "source": {
   "name": "Business Standard Home",
   "url": "https://www.business-standard.com/world-news/us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran-retaliates-127010200057_1.html"
@@ -37,12 +37,24 @@
   {
    "name": "ThisDay Live",
    "url": "https://www.thisdaylive.com/2027/01/02/us-israel-launch-fresh-strikes-on-iran-trump-threatens-to-obliterate-energy-infrastructure/"
+  },
+  {
+   "name": "Reuters",
+   "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
+  },
+  {
+   "name": "CNN",
+   "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+  },
+  {
+   "name": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
   }
  ],
- "summary": "The US and Israel resumed large-scale strikes on Iran on Saturday, with CENTCOM confirming major combat operations against the IRGC. Iranian retaliation threats and a shut oil futures market set up a pivotal Monday open, with Brent frozen at $90.33 a barrel.",
+ "summary": "The US and Israel resumed large-scale strikes on Iran on Saturday, with CENTCOM confirming major combat operations against the IRGC. Iran answered with missiles at US bases and Israeli targets overnight, and oil futures jumped in thin weekend trading ahead of a pivotal Monday open, with Brent last settled at $90.33 a barrel.",
  "importance": "high",
  "developing": true,
- "wordCount": 534,
+ "wordCount": 744,
  "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending.",
  "body": [
   {
@@ -74,6 +86,18 @@
    "text": "India imports most of its crude from the Gulf, so a fresh Hormuz squeeze would show up quickly in its import bill, inflation maths and the rupee. South Korea's trade ministry convened an emergency oil supply meeting on Saturday and said refiners had secured December and January crude at up to 90% of 2025 average import volumes, a signal of how seriously Asia's importers are treating the escalation. Trump separately threatened to \"obliterate\" Iran's energy infrastructure should Iranian retaliation target oil and gas assets in the region."
   },
   {
+   "type": "h2",
+   "text": "Iran answers, and weekend oil moves"
+  },
+  {
+   "type": "p",
+   "text": "Overnight into Saturday, Tehran said it was carrying out strikes against US and Israeli targets, and CNN footage geolocated an incoming missile intercepted over Dubai. Air defences were active over Tel Aviv too. Iran's Revolutionary Guard said the American and Israeli attacks had struck civilian scientists and political figures along with bridges and electrical substations, and it warned that a next response would aim at infrastructure itself. Al Jazeera reported the operation sought to target Iran's supreme leadership, though that claim is not independently verified."
+  },
+  {
+   "type": "p",
+   "text": "Oil moved on thin weekend trading ahead of Monday's open. WTI crude jumped nearly 8% in weekend trading on brokerage IG's platform, per Reuters, after Brent settled Thursday's final 2026 session at $90.33, up 7.1%. Brent rose about 48% across 2026 and WTI about 41% as the war damaged facilities and choked Hormuz traffic, through which about a fifth of world oil moved before the conflict. The Joint Maritime Information Center counted 22 vessels struck in the strait last month. Diplomatic pressure is building too: the UK is pressing for alternatives to strikes, and Italy's deputy prime minister Antonio Tajani has called on all parties to avoid escalation."
+  },
+  {
    "type": "note",
    "text": "Developing story. The Daily Bugle first carried a wire brief on the initial strikes; this report consolidates the confirmed details from US and Iranian official statements as reported by Yahoo Finance, NBC News, The Age, Business Standard, The Indian Express and ThisDay Live. Claims made by Washington without published evidence are attributed as claims. Saeed Jalili's reported death rests on Iranian media accounts and remains unconfirmed."
   }
@@ -82,6 +106,10 @@
   {
    "at": "2027-01-02T04:20:00.000Z",
    "text": "Upgraded the overnight wire brief into a full report: CENTCOM confirmed major combat operations resumed against the IRGC and the GBU-43 strike on an IRGC island; Trump's stated justification; Israeli PM Eisenkot's \"prolonged effort\" warning; Iranian \"crushing and decisive response\" threat; oil futures shut for the holiday with Brent at $90.33; Korea's emergency oil meeting; India exposure."
+  },
+  {
+   "at": "2027-01-02T06:10:00.000Z",
+   "text": "Iran said it is striking back: missiles were fired at US and Israeli targets overnight into Saturday, with interceptions reported over Tel Aviv and Dubai. Iran's IRGC said strikes hit civilian scientific and political figures plus infrastructure including bridges and electrical substations, and warned that a next response would target infrastructure itself. Reuters reported WTI crude jumped nearly 8% in weekend trading on brokerage IG's platform; Brent was last settled at $90.33 on Dec 31 after a 7.1% jump. Al Jazeera reported the Israeli operation sought to target Iran's supreme leadership, while the UK pressed for alternatives to strikes and Italy's deputy PM Antonio Tajani urged all sides to avoid escalation. The Joint Maritime Information Center counted 22 vessels struck in the Strait of Hormuz in December."
   }
  ],
  "image": {
