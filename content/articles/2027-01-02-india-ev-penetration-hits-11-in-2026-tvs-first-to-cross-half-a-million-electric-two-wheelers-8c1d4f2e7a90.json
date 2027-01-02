@@ -1,0 +1,90 @@
+{
+ "slug": "2027-01-02-india-ev-penetration-hits-11-in-2026-tvs-first-to-cross-half-a-million-electric-two-wheelers-8c1d4f2e7a90",
+ "headline": "India's EVs crossed 11% of all vehicle sales in 2026, with electric two-wheelers topping 22 lakh",
+ "subheadline": "Preliminary Vahan tallies show total EV registrations up 51% to about 36 lakh, TVS became the first maker to sell more than half a million electric two-wheelers in a calendar year, and Ola Electric was the only big name to shrink",
+ "category": "business",
+ "tags": [
+  "EV",
+  "electric two-wheelers",
+  "TVS Motor",
+  "Bajaj Auto",
+  "Ola Electric",
+  "Vahan",
+  "2026 year in review"
+ ],
+ "author": "Daily Bugle AI Desk",
+ "publishedAt": "2027-01-02T02:45:00.000Z",
+ "updatedAt": "2027-01-02T02:45:00.000Z",
+ "developing": false,
+ "importance": "high",
+ "wordCount": 490,
+ "summary": "India's electric vehicle market crossed double-digit penetration for the first time in 2026. Electric two-wheelers led the charge at 22.09 lakh registrations, up 65%, while electric passenger cars jumped about 90% to 3.7 lakh units.",
+ "sources": [
+  {
+   "name": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/evs-cross-10-of-total-vehicle-sales-in-2026/articleshow/137232443.cms"
+  },
+  {
+   "name": "Autocar India",
+   "url": "https://www.autocarindia.com/bike-news/record-22-lakh-electric-two-wheelers-sold-in-2026-441733"
+  },
+  {
+   "name": "The Hindu BusinessLine",
+   "url": "https://www.thehindubusinessline.com/companies/india-eyes-50-lakh-ev-registrations-in-2027/article71880420.ece"
+  },
+  {
+   "name": "ET Auto",
+   "url": "https://auto.economictimes.indiatimes.com/news/two-wheelers/indias-e2w-market-on-fire-in-2026-crosses-2-million-sales-as-tvs-bajaj-lead-the-charge/137218058"
+  }
+ ],
+ "editorialNote": "Compiled from preliminary Vahan registration data as reported by Autocar India, the Times of India, The Hindu BusinessLine and ET Auto on January 1-2, 2027. Counts are government-portal tallies collected on January 1, so figures differ slightly between reports depending on the snapshot date; we cite the fuller end-of-year totals where given. Figures describe 2026 sales and registrations, not company financials, and are not investment advice.",
+ "image": {
+  "src": "/images/articles/2027-01-02-india-ev-penetration-hits-11-in-2026-tvs-first-to-cross-half-a-million-electric-two-wheelers-8c1d4f2e7a90.jpg",
+  "alt": "Editorial illustration of electric scooters charging at a grid of charging points under an Indian city skyline",
+  "credit": "Daily Bugle AI Desk"
+ },
+ "body": [
+  {
+   "type": "p",
+   "text": "Electric vehicles stopped being a rounding error in India in 2026. Preliminary registration data from the government's Vahan portal, consolidated by newsrooms on January 1, shows battery-powered vehicles took about 11% of all vehicle sales in the year, up from 8% in 2025, with total EV registrations rising 51% to roughly 36 lakh units from about 24 lakh a year earlier."
+  },
+  {
+   "type": "h2",
+   "text": "Two-wheelers did the heavy lifting"
+  },
+  {
+   "type": "p",
+   "text": "Electric two-wheelers remained the backbone of the market and had their biggest year on record. Registrations reached 22,09,232 units in 2026, up about 65% from 13.42 lakh in 2025, and their share of all two-wheeler sales climbed from 6.38% to 9.11%. The segment accounted for roughly 62% of India's total EV volumes, up from 57% in 2025, and the second half alone out-sold all of 2024."
+  },
+  {
+   "type": "list",
+   "items": [
+    "TVS Motor sold 5,80,112 iQube and Orbiter scooters, up 84%, lifting its share from 23% to 26% and making it the first maker to cross half a million electric two-wheelers in a calendar year.",
+    "Bajaj Auto held second place with about 4.9 lakh Chetak registrations, against 2.8 lakh in 2025.",
+    "Ather Energy took third with about 3.6 lakh units, and its third plant at Chhatrapati Sambhajinagar has begun trial production with capacity for five lakh units a year.",
+    "Hero MotoCorp's Vida brand more than doubled to 2,52,191 units, its share rising from 8% to 11%.",
+    "Ola Electric, the market leader from 2022 to 2024, was the only top-10 brand to shrink, falling 34% to 1,35,056 units and slipping to fifth with a 6% share."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cars followed the same curve"
+  },
+  {
+   "type": "p",
+   "text": "Electric passenger vehicle sales jumped about 90% to 3.7 lakh units, taking the segment's share of car registrations to about 7% from 4%. Tata Motors kept the lead with roughly 40% of electric car sales, with Vietnamese entrant VinFast fourth at about a 5% share. Electric three-wheelers added nearly 9.3 lakh registrations. Adoption stayed geographically lopsided: Uttar Pradesh led with about 5 lakh registrations, followed by Maharashtra (4.05 lakh), Karnataka (3.11 lakh) and Tamil Nadu (2.92 lakh), and Delhi began the year by restricting new L5 three-wheeler and light goods vehicle registrations to electric models."
+  },
+  {
+   "type": "h2",
+   "text": "What 2027 is priced to deliver"
+  },
+  {
+   "type": "p",
+   "text": "The momentum has carried into forecasts. The Hindu BusinessLine reports the industry is eyeing 50 lakh EV registrations in 2027, while trade estimates cited by The Economic Times see electric passenger car sales rising more than 80% to about 7 lakh units and 14-15% penetration. The drivers are the same ones that powered 2026: the September GST rate cut, scooters priced below Rs 1 lakh, continued PM E-DRIVE subsidies extended through March 2028, and buyer anxiety about ethanol blending in petrol."
+  },
+  {
+   "type": "note",
+   "text": "Counts are preliminary Vahan tallies as of January 1, 2027, and vary slightly between reports with the snapshot date; ET Auto's January 1 morning count put electric two-wheeler sales at 21.2 lakh. This article describes sales and registration data, not company financials, and is not investment advice."
+  }
+ ]
+}

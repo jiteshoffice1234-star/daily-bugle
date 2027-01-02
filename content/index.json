@@ -1,5 +1,51 @@
 [
   {
+    "slug": "2027-01-02-india-ev-penetration-hits-11-in-2026-tvs-first-to-cross-half-a-million-electric-two-wheelers-8c1d4f2e7a90",
+    "headline": "India's EVs crossed 11% of all vehicle sales in 2026, with electric two-wheelers topping 22 lakh",
+    "subheadline": "Preliminary Vahan tallies show total EV registrations up 51% to about 36 lakh, TVS became the first maker to sell more than half a million electric two-wheelers in a calendar year, and Ola Electric was the only big name to shrink",
+    "category": "business",
+    "tags": [
+      "EV",
+      "electric two-wheelers",
+      "TVS Motor",
+      "Bajaj Auto",
+      "Ola Electric",
+      "Vahan",
+      "2026 year in review"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2027-01-02T02:45:00.000Z",
+    "updatedAt": "2027-01-02T02:45:00.000Z",
+    "sources": [
+      {
+        "name": "Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/chennai/evs-cross-10-of-total-vehicle-sales-in-2026/articleshow/137232443.cms"
+      },
+      {
+        "name": "Autocar India",
+        "url": "https://www.autocarindia.com/bike-news/record-22-lakh-electric-two-wheelers-sold-in-2026-441733"
+      },
+      {
+        "name": "The Hindu BusinessLine",
+        "url": "https://www.thehindubusinessline.com/companies/india-eyes-50-lakh-ev-registrations-in-2027/article71880420.ece"
+      },
+      {
+        "name": "ET Auto",
+        "url": "https://auto.economictimes.indiatimes.com/news/two-wheelers/indias-e2w-market-on-fire-in-2026-crosses-2-million-sales-as-tvs-bajaj-lead-the-charge/137218058"
+      }
+    ],
+    "summary": "India's electric vehicle market crossed double-digit penetration for the first time in 2026. Electric two-wheelers led the charge at 22.09 lakh registrations, up 65%, while electric passenger cars jumped about 90% to 3.7 lakh units.",
+    "importance": "high",
+    "developing": false,
+    "wordCount": 490,
+    "editorialNote": "Compiled from preliminary Vahan registration data as reported by Autocar India, the Times of India, The Hindu BusinessLine and ET Auto on January 1-2, 2027. Counts are government-portal tallies collected on January 1, so figures differ slightly between reports depending on the snapshot date; we cite the fuller end-of-year totals where given. Figures describe 2026 sales and registrations, not company financials, and are not investment advice.",
+    "image": {
+      "src": "/images/articles/2027-01-02-india-ev-penetration-hits-11-in-2026-tvs-first-to-cross-half-a-million-electric-two-wheelers-8c1d4f2e7a90.jpg",
+      "alt": "Editorial illustration of electric scooters charging at a grid of charging points under an Indian city skyline",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
     "slug": "2027-01-02-wall-street-opens-2027-optimistic-on-paper-two-fed-hikes-priced-sp-targets-near-8400-and-a-widening-bear-camp-de02141b7b5d",
     "headline": "Wall Street opens 2027 optimistic on paper: two Fed hikes priced, S&P 500 targets near 8,400 and a widening bear camp",
     "subheadline": "The average bank target sees a 15% gain even as Goldman trims US growth to 2% and Capital Economics warns of a slide to 6,500",
