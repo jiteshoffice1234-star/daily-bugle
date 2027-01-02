@@ -1,5 +1,46 @@
 [
   {
+    "slug": "2027-01-02-rbi-to-issue-new-rs-10-and-rs-20-notes-with-enhanced-security-and-thicker-paper-f4a9f37dd565",
+    "headline": "RBI to issue new Rs 10 and Rs 20 notes with enhanced security and thicker paper; old notes stay legal tender",
+    "subheadline": "Clearer watermarks, three-coloured UV fibres and sturdier substrate are coming to the small notes, while Rs 100 bills get a protective varnish coat. No exchange needed.",
+    "category": "business",
+    "tags": [
+      "RBI",
+      "currency",
+      "banknotes",
+      "India"
+    ],
+    "author": "Daily Bugle AI Desk",
+    "publishedAt": "2027-01-02T12:05:00.000Z",
+    "updatedAt": "2027-01-02T12:05:00.000Z",
+    "sources": [
+      {
+        "name": "Reserve Bank of India press release",
+        "url": "https://www.rbi.org.in/press-releases/rbi-issue-rs10-and-rs20-denomination-banknotes-enhanced-security-features-645744"
+      },
+      {
+        "name": "The Hindu BusinessLine",
+        "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-to-issue-new-10-20-notes-with-enhanced-security-features/article71879627.ece"
+      },
+      {
+        "name": "NDTV",
+        "url": "https://www.ndtv.com/business-news/rbi-new-rs-10-rs-20-rs-100-currency-notes-changes-security-features-old-notes-valid-12537796"
+      },
+      {
+        "name": "The Indian Express",
+        "url": "https://indianexpress.com/article/india/rbi-new-features-rs-10-rs-20-rs-100-notes-11029921/"
+      }
+    ],
+    "summary": "The Reserve Bank will issue Rs 10 and Rs 20 banknotes in the existing design with a clearer Mahatma Gandhi watermark, upgraded three-coloured UV-fluorescent security fibres and slightly thicker paper, and will coat Rs 100 notes with a transparent varnish. All earlier series remain valid.",
+    "developing": false,
+    "wordCount": 319,
+    "image": {
+      "src": "/images/articles/2027-01-02-rbi-to-issue-new-rs-10-and-rs-20-notes-with-enhanced-security-and-thicker-paper-f4a9f37dd565.jpg",
+      "alt": "Editorial illustration of Indian rupee banknotes passing through a printing press with a magnifying lens over security patterns",
+      "credit": "Daily Bugle AI Desk"
+    }
+  },
+  {
     "slug": "2027-01-02-hll-becomes-first-healthcare-cpse-in-india-to-launch-ai-char-ff13662f10c8",
     "headline": "HLL becomes first healthcare CPSE in India to launch AI Charter - The Hans India",
     "subheadline": "HLL becomes first healthcare CPSE in India to launch AI Charter The Hans India",
@@ -792,7 +833,7 @@
     ],
     "author": "Daily Bugle Wire Desk",
     "publishedAt": "2027-01-02T04:56:50.000Z",
-    "updatedAt": "2027-01-02T11:42:44.609Z",
+    "updatedAt": null,
     "source": {
       "name": "Google News India AI",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSFIzQ3Vnd2hGYTZnVWdqeDEwR1JNSHd5eVhOb20yTGptRkZZQUNsNXVlZUtneUJESE1EbDNHRFlfSDlIdzJDMXA4TTZ2NFZOdlR6cG05eDRHV1B6b0hJRVl6SjR6R2xiWVVHLXMzVzh6d1ZCTlFJdi05SWJUZUtPenYxYURhekVFZzA5NFh4SlVqUndiSGJQdEd4ajNQWkp4RGl0S3pBaUlsRkVhTllrQ01aQVdVXy05eTVuX2FjMWhnZzhfMjRR?oc=5"
@@ -3674,7 +3715,7 @@
     ],
     "author": "Daily Bugle Wire Desk",
     "publishedAt": "2027-01-01T08:47:55.000Z",
-    "updatedAt": "2027-01-02T11:42:44.578Z",
+    "updatedAt": null,
     "source": {
       "name": "Business Standard Home",
       "url": "https://www.business-standard.com/companies/news/zepto-raises-444-cr-from-investors-in-first-tranche-of-pre-ipo-placement-127010100398_1.html"
