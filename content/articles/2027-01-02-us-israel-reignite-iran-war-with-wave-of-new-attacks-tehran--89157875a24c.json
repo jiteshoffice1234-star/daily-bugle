@@ -8,7 +8,7 @@
  ],
  "author": "Daily Bugle Wire Desk",
  "publishedAt": "2027-01-02T01:46:06.000Z",
- "updatedAt": "2027-01-02T14:10:00.000Z",
+ "updatedAt": "2027-01-02T16:50:00.000Z",
  "source": {
   "name": "Business Standard Home",
   "url": "https://www.business-standard.com/world-news/us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran-retaliates-127010200057_1.html"
@@ -73,12 +73,24 @@
   {
    "name": "NPR",
    "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference"
+  },
+  {
+   "name": "India Today",
+   "url": "https://www.indiatoday.in/world/story/iran-oil-tanker-ban-gulf-oman-irgc-hormuz-terminals-crude-prices-surge-3073740-2027-01-02"
+  },
+  {
+   "name": "Moneycontrol",
+   "url": "https://www.moneycontrol.com/world/confident-mojtaba-khamenei-is-alive-says-abbas-araghchi-iran-confirms-former-acting-defence-minister-killed-in-us-israel-strikes-article-14115429.html"
+  },
+  {
+   "name": "Daily News Egypt (live blog, aggregating the Guardian)",
+   "url": "https://africa.dailynewsegypt.com/strikes-on-iran-live/"
   }
  ],
  "summary": "The US and Israel resumed large-scale strikes on Iran on Saturday, with CENTCOM confirming major combat operations against the IRGC. Iran answered with missiles at US bases and Israeli targets overnight, and oil futures jumped in thin weekend trading ahead of a pivotal Monday open, with Brent last settled at $90.33 a barrel.",
  "importance": "high",
  "developing": true,
- "wordCount": 1303,
+ "wordCount": 1567,
  "editorialNote": "Brief compiled automatically from the cited source. Daily Bugle has not independently verified the claims; follow the original source for the full report. Editorial review pending.",
  "body": [
   {
@@ -146,6 +158,10 @@
   {
    "at": "2027-01-02T14:10:00.000Z",
    "text": "Strike aimed at the supreme leader, and a ban now in force. The Israeli military confirmed it targeted Iran's supreme leader, Mojtaba Khamenei, in the overnight strikes near Mashhad, while his fate remained not immediately known, wire agencies reported. In a New York Times interview, President Trump put the odds that Khamenei and IRGC chief Ahmad Vahidi were killed at \"50-50, maybe 70-30\", though no confirmation has come from either side. The IRGC's ban on tanker dockings at Gulf and Gulf-of-Oman oil terminals took effect at 13:30 GMT, and markets are watching whether loading stops or defies the order; terminal compliance is the tell for whether the disruption widens beyond the strait itself. Mr Trump's press conference at Mar-a-Lago, due 14:00 GMT alongside General Caine, Pete Hegseth and intelligence chiefs, was under way as this update was filed. The strikes drew sharp criticism from incoming Democratic congressional leadership, with Senator Chuck Schumer writing on X that the new Senate majority would use \"every constitutional tool\" to rein the administration in; the new Congress convenes Sunday at noon Eastern."
+  },
+  {
+   "at": "2027-01-02T16:50:00.000Z",
+   "text": "Trump lays out the campaign, Tehran pushes back. Speaking at the Mar-a-Lago press conference, President Trump said the US military had begun \"massive and devastating strikes\" on Iran \"on my orders\", aimed at \"dismantling and demolishing the threat posed by this fanatical terrorist regime\", and said Friday night's attack \"dwarfed\" the February opening round; Defence Secretary Pete Hegseth listed objectives including degrading the IRGC's weapons-of-mass-destruction programmes and war-making infrastructure, and the president gave no sign of seeking a quick end, saying strikes would continue \"until all military objectives are completed\". Iran's foreign minister, Abbas Araghchi, told CNN he was \"confident\" supreme leader Mojtaba Khamenei was fine and \"has not been eliminated\", while admitting he had not personally reached him since the strikes; an Israeli official told CNN Israel believes Khamenei was killed, and the White House would not confirm either account. Araghchi also declared the Strait of Hormuz \"now closed\", saying Tehran decides the rules of passage, effectively walking back an earlier offer to reopen it within two days. The IRGC navy said it struck six oil tankers and two gas carriers that defied its terminal ban, Iranian state media reported, while missiles and drones spread the war across the Gulf: debris from intercepted missiles killed twelve people in Riyadh, a drone hit the US embassy compound in Doha, and Washington said embassies in Bahrain, Iraq and Saudi Arabia were damaged with no American casualties. Iran confirmed a former acting defence minister was killed. Crude held its weekend surge, with commentary flagging a possible run toward $100 Brent."
   }
  ],
  "image": {
