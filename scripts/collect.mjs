@@ -10,6 +10,7 @@ import { XMLParser } from "fast-xml-parser";
 import {
   hashId, stripHtml, normalizeTitle, jaccard, slugify, parseDate,
   classifyCategory, scoreItem, isFresh, nextScheduledRuns,
+  isDiscoverySource, discoveryLead,
 } from "./lib/util.mjs";
 
 const ROOT = process.cwd();
@@ -28,7 +29,7 @@ const startedAt = new Date();
 const runId = startedAt.toISOString().replace(/[-:]/g, "").slice(0, 14);
 const log = {
   runId, startedAt: startedAt.toISOString(), trigger: TRIGGER,
-  counts: { fetched: 0, fresh: 0, briefs: 0, llmArticles: 0, updated: 0 },
+  counts: { fetched: 0, fresh: 0, briefs: 0, llmArticles: 0, updated: 0, discoveryLeads: 0 },
   sources: [], market: { ok: 0, failures: 0 }, errors: [], duplicatesRemoved: 0,
 };
 
@@ -274,7 +275,7 @@ async function main() {
     const src = sources[i];
     if (r.status === "fulfilled") {
       log.sources.push({ name: src.name, status: r.value.items.length ? "ok" : "empty", items: r.value.items.length });
-      pool.push(...r.value.items.map((it) => ({ ...it, tier: src.tier, hintCategory: src.category })));
+      pool.push(...r.value.items.map((it) => ({ ...it, tier: src.tier, role: src.role || "publish", hintCategory: src.category })));
     } else {
       log.sources.push({ name: src.name, status: "fail", items: 0 });
       log.errors.push(`source ${src.name}: ${r.reason?.message || "failed"}`);
@@ -299,15 +300,19 @@ async function main() {
     seen.urls = Object.fromEntries(entries);
   }
 
+  // Discovery sources (TAAFT) are leads for verification, never articles.
+  const discoveryItems = fresh.filter((it) => isDiscoverySource({ tier: it.tier, role: it.role }));
+  const publishPool = fresh.filter((it) => !isDiscoverySource({ tier: it.tier, role: it.role }));
+
   // score
-  for (const it of fresh) it.score = scoreItem(it);
-  fresh.sort((a, b) => b.score - a.score);
+  for (const it of publishPool) it.score = scoreItem(it);
+  publishPool.sort((a, b) => b.score - a.score);
 
   // cluster against existing stories (48h window)
   const nowMs = Date.now();
   const recent = articles.filter((a) => nowMs - new Date(a.publishedAt).getTime() < 48 * 3600 * 1000);
   const toPublish = [];
-  for (const it of fresh) {
+  for (const it of publishPool) {
     let matched = null;
     for (const a of recent) {
       if (jaccard(a.headline, it.title) >= 0.62) { matched = a; break; }
@@ -369,8 +374,25 @@ async function main() {
   writeIndex(articles);
   writeJson(path.join(STATE, "seen.json"), seen);
 
+  // Discovery lead queue: title + link + date only, for an editor to verify
+  // against the primary source. Nothing here is published as an article.
+  const discoveryPath = path.join(CONTENT, "discovery.json");
+  const leadMap = new Map();
+  for (const lead of readJson(discoveryPath, [])) {
+    if (lead && lead.url) leadMap.set(lead.url, lead);
+  }
+  for (const it of discoveryItems) {
+    if (!leadMap.has(it.url)) log.counts.discoveryLeads++;
+    leadMap.set(it.url, discoveryLead(it));
+  }
+  const leads = [...leadMap.values()]
+    .filter((l) => isFresh(parseDate(l.publishedAt), 14 * 24 * 3600 * 1000))
+    .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt))
+    .slice(0, 50);
+  writeJson(discoveryPath, leads);
+
   // breaking news: fresh (<2h) high-score items
-  const breakingItems = fresh
+  const breakingItems = publishPool
     .filter((it) => isFresh(it.publishedAt, 2 * 3600 * 1000) && it.score >= 60)
     .slice(0, 3)
     .map((it) => ({ headline: it.title, url: it.url, source: it.source, publishedAt: it.publishedAt.toISOString() }));
@@ -391,7 +413,7 @@ async function main() {
   logs.unshift(log);
   writeJson(path.join(CONTENT, "logs.json"), logs.slice(0, 90));
 
-  console.log(`[collect] ${log.counts.fetched} items fetched, ${log.counts.fresh} fresh, ${log.duplicatesRemoved} duplicates, ${log.counts.briefs} briefs, ${log.counts.llmArticles} full articles, ${log.counts.updated} updates, ${log.errors.length} errors`);
+  console.log(`[collect] ${log.counts.fetched} items fetched, ${log.counts.fresh} fresh, ${log.counts.discoveryLeads} new discovery leads, ${log.duplicatesRemoved} duplicates, ${log.counts.briefs} briefs, ${log.counts.llmArticles} full articles, ${log.counts.updated} updates, ${log.errors.length} errors`);
   if (log.errors.length) console.error(log.errors.join("\n"));
   const readSources = log.sources.filter((s) => s.status === "ok" || s.status === "empty").length;
   if (readSources === 0) {

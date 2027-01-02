@@ -211,3 +211,46 @@ table.data th { background: #efe9dc; font-size: 12px; text-transform: uppercase;
   .lead-img, .card-visual, .cat-banner, .hero-figure img { border-radius: 4px; }
   .card-visual { margin-bottom: 8px; }
 }
+
+/* ---- front page redesign: typographic sections, one lead image ---- */
+.edition-line {
+  display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+  border-bottom: 3px double var(--rule-dark); padding: 6px 2px;
+  font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--graphite);
+}
+.front-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 26px; }
+.top-stories { border-left: 1px solid var(--rule); padding-left: 22px; }
+.top-num { display: flex; gap: 12px; padding: 12px 0; border-top: 1px solid var(--rule); }
+.top-num:first-of-type { border-top: none; padding-top: 4px; }
+.top-n { font-family: var(--serif); font-size: 30px; font-weight: 900; line-height: 1; color: var(--red); min-width: 28px; }
+.top-num .dek { font-size: 13.5px; }
+.picks-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.pick { border-top: 4px solid var(--red); padding-top: 10px; }
+.pick-2 { border-top-color: #b45309; }
+.pick-3 { border-top-color: #1d4ed8; }
+.wire-list { border-top: 1px solid var(--rule); }
+.wire-row {
+  display: flex; align-items: baseline; gap: 14px;
+  padding: 9px 2px; border-bottom: 1px solid var(--rule);
+}
+.wire-time { color: var(--red); font-weight: 700; font-size: 12.5px; min-width: 64px; flex: none; }
+.wire-headline { font-family: var(--serif); font-weight: 600; font-size: 16.5px; line-height: 1.35; flex: 1; }
+.wire-cat {
+  font-size: 10.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  color: var(--muted); flex: none;
+}
+.fin-strip {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px;
+  background: var(--ink); color: var(--paper); padding: 20px 22px;
+}
+.fin-strip .hl a { color: var(--paper); }
+.fin-big { font-family: var(--serif); font-size: 30px; font-weight: 900; line-height: 1.05; color: #f2b63d; margin-bottom: 8px; }
+.fin-note { font-size: 13px; line-height: 1.5; color: #c9c2b2; margin: 0; }
+
+@media (max-width: 860px) {
+  .front-grid { grid-template-columns: 1fr; }
+  .top-stories { border-left: none; padding-left: 0; }
+  .picks-grid { grid-template-columns: 1fr; }
+  .fin-strip { grid-template-columns: 1fr; }
+  .wire-cat { display: none; }
+}

@@ -178,5 +178,13 @@
     "url": "https://hnrss.org/frontpage",
     "category": "technology",
     "tier": "secondary"
+  },
+  {
+    "name": "There's An AI For That (TAAFT)",
+    "url": "https://rss.beehiiv.com/feeds/22I6c0vJXV.xml",
+    "category": "ai",
+    "tier": "discovery",
+    "role": "discovery",
+    "verifyWith": "primary source linked from the TAAFT post; do not publish until the primary source is confirmed"
   }
 ]
